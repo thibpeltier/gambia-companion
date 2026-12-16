@@ -1,0 +1,81 @@
+import { useMemo, useState } from 'react';
+import { Icon } from '../components/Icon';
+import { PlaceCard } from '../components/PlaceCard';
+import { areas, placeCategories, places } from '../content';
+import type { PlaceCategory } from '../content/schema';
+import { useI18n } from '../i18n';
+
+/** Lowercase and strip accents so "senegal" finds "Sénégal". */
+const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+export function Explore() {
+  const { t, loc } = useI18n();
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState<PlaceCategory | 'all'>('all');
+  const [area, setArea] = useState('all');
+
+  // Only offer categories that have at least one place.
+  const usedCategories = placeCategories.filter((c) => places.some((p) => p.category === c));
+
+  const results = useMemo(() => {
+    const q = normalize(query.trim());
+    return places.filter(
+      (p) =>
+        (category === 'all' || p.category === category) &&
+        (area === 'all' || p.area === area) &&
+        (!q || normalize(`${p.name} ${p.area} ${loc(p.summary)}`).includes(q)),
+    );
+  }, [query, category, area, loc]);
+
+  return (
+    <>
+      <h1 className="page-title">{t('explore.title')}</h1>
+
+      <label className="search">
+        <Icon name="search" size={18} />
+        <input
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder={t('explore.search')}
+          aria-label={t('explore.search')}
+        />
+      </label>
+
+      <div className="chips" role="group">
+        <button type="button" className={category === 'all' ? 'chip on' : 'chip'} onClick={() => setCategory('all')}>
+          {t('explore.allCategories')}
+        </button>
+        {usedCategories.map((c) => (
+          <button key={c} type="button" className={category === c ? 'chip on' : 'chip'} onClick={() => setCategory(c)}>
+            {t(`category.${c}`)}
+          </button>
+        ))}
+      </div>
+
+      <label className="select">
+        <span>{t('explore.area')}</span>
+        <select value={area} onChange={(e) => setArea(e.target.value)}>
+          <option value="all">{t('explore.allAreas')}</option>
+          {areas.map((a) => (
+            <option key={a} value={a}>
+              {a}
+            </option>
+          ))}
+        </select>
+      </label>
+
+      <p className="muted small">{t('explore.count', { n: results.length })}</p>
+
+      {results.length === 0 ? (
+        <p className="empty">{t('explore.none')}</p>
+      ) : (
+        <div className="list">
+          {results.map((p) => (
+            <PlaceCard key={p.id} place={p} />
+          ))}
+        </div>
+      )}
+    </>
+  );
+}

@@ -1,0 +1,81 @@
+# Gambia Companion (working name)
+
+A free, offline-first travel companion for The Gambia, with Senegal side-trips.
+It gives curated recommendations plus the practical tips that big platforms miss.
+Owner: T. T will be on the ground in The Gambia Jan 1 – Feb 3, 2027 to gather and verify content.
+
+## Product principles
+- **Offline-first.** All content ships with the app. After the first load, everything works in airplane mode. Mobile data is fine on the coast but weak upcountry and on the river.
+- **Curated, not exhaustive.** A short list of places worth going, each with an honest take. No directory dumps.
+- **Practical.** Typical prices (taxis, boat trips, markets), cash vs mobile money, green tourist taxis, official licensed guides (OTGs), phrasebook, emergency info, crossing into Senegal.
+- **Bilingual EN/FR from day one.** All UI strings go through `src/i18n`. Content has `en` and `fr` fields. FR may lag EN; the app falls back to EN.
+- **Light and fast.** Must feel quick on a mid-range Android phone on 3G. JS budget: ~200 KB gzipped. Images are compressed WebP and lazy-loaded.
+- **Tone.** Present the app as "connect with verified locals", never "avoid locals". Stay warm and respectful toward Gambians.
+- **Free, with no accounts, no tracking and no backend in v1.**
+
+## How we work
+- T works from his phone through Claude Code cloud sessions (Claude app → Code tab, or claude.ai/code) on this GitHub repo. There is no local machine.
+- Cloud sessions work on a branch; T reviews and merges from his phone.
+- **Preview:** every push to `main` builds and deploys to GitHub Pages at https://thibpeltier.github.io/gambia-companion/ . T tests there on his phone, including offline.
+- Keep commits small and descriptive.
+
+## Stack
+- Vite + React + TypeScript
+- `vite-plugin-pwa` (Workbox `generateSW`): precaches the app shell, bundled content and icons
+- Vite `base` is `/gambia-companion/` (GitHub Pages project site). Routing is hash-based (`#/explore`) so deep links work on Pages without a server.
+- Content: JSON files in `/content`, imported into the bundle. Validated with `zod` by `scripts/validate-content.ts`, which runs before every build (the build fails on invalid content). `zod` is only a dev dependency; the app imports types only.
+- i18n: `src/i18n/en.ts` is the source of truth; `fr.ts` must have the same keys (TypeScript enforces it). No hardcoded UI strings.
+- Markdown in guides is rendered with `marked`. Content is our own, so no sanitizer for now.
+- Styling: one plain CSS file (`src/styles.css`) with CSS variables. No UI kit.
+- Maps (v1): no offline tiles. "Open in maps" links to Google Maps by coordinates, or by name when coordinates are missing. Offline tiles (e.g. PMTiles) are a later phase.
+- Native app store presence later: wrap with Capacitor. iOS builds need T's Mac.
+
+## Commands
+- `npm run dev` — dev server
+- `npm run validate` — check content against the schemas
+- `npm run build` — validate, type-check, build to `dist/`
+- `npm run preview` — serve the build (use it to test offline behaviour)
+
+## Project layout
+- `content/` — `places.json`, `guides.json`, `prices.json`, `phrases.json`
+- `src/content/schema.ts` — zod schemas (source of truth for the content model)
+- `src/content/index.ts` — typed access to content + helpers
+- `src/i18n/` — UI strings and the language context
+- `src/screens/` — one file per screen
+- `src/components/` — shared components
+- `src/router.ts` — tiny hash router
+- `scripts/validate-content.ts` — content validation
+- `.github/workflows/deploy.yml` — build and deploy to GitHub Pages
+
+## Content model (`/content`)
+See `src/content/schema.ts` for the exact shape. Summary:
+- **Places:** `id`, `name`, `category`, `area`, `country` (GM | SN), `coords` or null, `summary`, `tips`, `typicalCost`, `bestTime`, `gettingThere`, `photos`, `lastVerified`, `status` (draft | verified), `todo`
+- **Guides:** practical articles (money & cash, getting around, official guides, staying connected, safety & etiquette, crossing into Senegal, emergency contacts, first 24 hours). Markdown body in `en`/`fr`.
+- **Prices:** `item`, `category`, `min`, `max`, `currency` (GMD | XOF), `note`, `lastVerified`, `status`
+- **Phrases:** `en`, `fr`, `mandinka`, `wolof`, `category`, `status`
+- Seed areas (coast): Banjul, Bakau, Fajara, Kotu, Kololi / Senegambia strip, Cape Point, Brufut, Tanji, Sanyang, Gunjur, Kartong. Upcountry: Juffureh / Kunta Kinteh Island, Tendaba, Kiang West, Janjanbureh. Senegal: Sine-Saloum delta.
+
+## Hard rule: no invented facts
+Never make up prices, phone numbers, opening hours, addresses, coordinates or "verified" claims.
+Use `null` + `status: "draft"` + a `todo` note. T verifies on the ground.
+The UI shows "last checked <date>" on verified facts and "not yet verified" on drafts.
+Only T sets `status: "verified"`, and it requires `lastVerified`.
+
+## MVP screens
+1. **Home**: quick links (Explore, Practical, Prices, Phrases), the "first 24 hours" guide, a few featured places
+2. **Explore**: list with filters by category and area; search
+3. **Place detail**: summary, tips, typical cost, getting there, open in maps, save
+4. **Practical**: guides list → guide detail (markdown)
+5. **Prices**: grouped "what things should cost" table
+6. **Phrases**: EN/FR ↔ Mandinka/Wolof
+7. **Saved**: favorites in localStorage
+8. **Settings**: language (EN/FR), about, content version
+
+## Out of scope for v1
+Accounts, bookings, payments, reviews/user-generated content, backend, analytics.
+
+## Definition of done for a change
+- `npm run build` passes, including content validation and type-check
+- Works offline: run `npm run preview`, load once, go offline, reload
+- No new hardcoded UI strings
+- Any browser storage access is wrapped in try/catch (it can throw in private modes)

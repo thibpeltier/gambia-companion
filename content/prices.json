@@ -1,0 +1,134 @@
+[
+  {
+    "id": "taxi-airport-kololi",
+    "item": { "en": "Tourist taxi, airport → Kololi", "fr": "Taxi touristique, aéroport → Kololi" },
+    "category": "transport",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "taxi-short-hop",
+    "item": { "en": "Taxi, short hop within the resort area", "fr": "Taxi, petit trajet dans la zone touristique" },
+    "category": "transport",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "shared-minibus",
+    "item": { "en": "Shared minibus, one ride", "fr": "Minibus partagé, un trajet" },
+    "category": "transport",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "ferry-banjul-barra",
+    "item": { "en": "Ferry Banjul ↔ Barra, foot passenger", "fr": "Ferry Banjul ↔ Barra, piéton" },
+    "category": "transport",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "otg-half-day",
+    "item": { "en": "Official guide, half day", "fr": "Guide officiel, demi-journée" },
+    "category": "excursions",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "river-trip-day",
+    "item": { "en": "River day trip (Kunta Kinteh Island)", "fr": "Excursion d'une journée sur le fleuve (île Kunta Kinteh)" },
+    "category": "excursions",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "pirogue-saloum",
+    "item": { "en": "Pirogue trip, Sine-Saloum (Senegal)", "fr": "Sortie en pirogue, Sine-Saloum (Sénégal)" },
+    "category": "excursions",
+    "min": null,
+    "max": null,
+    "currency": "XOF",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "local-lunch",
+    "item": { "en": "Local lunch plate (domoda, benachin…)", "fr": "Plat local le midi (domoda, benachin…)" },
+    "category": "food-drink",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "water-bottle",
+    "item": { "en": "Bottle of water, 1.5 L", "fr": "Bouteille d'eau, 1,5 L" },
+    "category": "food-drink",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "sim-card",
+    "item": { "en": "Local SIM card", "fr": "Carte SIM locale" },
+    "category": "connectivity",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "data-bundle",
+    "item": { "en": "Mobile data bundle (per GB)", "fr": "Forfait de données mobiles (par Go)" },
+    "category": "connectivity",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "fabric-market",
+    "item": { "en": "Printed fabric, per metre (market)", "fr": "Tissu imprimé, au mètre (marché)" },
+    "category": "shopping",
+    "min": null,
+    "max": null,
+    "currency": "GMD",
+    "note": null,
+    "lastVerified": null,
+    "status": "draft"
+  }
+]

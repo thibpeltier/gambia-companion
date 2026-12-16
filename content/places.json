@@ -1,0 +1,211 @@
+[
+  {
+    "id": "abuko-nature-reserve",
+    "name": "Abuko Nature Reserve",
+    "category": "nature",
+    "area": "Abuko",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A small, easy-to-reach forest reserve close to the coast. A gentle first taste of Gambian wildlife and birdlife.",
+      "fr": "Une petite réserve forestière facile d'accès, près de la côte. Une première approche en douceur de la faune et des oiseaux gambiens."
+    },
+    "tips": [
+      {
+        "en": "Go early in the morning, when birds and monkeys are most active.",
+        "fr": "Allez-y tôt le matin, quand les oiseaux et les singes sont les plus actifs."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "featured": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "entry fee", "opening hours", "getting there from Kololi", "photos", "honest take after visiting"]
+  },
+  {
+    "id": "kachikally-crocodile-pool",
+    "name": "Kachikally Crocodile Pool",
+    "category": "culture",
+    "area": "Bakau",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A sacred crocodile pool in Bakau, traditionally visited for blessings, with a small museum on site.",
+      "fr": "Un bassin sacré aux crocodiles à Bakau, lieu traditionnel de bénédiction, avec un petit musée sur place."
+    },
+    "tips": [
+      {
+        "en": "It is a sacred site: follow the keepers' guidance.",
+        "fr": "C'est un lieu sacré : suivez les consignes des gardiens."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "featured": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "entry fee", "opening hours", "photos", "honest take after visiting"]
+  },
+  {
+    "id": "tanji-fishing-beach",
+    "name": "Tanji fishing beach",
+    "category": "culture",
+    "area": "Tanji",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A busy fishing beach where pirogues land the catch and fish is smoked on the spot. Colourful, loud and very real.",
+      "fr": "Une plage de pêche animée où les pirogues débarquent le poisson, fumé sur place. Coloré, bruyant et très authentique."
+    },
+    "tips": [
+      {
+        "en": "Ask before photographing people.",
+        "fr": "Demandez avant de photographier les gens."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "best time of day for the boats", "getting there", "photos"]
+  },
+  {
+    "id": "albert-market",
+    "name": "Albert Market",
+    "category": "market",
+    "area": "Banjul",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Banjul's main market: fabrics, spices, crafts and everyday life, all in one maze.",
+      "fr": "Le grand marché de Banjul : tissus, épices, artisanat et vie quotidienne, dans un vrai labyrinthe."
+    },
+    "tips": [
+      {
+        "en": "Bring small notes in dalasi; bargaining is normal.",
+        "fr": "Prévoyez des petites coupures en dalasis ; le marchandage est normal."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "featured": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "busiest days and hours", "what's worth buying", "photos"]
+  },
+  {
+    "id": "kotu-beach",
+    "name": "Kotu beach",
+    "category": "beach",
+    "area": "Kotu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A wide beach in the main resort area, with beach bars nearby and the creek behind it for birdwatching.",
+      "fr": "Une large plage dans la zone touristique principale, avec des bars de plage et, juste derrière, le bras de rivière idéal pour observer les oiseaux."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "best beach bars", "birdwatching tips", "photos"]
+  },
+  {
+    "id": "sanyang-beach",
+    "name": "Sanyang beach",
+    "category": "beach",
+    "area": "Sanyang",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A quieter beach south of the resort strip, next to a working fishing village.",
+      "fr": "Une plage plus calme au sud de la zone touristique, à côté d'un village de pêcheurs en activité."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "getting there and taxi fare", "where to eat", "photos"]
+  },
+  {
+    "id": "kunta-kinteh-island",
+    "name": "Kunta Kinteh Island",
+    "category": "history",
+    "area": "Juffureh / Kunta Kinteh Island",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A UNESCO World Heritage site on the River Gambia, tied to the history of the Atlantic slave trade. Usually visited with Juffureh and Albreda on a river day trip.",
+      "fr": "Site classé au patrimoine mondial de l'UNESCO sur le fleuve Gambie, lié à l'histoire de la traite atlantique. On le visite généralement avec Juffureh et Albreda lors d'une excursion d'une journée sur le fleuve."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "featured": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "tour vs independent trip", "typical trip price", "what to expect", "photos"]
+  },
+  {
+    "id": "janjanbureh",
+    "name": "Janjanbureh",
+    "category": "excursion",
+    "area": "Janjanbureh",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A river-island town upcountry and a good base for river trips and slower travel away from the coast.",
+      "fr": "Une petite ville sur une île du fleuve, à l'intérieur du pays : une bonne base pour les balades sur le fleuve et un voyage plus lent, loin de la côte."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "how to get there and how long it takes", "where to stay", "photos"]
+  },
+  {
+    "id": "sine-saloum-delta",
+    "name": "Sine-Saloum delta",
+    "category": "excursion",
+    "area": "Sine-Saloum",
+    "country": "SN",
+    "coords": null,
+    "summary": {
+      "en": "A mangrove delta across the border in Senegal: pirogue trips, birds and island villages.",
+      "fr": "Un delta de mangroves de l'autre côté de la frontière, au Sénégal : sorties en pirogue, oiseaux et villages insulaires."
+    },
+    "tips": [
+      {
+        "en": "Senegal uses the CFA franc (XOF), not the dalasi.",
+        "fr": "Le Sénégal utilise le franc CFA (XOF), pas le dalasi."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["coords", "border crossing route", "base town", "pirogue trip price", "photos"]
+  }
+]

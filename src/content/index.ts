@@ -1,0 +1,54 @@
+/**
+ * Typed access to the bundled content. Validation happens at build time
+ * (scripts/validate-content.ts), so the app only imports the types.
+ */
+import guidesData from '../../content/guides.json';
+import phrasesData from '../../content/phrases.json';
+import placesData from '../../content/places.json';
+import pricesData from '../../content/prices.json';
+import type { Guide, Phrase, Place, PlaceCategory, Price, PriceCategory, PhraseCategory } from './schema';
+
+export const places = placesData as Place[];
+export const guides = guidesData as Guide[];
+export const prices = pricesData as Price[];
+export const phrases = phrasesData as Phrase[];
+
+export const placeCategories: PlaceCategory[] = [
+  'beach',
+  'nature',
+  'wildlife',
+  'culture',
+  'history',
+  'food',
+  'nightlife',
+  'market',
+  'excursion',
+];
+export const priceCategories: PriceCategory[] = ['transport', 'excursions', 'food-drink', 'shopping', 'connectivity', 'other'];
+export const phraseCategories: PhraseCategory[] = ['greetings', 'courtesy', 'shopping', 'getting-around', 'emergency'];
+
+export const categoryIcon: Record<PlaceCategory, string> = {
+  beach: '🏖️',
+  nature: '🌳',
+  wildlife: '🐒',
+  culture: '🥁',
+  history: '🏛️',
+  food: '🍲',
+  nightlife: '🎶',
+  market: '🧺',
+  excursion: '🛶',
+};
+
+export const findPlace = (id: string) => places.find((p) => p.id === id);
+export const findGuide = (id: string) => guides.find((g) => g.id === id);
+
+/** Areas in the order they appear in the content (coast first, as authored). */
+export const areas: string[] = [...new Set(places.map((p) => p.area))];
+
+/** Google Maps link by coordinates when known, otherwise by name. */
+export function mapsUrl(place: Place): string {
+  const query = place.coords
+    ? `${place.coords.lat},${place.coords.lng}`
+    : `${place.name}, ${place.country === 'SN' ? 'Senegal' : 'The Gambia'}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+}

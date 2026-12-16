@@ -1,0 +1,124 @@
+[
+  {
+    "id": "first-24-hours",
+    "icon": "🛬",
+    "title": { "en": "Your first 24 hours", "fr": "Vos premières 24 heures" },
+    "summary": {
+      "en": "Cash, SIM, taxis: the short checklist for arrival day.",
+      "fr": "Espèces, carte SIM, taxis : la check-list du jour d'arrivée."
+    },
+    "body": {
+      "en": "- **Get some dalasi in cash.** Markets, taxis and small restaurants mostly take cash.\n- **Buy a local SIM** for cheap data on the coast.\n- **Save this app to your home screen** while you have a connection. It then works offline.\n- **Agree on the taxi fare before you get in.**\n- **Take the first evening easy.** Greet people, settle in, plan tomorrow.\n\n_Draft: details to be checked on the ground in January 2027._",
+      "fr": "- **Retirez quelques dalasis en espèces.** Marchés, taxis et petits restaurants acceptent surtout le liquide.\n- **Achetez une carte SIM locale** pour avoir des données à petit prix sur la côte.\n- **Ajoutez cette appli à votre écran d'accueil** tant que vous avez du réseau. Elle fonctionne ensuite hors ligne.\n- **Mettez-vous d'accord sur le prix du taxi avant de monter.**\n- **Prenez le premier soir tranquillement.** Saluez, installez-vous, préparez le lendemain.\n\n_Brouillon : détails à vérifier sur place en janvier 2027._"
+    },
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["airport: ATM and exchange options", "airport taxi fares", "where to buy a SIM at or near the airport"]
+  },
+  {
+    "id": "money-cash",
+    "icon": "💵",
+    "title": { "en": "Money & cash", "fr": "Argent et espèces" },
+    "summary": {
+      "en": "Dalasi, CFA francs, cards and mobile money.",
+      "fr": "Dalasi, franc CFA, cartes et mobile money."
+    },
+    "body": {
+      "en": "- The Gambia uses the **dalasi (GMD)**. Senegal uses the **West African CFA franc (XOF)**.\n- Daily life runs largely on **cash**: markets, taxis, guides, boat trips and small restaurants.\n- Locals use **mobile money** apps widely.\n- Carry **small notes**; change for big notes can be hard to find.\n\n### To check on the ground\n- ATMs that reliably take foreign cards, and their fees\n- Where cards are accepted (hotels, larger restaurants)\n- Whether visitors can realistically use mobile money\n\n_Draft._",
+      "fr": "- La Gambie utilise le **dalasi (GMD)**. Le Sénégal utilise le **franc CFA d'Afrique de l'Ouest (XOF)**.\n- La vie quotidienne fonctionne surtout **en espèces** : marchés, taxis, guides, sorties en bateau et petits restaurants.\n- Les habitants utilisent beaucoup les applis de **mobile money**.\n- Ayez des **petites coupures** ; la monnaie sur les gros billets est parfois difficile à trouver.\n\n### À vérifier sur place\n- Les distributeurs qui acceptent bien les cartes étrangères, et leurs frais\n- Où la carte est acceptée (hôtels, grands restaurants)\n- Si un visiteur peut vraiment utiliser le mobile money\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "getting-around",
+    "icon": "🚕",
+    "title": { "en": "Getting around", "fr": "Se déplacer" },
+    "summary": {
+      "en": "Green tourist taxis, yellow taxis, minibuses and ride apps.",
+      "fr": "Taxis touristiques verts, taxis jaunes, minibus et applis de VTC."
+    },
+    "body": {
+      "en": "- **Green tourist taxis** are licensed for visitors and wait outside hotels.\n- **Yellow taxis** and **shared minibuses** are what most locals use. Cheaper, but you'll need to know where you're going.\n- **Ride-hailing apps** now operate on the coast.\n- Always **agree on the fare first**.\n\n### To check on the ground\n- Typical fares between the main areas\n- Which ride app works best for visitors\n- Ferry Banjul–Barra: schedule and price\n\n_Draft._",
+      "fr": "- Les **taxis touristiques verts** sont agréés pour les visiteurs et attendent devant les hôtels.\n- Les **taxis jaunes** et les **minibus partagés** sont utilisés par la plupart des habitants. Moins chers, mais il faut savoir où l'on va.\n- Des **applis de VTC** fonctionnent désormais sur la côte.\n- **Mettez-vous toujours d'accord sur le prix avant.**\n\n### À vérifier sur place\n- Les tarifs habituels entre les principales zones\n- L'appli de VTC la plus pratique pour un visiteur\n- Le ferry Banjul–Barra : horaires et prix\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "official-guides",
+    "icon": "🪪",
+    "title": { "en": "Official guides", "fr": "Guides officiels" },
+    "summary": {
+      "en": "How to find a licensed guide and agree on a fair deal.",
+      "fr": "Trouver un guide agréé et convenir d'un prix juste."
+    },
+    "body": {
+      "en": "- **Official Tourist Guides (OTGs)** are trained, wear a uniform and carry a badge. They are licensed by the tourism authorities.\n- Agree on **the price and the route before you start**.\n- If you don't need a guide, a friendly \"no thank you\" is usually enough.\n\n### To check on the ground\n- How to check a guide's badge\n- Typical half-day and full-day rates\n- Where to find OTGs\n\n_Draft._",
+      "fr": "- Les **guides touristiques officiels (OTG)** sont formés, portent un uniforme et un badge. Ils sont agréés par les autorités du tourisme.\n- Convenez **du prix et du parcours avant de partir**.\n- Si vous n'avez pas besoin de guide, un « non merci » souriant suffit en général.\n\n### À vérifier sur place\n- Comment vérifier le badge d'un guide\n- Les tarifs habituels à la demi-journée et à la journée\n- Où trouver des OTG\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "staying-connected",
+    "icon": "📶",
+    "title": { "en": "Staying connected", "fr": "Rester connecté" },
+    "summary": {
+      "en": "Local SIM cards and where data works.",
+      "fr": "Cartes SIM locales et couverture réseau."
+    },
+    "body": {
+      "en": "- Local SIM cards from **Africell, QCell and Gamcel** are cheap and sold in shops and street kiosks.\n- Mobile data works well on the coast; it's **weaker upcountry and on the river**.\n- This app works **offline** once it has loaded.\n\n### To check on the ground\n- What you need to buy a SIM (ID?)\n- Price of a SIM and a data bundle\n- Which network covers upcountry best\n\n_Draft._",
+      "fr": "- Les cartes SIM locales **Africell, QCell et Gamcel** sont bon marché et vendues en boutique et dans les kiosques de rue.\n- Les données mobiles fonctionnent bien sur la côte ; c'est **plus faible à l'intérieur du pays et sur le fleuve**.\n- Cette appli fonctionne **hors ligne** une fois chargée.\n\n### À vérifier sur place\n- Ce qu'il faut pour acheter une SIM (pièce d'identité ?)\n- Le prix d'une SIM et d'un forfait de données\n- Le réseau qui couvre le mieux l'intérieur du pays\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "safety-etiquette",
+    "icon": "🤝",
+    "title": { "en": "Etiquette & staying safe", "fr": "Savoir-vivre et sécurité" },
+    "summary": {
+      "en": "Greetings, dress, photos and dealing with hustle.",
+      "fr": "Salutations, tenue, photos et sollicitations."
+    },
+    "body": {
+      "en": "- **Greetings matter.** Take a moment to greet people before asking for anything. See the Phrases tab.\n- The Gambia is a mostly Muslim country: **dress modestly** away from the beach.\n- **Ask before photographing people.**\n- On the beach and in resort areas, you may be approached by people offering to help. Most are just looking for work: be friendly but clear.\n\n_Draft._",
+      "fr": "- **Les salutations comptent.** Prenez le temps de saluer avant de demander quoi que ce soit. Voir l'onglet Phrases.\n- La Gambie est un pays majoritairement musulman : **tenue correcte** en dehors de la plage.\n- **Demandez avant de photographier les gens.**\n- Sur la plage et dans les zones touristiques, des personnes peuvent vous proposer leur aide. La plupart cherchent simplement du travail : soyez aimable mais clair.\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "crossing-into-senegal",
+    "icon": "🛂",
+    "title": { "en": "Crossing into Senegal", "fr": "Passer au Sénégal" },
+    "summary": {
+      "en": "Borders, currency and planning a side-trip.",
+      "fr": "Frontières, monnaie et préparation d'une escapade."
+    },
+    "body": {
+      "en": "- For Dakar and the Sine-Saloum delta, most travellers take the **Banjul–Barra ferry** and cross at the northern border.\n- Senegal uses the **CFA franc (XOF)**: have some before you need it.\n- Check **visa rules for your nationality** before you go.\n\n### To check on the ground\n- Border opening hours and what to expect\n- Ferry vs road via the Senegambia Bridge\n- Changing dalasi to CFA francs\n\n_Draft._",
+      "fr": "- Pour Dakar et le delta du Sine-Saloum, la plupart des voyageurs prennent le **ferry Banjul–Barra** puis passent la frontière au nord.\n- Le Sénégal utilise le **franc CFA (XOF)** : prévoyez-en avant d'en avoir besoin.\n- Vérifiez les **règles de visa pour votre nationalité** avant de partir.\n\n### À vérifier sur place\n- Les horaires de la frontière et le déroulement\n- Ferry ou route par le pont de la Sénégambie\n- Changer des dalasis en francs CFA\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft"
+  },
+  {
+    "id": "emergency",
+    "icon": "🆘",
+    "title": { "en": "Emergencies", "fr": "Urgences" },
+    "summary": {
+      "en": "Who to call and where to go.",
+      "fr": "Qui appeler et où aller."
+    },
+    "body": {
+      "en": "Emergency numbers, hospitals and clinics will be added **only after checking them with official sources**.\n\nIn the meantime, ask your hotel for their recommended clinic and save the number of your embassy.\n\n_Draft._",
+      "fr": "Les numéros d'urgence, hôpitaux et cliniques seront ajoutés **uniquement après vérification auprès de sources officielles**.\n\nEn attendant, demandez à votre hôtel la clinique qu'il recommande et enregistrez le numéro de votre ambassade.\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft",
+    "todo": ["police, ambulance, fire numbers from an official source", "main hospitals and private clinics on the coast", "embassy contacts (UK, NL, FR, US)"]
+  }
+]

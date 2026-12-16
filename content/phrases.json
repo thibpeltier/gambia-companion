@@ -1,0 +1,92 @@
+[
+  {
+    "id": "salaam",
+    "category": "greetings",
+    "en": "Hello (peace be upon you)",
+    "fr": "Bonjour (que la paix soit sur vous)",
+    "mandinka": "Salaam aleikum",
+    "wolof": "Salaam aleekum",
+    "status": "draft"
+  },
+  {
+    "id": "salaam-reply",
+    "category": "greetings",
+    "en": "Reply: and upon you peace",
+    "fr": "Réponse : et sur vous la paix",
+    "mandinka": "Maleikum salaam",
+    "wolof": "Maalekum salaam",
+    "status": "draft"
+  },
+  {
+    "id": "is-there-peace",
+    "category": "greetings",
+    "en": "Is there peace? (everyday greeting)",
+    "fr": "Ça va, la paix ? (salutation courante)",
+    "mandinka": "Kaira be?",
+    "wolof": "Jàmm nga am?",
+    "status": "draft"
+  },
+  {
+    "id": "peace-only",
+    "category": "greetings",
+    "en": "Peace only (reply)",
+    "fr": "La paix seulement (réponse)",
+    "mandinka": "Kaira dorong",
+    "wolof": "Jàmm rekk",
+    "status": "draft"
+  },
+  {
+    "id": "how-are-you",
+    "category": "greetings",
+    "en": "How are you?",
+    "fr": "Comment ça va ?",
+    "mandinka": null,
+    "wolof": "Nanga def?",
+    "status": "draft"
+  },
+  {
+    "id": "thank-you",
+    "category": "courtesy",
+    "en": "Thank you",
+    "fr": "Merci",
+    "mandinka": "Abaraka",
+    "wolof": "Jërëjëf",
+    "status": "draft"
+  },
+  {
+    "id": "yes",
+    "category": "courtesy",
+    "en": "Yes",
+    "fr": "Oui",
+    "mandinka": "Haa",
+    "wolof": "Waaw",
+    "status": "draft"
+  },
+  {
+    "id": "no",
+    "category": "courtesy",
+    "en": "No",
+    "fr": "Non",
+    "mandinka": "Hani",
+    "wolof": "Déedéet",
+    "status": "draft"
+  },
+  {
+    "id": "sorry",
+    "category": "courtesy",
+    "en": "Sorry / excuse me",
+    "fr": "Pardon / excusez-moi",
+    "mandinka": null,
+    "wolof": "Baal ma",
+    "status": "draft"
+  },
+  {
+    "id": "how-much",
+    "category": "shopping",
+    "en": "How much is it?",
+    "fr": "C'est combien ?",
+    "mandinka": null,
+    "wolof": "Ñaata la?",
+    "status": "draft"
+  }
+]
