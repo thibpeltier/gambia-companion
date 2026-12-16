@@ -7,7 +7,8 @@ import { useEffect, useState } from 'react';
 export type Route =
   | { name: 'home' }
   | { name: 'explore'; category?: string }
-  | { name: 'place'; id: string }
+  /** `from`: the place whose "Close by" list led here, so Back returns to it. */
+  | { name: 'place'; id: string; from?: string }
   | { name: 'practical' }
   | { name: 'guide'; id: string }
   | { name: 'prices' }
@@ -16,13 +17,14 @@ export type Route =
   | { name: 'settings' };
 
 export function parseHash(hash: string): Route {
-  const [, first = '', second = ''] = hash.replace(/^#/, '').split('/');
+  const [, first = '', second = '', third = '', fourth = ''] = hash.replace(/^#/, '').split('/');
   const id = decodeURIComponent(second);
   switch (first) {
     case 'explore':
       return id ? { name: 'explore', category: id } : { name: 'explore' };
     case 'place':
-      return id ? { name: 'place', id } : { name: 'explore' };
+      if (!id) return { name: 'explore' };
+      return third === 'from' && fourth ? { name: 'place', id, from: decodeURIComponent(fourth) } : { name: 'place', id };
     case 'practical':
       return { name: 'practical' };
     case 'guide':
@@ -44,7 +46,9 @@ export const href = {
   home: () => '#/',
   /** Optionally pre-filtered by category: #/explore/stay */
   explore: (category?: string) => (category ? `#/explore/${encodeURIComponent(category)}` : '#/explore'),
-  place: (id: string) => `#/place/${encodeURIComponent(id)}`,
+  /** #/place/<id>, or #/place/<id>/from/<other-id> when opened from another place's "Close by" */
+  place: (id: string, from?: string) =>
+    `#/place/${encodeURIComponent(id)}` + (from ? `/from/${encodeURIComponent(from)}` : ''),
   practical: () => '#/practical',
   guide: (id: string) => `#/guide/${encodeURIComponent(id)}`,
   prices: () => '#/prices',

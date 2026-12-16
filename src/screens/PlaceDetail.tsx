@@ -1,8 +1,9 @@
 import { CreditedPhoto, Gallery } from '../components/Gallery';
 import { Icon } from '../components/Icon';
+import { PlaceCard } from '../components/PlaceCard';
 import { PlaceMeta } from '../components/PlaceMeta';
 import { StatusBadge } from '../components/StatusBadge';
-import { findPlace, mapsUrl, placeIcon } from '../content';
+import { closeBy, findPlace, mapsUrl, placeIcon } from '../content';
 import type { Localized } from '../content/schema';
 import { useI18n } from '../i18n';
 import { useSaved } from '../saved';
@@ -16,6 +17,7 @@ export function PlaceDetail({ id }: { id: string }) {
 
   const saved = isSaved(place.id);
   const maps = mapsUrl(place);
+  const nearby = closeBy(place);
   const fact = (label: string, value: Localized | null) => (
     <div className="fact">
       <dt>{label}</dt>
@@ -68,6 +70,18 @@ export function PlaceDetail({ id }: { id: string }) {
         {fact(t('place.bestTime'), place.bestTime)}
         {fact(t('place.gettingThere'), place.gettingThere)}
       </dl>
+
+      {nearby.length > 0 && (
+        <section className="close-by" aria-labelledby="close-by-title">
+          <h2 id="close-by-title">{t('place.closeBy')}</h2>
+          <p className="muted small">{t('place.closeByNote')}</p>
+          <div className="list">
+            {nearby.map((p) => (
+              <PlaceCard key={p.id} place={p} compact from={place.id} />
+            ))}
+          </div>
+        </section>
+      )}
     </article>
   );
 }

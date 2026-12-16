@@ -5,10 +5,11 @@ import { href } from '../router';
 import { Icon } from './Icon';
 import { PlaceMeta } from './PlaceMeta';
 
-export function PlaceCard({ place }: { place: Place }) {
+/** `compact`: name and meta only (Close by). `from`: the place this card is listed on. */
+export function PlaceCard({ place, compact = false, from }: { place: Place; compact?: boolean; from?: string }) {
   const { loc } = useI18n();
   return (
-    <a className="place-card" href={href.place(place.id)}>
+    <a className={compact ? 'place-card compact' : 'place-card'} href={href.place(place.id, from)}>
       <div className={`place-thumb cat-${place.category}`} aria-hidden="true">
         <span>{placeIcon(place)}</span>
         {place.photos[0] && (
@@ -24,7 +25,7 @@ export function PlaceCard({ place }: { place: Place }) {
       <div className="place-body">
         <PlaceMeta place={place} />
         <div className="place-name">{place.name}</div>
-        <p className="place-summary">{loc(place.summary)}</p>
+        {!compact && <p className="place-summary">{loc(place.summary)}</p>}
       </div>
       <span className="chevron" aria-hidden="true">
         <Icon name="chevron" size={18} />

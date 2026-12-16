@@ -1,0 +1,33 @@
+{
+  "about": "Which areas are next to each other, for the 'Close by' section on place pages. weight: 0 = same spot, 0.5 = a short walk, 1 = next area along, 1.5-2 = a short drive. Weights add up along a route; places more than 2 apart are not shown as close by. Area names must match the places' area field exactly. Areas with no link (e.g. upriver camps) simply show no 'Close by' section.",
+  "links": [
+    { "a": "Banjul", "b": "Bakau", "weight": 1.5 },
+    { "a": "Bakau", "b": "Cape Point", "weight": 0.5 },
+    { "a": "Bakau", "b": "Fajara", "weight": 1 },
+    { "a": "Fajara", "b": "Kairaba Avenue", "weight": 0.5 },
+    { "a": "Kairaba Avenue", "b": "Serrekunda", "weight": 1 },
+    { "a": "Fajara", "b": "Kotu", "weight": 1 },
+    { "a": "Serrekunda", "b": "Kotu", "weight": 1 },
+    { "a": "Serrekunda", "b": "Kololi", "weight": 1.5 },
+    { "a": "Kotu", "b": "Kololi", "weight": 1 },
+    { "a": "Kotu", "b": "Kololi / Senegambia strip", "weight": 1 },
+    { "a": "Kololi", "b": "Kololi / Senegambia strip", "weight": 0 },
+    { "a": "Kololi", "b": "Bijilo", "weight": 0.5 },
+    { "a": "Kololi / Senegambia strip", "b": "Bijilo", "weight": 0.5 },
+    { "a": "Bijilo", "b": "Brusubi", "weight": 1 },
+    { "a": "Bijilo", "b": "Brufut", "weight": 1 },
+    { "a": "Brusubi", "b": "Brufut", "weight": 1 },
+    { "a": "Brufut", "b": "Batokunku", "weight": 1 },
+    { "a": "Brufut", "b": "Tanji", "weight": 1.5 },
+    { "a": "Batokunku", "b": "Tanji", "weight": 1 },
+    { "a": "Tanji", "b": "Tujereng", "weight": 1 },
+    { "a": "Tujereng", "b": "Sanyang", "weight": 1 },
+    { "a": "Sanyang", "b": "Gunjur", "weight": 1.5 },
+    { "a": "Gunjur", "b": "Kartong", "weight": 1.5 },
+    { "a": "Serrekunda", "b": "Lamin", "weight": 1.5 },
+    { "a": "Serrekunda", "b": "Abuko", "weight": 1.5 },
+    { "a": "Lamin", "b": "Abuko", "weight": 0.5 },
+    { "a": "Abuko", "b": "Makasutu", "weight": 2 },
+    { "a": "Janjanbureh", "b": "River Gambia National Park", "weight": 2 }
+  ]
+}

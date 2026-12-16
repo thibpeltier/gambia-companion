@@ -59,6 +59,8 @@ export const en = {
   'place.saved': 'Saved',
   'place.notFound': "We couldn't find that place.",
   'place.forKids': 'Good for kids',
+  'place.closeBy': 'Close by',
+  'place.closeByNote': 'In the same area or a neighbouring one.',
 
   'gallery.title': 'Photos & videos',
   'gallery.photoBy': 'Photo: {credit} · {license}',
