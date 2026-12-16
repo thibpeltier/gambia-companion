@@ -50,7 +50,7 @@ Owner: T. T will be on the ground in The Gambia Jan 1 – Feb 3, 2027 to gather 
 
 ## Content model (`/content`)
 See `src/content/schema.ts` for the exact shape. Summary:
-- **Places:** `id`, `name`, `category` (beach, nature, wildlife, culture, history, food = "Eat & drink", nightlife, market, excursion, activity, kids), `area` or null (null = not tied to one place yet, e.g. "a boat trip" before an operator is chosen; the Maps button is hidden then), `country` (GM | SN), `coords` or null, `summary`, `tips`, `typicalCost`, `bestTime`, `gettingThere`, `photos`, `lastVerified`, `status` (draft | verified), `todo`
+- **Places:** `id`, `name`, `category` (food = "Eat & drink", stay, beach, nature, wildlife, culture, history, market, excursion, activity, kids, nightlife), `stayType` for stays only (hotel, resort, boutique, bnb, guesthouse, lodge, camp, villa), `area` or null (null = not tied to one place yet, e.g. "a boat trip" before an operator is chosen; the Maps button is hidden then), `country` (GM | SN), `coords` or null, `summary`, `tips`, `typicalCost`, `bestTime`, `gettingThere`, `photos`, `lastVerified`, `status` (draft | verified), `todo`
 - Details found online but not yet checked (hours, prices) go in `todo` as "reported: …", never in the visible fields.
 - **Guides:** practical articles (money & cash, getting around, official guides, staying connected, safety & etiquette, crossing into Senegal, emergency contacts, first 24 hours). Markdown body in `en`/`fr`.
 - **Prices:** `item`, `category`, `min`, `max`, `currency` (GMD | XOF), `note`, `lastVerified`, `status`
@@ -64,8 +64,8 @@ The UI shows "last checked <date>" on verified facts and "not yet verified" on d
 Only T sets `status: "verified"`, and it requires `lastVerified`.
 
 ## MVP screens
-1. **Home**: quick links (Explore, Practical, Prices, Phrases), the "first 24 hours" guide, a few featured places
-2. **Explore**: list with filters by category and area; search
+1. **Home**: quick links (Explore, Eat & drink, Stay, Practical, Prices, Phrases), the "first 24 hours" guide, a few featured places
+2. **Explore**: list with filters by category and area; search. `#/explore/<category>` opens it pre-filtered (Eat & drink and Stay links use this); a place's back link returns to its category.
 3. **Place detail**: summary, tips, typical cost, getting there, open in maps, save
 4. **Practical**: guides list → guide detail (markdown)
 5. **Prices**: grouped "what things should cost" table

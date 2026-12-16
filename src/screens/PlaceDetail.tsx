@@ -1,4 +1,5 @@
 import { Icon } from '../components/Icon';
+import { PlaceMeta } from '../components/PlaceMeta';
 import { StatusBadge } from '../components/StatusBadge';
 import { categoryIcon, findPlace, mapsUrl } from '../content';
 import type { Localized } from '../content/schema';
@@ -31,11 +32,7 @@ export function PlaceDetail({ id }: { id: string }) {
         )}
       </div>
 
-      <p className="place-meta">
-        {t(`category.${place.category}`)}
-        {place.area && <> · {place.area}</>}
-        {place.country === 'SN' && <> · {t('country.SN')}</>}
-      </p>
+      <PlaceMeta place={place} as="p" />
       <h1 className="page-title">{place.name}</h1>
       <StatusBadge status={place.status} lastVerified={place.lastVerified} />
 

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { findPlace } from '../content';
 import { useI18n } from '../i18n';
 import type { MessageKey } from '../i18n/en';
 import { href, type Route } from '../router';
@@ -16,7 +17,8 @@ const tabs: Array<{ key: MessageKey; icon: IconName; to: string; match: Route['n
 function parentOf(route: Route): string | null {
   switch (route.name) {
     case 'place':
-      return href.explore();
+      // Back to the list this place belongs to (e.g. Stay), not the unfiltered one.
+      return href.explore(findPlace(route.id)?.category);
     case 'guide':
     case 'prices':
       return href.practical();

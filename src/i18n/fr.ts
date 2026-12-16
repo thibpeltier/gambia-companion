@@ -39,6 +39,16 @@ export const fr: Record<MessageKey, string> = {
   'category.excursion': 'Excursions',
   'category.activity': 'Activités',
   'category.kids': 'Pour les enfants',
+  'category.stay': 'Se loger',
+
+  'stay.hotel': 'Hôtel',
+  'stay.resort': 'Hôtel de plage',
+  'stay.boutique': 'Hôtel de charme',
+  'stay.bnb': "Chambre d'hôtes",
+  'stay.guesthouse': "Maison d'hôtes",
+  'stay.lodge': 'Lodge',
+  'stay.camp': 'Campement',
+  'stay.villa': 'Villas',
 
   'country.SN': 'Sénégal',
 

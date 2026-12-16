@@ -588,5 +588,986 @@
       "price per class",
       "booking needed?"
     ]
+  },
+  {
+    "id": "ngala-lodge-restaurant",
+    "name": "Ngala Lodge restaurant",
+    "category": "food",
+    "area": "Fajara",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Upmarket restaurant at Ngala Lodge in Fajara, with seafood and international dishes.",
+      "fr": "Restaurant haut de gamme du Ngala Lodge à Fajara : poisson, fruits de mer et cuisine internationale."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "booking needed?",
+      "price range (reported upmarket)",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "butchers-shop",
+    "name": "Butcher's Shop",
+    "category": "food",
+    "area": "Kairaba Avenue",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Moroccan and international cooking on Kairaba Avenue in Fajara.",
+      "fr": "Cuisine marocaine et internationale sur l'avenue Kairaba, à Fajara."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "gidas-garden",
+    "name": "Gida's Garden",
+    "category": "food",
+    "area": "Fajara",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Open-sided garden restaurant in Fajara with European classics; known locally for its meat dishes.",
+      "fr": "Restaurant-jardin ouvert à Fajara, aux classiques européens ; réputé localement pour ses viandes."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "mamas-fajara",
+    "name": "Mama's",
+    "category": "food",
+    "area": "Fajara",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Long-running Fajara favourite with a big menu of comfort food: brochettes, grilled fish, pasta, salads.",
+      "fr": "Une institution de Fajara avec une grande carte de plats réconfortants : brochettes, poisson grillé, pâtes, salades."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "still open?",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "yosh",
+    "name": "Yosh",
+    "category": "food",
+    "area": "Fajara",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Unusual mix of Caribbean, creole, sushi and soul food in Fajara.",
+      "fr": "Un mélange original de cuisine caribéenne, créole, sushis et soul food à Fajara."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "el-sol",
+    "name": "El Sol",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Mexican restaurant and steakhouse near the Senegambia strip: enchiladas, fajitas, grills.",
+      "fr": "Restaurant mexicain et steakhouse près du Senegambia strip : enchiladas, fajitas, grillades."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "shiraz",
+    "name": "Shiraz",
+    "category": "food",
+    "area": "Kotu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Lebanese restaurant with mezze and home-made desserts, and a bar.",
+      "fr": "Restaurant libanais : mezzés, desserts maison, et un bar."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "confirm area (reported South Kotu)",
+      "coords",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "timbuk2",
+    "name": "Timbuk2",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Well-rated restaurant in Kololi serving African dishes and seafood.",
+      "fr": "Restaurant bien noté à Kololi : plats africains et fruits de mer."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "luigis",
+    "name": "Luigi's",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Italian restaurant close to Kololi beach, known for its pizzas and ice cream.",
+      "fr": "Restaurant italien près de la plage de Kololi, connu pour ses pizzas et ses glaces."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "darboes",
+    "name": "Darboe's",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Popular, good-value restaurant serving Gambian dishes alongside European ones.",
+      "fr": "Restaurant populaire et abordable, plats gambiens et européens."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "confirm area (listed in Kololi and on the Trans-Gambia Highway, Serrekunda)",
+      "coords",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "mango-indian-kitchen",
+    "name": "Mango Indian Global Kitchen",
+    "category": "food",
+    "area": "Kololi / Senegambia strip",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Indian and international restaurant and bar on the Senegambia strip.",
+      "fr": "Restaurant-bar indien et international sur le Senegambia strip."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "illys-cafe",
+    "name": "Illy's Café",
+    "category": "food",
+    "area": "Kololi / Senegambia strip",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Relaxed café at the entrance of The Village in Kololi: good coffee and much-loved sandwiches.",
+      "fr": "Café détendu à l'entrée de The Village à Kololi : bon café et sandwichs très appréciés."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price of a coffee",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "cassys-cafe",
+    "name": "Cassy's Café",
+    "category": "food",
+    "area": "Kololi / Senegambia strip",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Café-restaurant and patisserie at The Village: real coffee, pastries, smoothies and breakfast.",
+      "fr": "Café-restaurant et pâtisserie à The Village : vrai café, pâtisseries, smoothies et petit-déjeuner."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price of a coffee",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "la-parisienne",
+    "name": "La Parisienne",
+    "category": "food",
+    "area": "Kairaba Avenue",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Air-conditioned patisserie and café in Fajara: croissants, espresso, sandwiches and light meals.",
+      "fr": "Pâtisserie-café climatisée à Fajara : croissants, expresso, sandwichs et repas légers."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords (reported 61 Kairaba Avenue)",
+      "opening hours",
+      "price of a coffee",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "gaya-art-cafe",
+    "name": "Gaya Art Café",
+    "category": "food",
+    "area": "Kololi / Senegambia strip",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Arty café with healthy, vegetarian-friendly food, a calm change from the busy strip.",
+      "fr": "Café artistique à la cuisine saine et végétarienne, une pause au calme loin de l'agitation du strip."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "still open?",
+      "coords",
+      "opening hours",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "solomons-beach-bar",
+    "name": "Solomon's Beach Bar",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Beach bar and restaurant on Kololi beach, with grilled fish and chicken.",
+      "fr": "Bar-restaurant sur la plage de Kololi, poisson et poulet grillés."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "barbecue night (reported Tuesdays in season)",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "kotu-point-beach-bar",
+    "name": "Kotu Point Beach Bar",
+    "category": "food",
+    "area": "Kotu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Quiet beach bar at Kotu Point: cold drinks, simple food and peace.",
+      "fr": "Bar de plage tranquille à Kotu Point : boissons fraîches, cuisine simple et calme."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "playa-del-sol",
+    "name": "Playa del Sol",
+    "category": "food",
+    "area": "Kotu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Relaxed beach restaurant on Kotu beach, a good spot for breakfast.",
+      "fr": "Restaurant de plage décontracté sur la plage de Kotu, idéal pour le petit-déjeuner."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "calypso-cape-point",
+    "name": "Calypso",
+    "category": "food",
+    "area": "Cape Point",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Beach bar and restaurant at Cape Point.",
+      "fr": "Bar-restaurant de plage à Cape Point."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "what it's like now",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "jungle-beach-bar",
+    "name": "Jungle Beach Bar",
+    "category": "food",
+    "area": "Sanyang",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Beach bar on Sanyang's golden sands, known for fresh lobster and seafood.",
+      "fr": "Bar de plage sur le sable doré de Sanyang, réputé pour sa langouste et ses fruits de mer."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "still open?",
+      "coords",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "jazz-cafe-senegambia",
+    "name": "Jazz Café",
+    "category": "nightlife",
+    "area": "Kololi / Senegambia strip",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Lively bar on the Senegambia strip with a local crowd, cheap beer, and jazz and African music late into the night.",
+      "fr": "Bar animé du Senegambia strip, public local, bière bon marché, jazz et musiques africaines jusque tard."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "aquarius-kololi",
+    "name": "Aquarius",
+    "category": "nightlife",
+    "area": "Kololi / Senegambia strip",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Small, smart nightclub just off the Senegambia strip, popular with locals and visitors.",
+      "fr": "Petite boîte de nuit chic juste à côté du Senegambia strip, appréciée des locaux comme des visiteurs."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours and entry price",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "coco-ocean-resort",
+    "name": "Coco Ocean Resort & Spa",
+    "category": "stay",
+    "stayType": "resort",
+    "area": "Bijilo",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Luxury beach resort with Moorish-style architecture, a spa and a pool, a short walk from Bijilo beach.",
+      "fr": "Hôtel de luxe en bord de mer à l'architecture d'inspiration mauresque, avec spa et piscine, à quelques pas de la plage de Bijilo."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "ngala-lodge",
+    "name": "Ngala Lodge",
+    "category": "stay",
+    "stayType": "boutique",
+    "area": "Fajara",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Small boutique hotel in Fajara with a well-known restaurant.",
+      "fr": "Petit hôtel de charme à Fajara, à la table réputée."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "adults only?",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "majula-boutique-hotel",
+    "name": "Majula Boutique Hotel",
+    "category": "stay",
+    "stayType": "boutique",
+    "area": "Fajara",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Boutique hotel on Atlantic Boulevard with a pool, a garden and a restaurant serving Gambian food.",
+      "fr": "Hôtel de charme sur l'Atlantic Boulevard avec piscine, jardin et restaurant de cuisine gambienne."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "hibiscus-house",
+    "name": "Hibiscus House",
+    "category": "stay",
+    "stayType": "boutique",
+    "area": "Brufut",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Small boutique guesthouse in Brufut village with spacious suites and a pool. You'll need transport to the beach.",
+      "fr": "Petite maison d'hôtes de charme dans le village de Brufut, suites spacieuses et piscine. Il faut un transport pour la plage."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "tamala-beach-resort",
+    "name": "Tamala Beach Resort",
+    "category": "stay",
+    "stayType": "resort",
+    "area": "Kotu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Beach resort a few steps from Kotu beach, with a pool, a gym and a Sunday brunch.",
+      "fr": "Hôtel de plage à quelques pas de la plage de Kotu, avec piscine, salle de sport et brunch le dimanche."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "family-friendly?",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "kololi-beach-resort",
+    "name": "Kololi Beach Resort",
+    "category": "stay",
+    "stayType": "resort",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Resort near the Senegambia area with family pools and a private beach.",
+      "fr": "Complexe près de Senegambia, avec piscines familiales et plage privée."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "leybato",
+    "name": "Leybato",
+    "category": "stay",
+    "stayType": "guesthouse",
+    "area": "Fajara",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Laid-back beachside spot in Fajara with hammocks.",
+      "fr": "Adresse décontractée en bord de plage à Fajara, avec hamacs."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "confirm it still has rooms",
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "villa-calliandra",
+    "name": "B&B Villa Calliandra",
+    "category": "stay",
+    "stayType": "bnb",
+    "area": "Bijilo",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Bed and breakfast in Bijilo with a pool and bike hire.",
+      "fr": "Chambre d'hôtes à Bijilo avec piscine et location de vélos."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "airport transfer?",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "holiday-villas",
+    "name": "Holiday villas",
+    "category": "stay",
+    "stayType": "villa",
+    "area": null,
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Brufut, Bijilo and Kerr Serign have many private villas with pools for rent. Our pick of specific villas is coming.",
+      "fr": "Brufut, Bijilo et Kerr Serign comptent de nombreuses villas privées avec piscine à louer. Notre sélection arrive bientôt."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "pick 2–3 villas to recommend (visit them)",
+      "where to book",
+      "typical price per night"
+    ]
+  },
+  {
+    "id": "footsteps-eco-lodge",
+    "name": "Footsteps Eco-Lodge",
+    "category": "stay",
+    "stayType": "lodge",
+    "area": "Gunjur",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Adults-only eco-lodge between Gunjur village and the forest, with a natural pool and a short walk to a quiet beach.",
+      "fr": "Éco-lodge réservé aux adultes entre le village de Gunjur et la forêt, avec piscine naturelle, à quelques minutes à pied d'une plage tranquille."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "sandele-eco-retreat",
+    "name": "Sandele Eco Retreat",
+    "category": "stay",
+    "stayType": "lodge",
+    "area": "Kartong",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Eco-retreat on the ocean near Kartong, in the quiet far south of the coast.",
+      "fr": "Éco-retraite face à l'océan près de Kartong, dans le sud tranquille de la côte."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "mandina-lodges",
+    "name": "Mandina Lodges",
+    "category": "stay",
+    "stayType": "lodge",
+    "area": "Makasutu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Luxury eco-lodges on a mangrove creek in the Makasutu forest, including floating lodges. No Wi-Fi or TV: birds, boats and quiet.",
+      "fr": "Éco-lodges de luxe sur un bras de mangrove dans la forêt de Makasutu, dont des lodges flottants. Ni Wi-Fi ni télé : oiseaux, pirogues et calme."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "minimum child age (reported 15)",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "tendaba-camp",
+    "name": "Tendaba Camp",
+    "category": "stay",
+    "stayType": "camp",
+    "area": "Tendaba",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "The country's first inland hotel, on the south bank of the river: simple rooms and the usual base for pirogue trips into the wetlands across the river.",
+      "fr": "Le premier hôtel de l'intérieur du pays, sur la rive sud du fleuve : chambres simples et point de départ habituel des sorties en pirogue dans les zones humides de l'autre rive."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "boat trip prices",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "bintang-bolong-lodge",
+    "name": "Bintang Bolong Lodge",
+    "category": "stay",
+    "stayType": "lodge",
+    "area": "Bintang",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Lodge of huts on the Bintang Bolong, a creek off the River Gambia.",
+      "fr": "Lodge de cases sur le Bintang Bolong, un affluent du fleuve Gambie."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "still open?",
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "chimp-rehab-camp",
+    "name": "Chimp Rehabilitation Project Camp",
+    "category": "stay",
+    "stayType": "camp",
+    "area": "River Gambia National Park",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Tented camp inside River Gambia National Park, home to the chimpanzee rehabilitation project.",
+      "fr": "Camp sous tente dans le parc national du fleuve Gambie, où vit le projet de réhabilitation des chimpanzés."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "how to book",
+      "price per night",
+      "how to get there",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "talamanca-lodge",
+    "name": "Talamanca Lodge",
+    "category": "stay",
+    "stayType": "lodge",
+    "area": "Janjanbureh",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Small riverbank lodge on Janjanbureh Island.",
+      "fr": "Petit lodge au bord du fleuve sur l'île de Janjanbureh."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "still open?",
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "camping-sitaba",
+    "name": "Camping Sitaba Lodge",
+    "category": "stay",
+    "stayType": "lodge",
+    "area": "Janjanbureh",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Lodge near Janjanbureh with a restaurant, bar and garden.",
+      "fr": "Lodge près de Janjanbureh avec restaurant, bar et jardin."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "honest take (visit or stay)"
+    ]
   }
 ]

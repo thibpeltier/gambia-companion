@@ -1,18 +1,31 @@
 import { useMemo, useState } from 'react';
 import { Icon } from '../components/Icon';
 import { PlaceCard } from '../components/PlaceCard';
-import { areas, placeCategories, places } from '../content';
+import { areas, isPlaceCategory, placeCategories, places } from '../content';
 import type { PlaceCategory } from '../content/schema';
 import { useI18n } from '../i18n';
+import { href } from '../router';
 
 /** Lowercase and strip accents so "senegal" finds "Sénégal". */
 const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
-export function Explore() {
+export function Explore({ initialCategory }: { initialCategory?: string }) {
   const { t, loc } = useI18n();
   const [query, setQuery] = useState('');
-  const [category, setCategory] = useState<PlaceCategory | 'all'>('all');
+  const [category, setCategoryState] = useState<PlaceCategory | 'all'>(
+    isPlaceCategory(initialCategory) ? initialCategory : 'all',
+  );
   const [area, setArea] = useState('all');
+
+  // Keep the filter in the URL (without adding history entries) so links and reloads keep it.
+  const setCategory = (c: PlaceCategory | 'all') => {
+    setCategoryState(c);
+    try {
+      history.replaceState(null, '', href.explore(c === 'all' ? undefined : c));
+    } catch {
+      // Not fatal: the filter just won't be in the URL.
+    }
+  };
 
   // Only offer categories that have at least one place.
   const usedCategories = placeCategories.filter((c) => places.some((p) => p.category === c));
@@ -29,7 +42,7 @@ export function Explore() {
 
   return (
     <>
-      <h1 className="page-title">{t('explore.title')}</h1>
+      <h1 className="page-title">{category === 'all' ? t('explore.title') : t(`category.${category}`)}</h1>
 
       <label className="search">
         <Icon name="search" size={18} />
