@@ -19,7 +19,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/abuko-nature-reserve/commons-1.webp",
+        "credit": "Atamari",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_001.jpg"
+      },
+      {
+        "src": "photos/abuko-nature-reserve/commons-2.webp",
+        "credit": "Leonora (Ellie) Enking from East Preston, United Kingdom",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Abuko_Nature_Reserve_(4380022671).jpg"
+      },
+      {
+        "src": "photos/abuko-nature-reserve/commons-3.webp",
+        "credit": "Leonora (Ellie) Enking from East Preston, United Kingdom",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Abuko_Nature_Reserve_(4380024731).jpg"
+      }
+    ],
     "featured": true,
     "forKids": true,
     "lastVerified": null,
@@ -87,7 +106,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/tanji-fishing-beach/commons-1.webp",
+        "credit": "Mark Hodson Photos",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fishing_boat,_Tanji,_The_Gambia_(15600641374).jpg"
+      },
+      {
+        "src": "photos/tanji-fishing-beach/commons-2.webp",
+        "credit": "Niels Elgaard Larsen - User: (WT-shared) Elgaard at wts wikivoyage",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TanjiBeachShelter.jpg"
+      },
+      {
+        "src": "photos/tanji-fishing-beach/commons-3.webp",
+        "credit": "tjabeljan",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:GambiaTanji030_(31211660606).jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -179,7 +217,20 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/sanyang-beach/commons-1.webp",
+        "credit": "Mike Rosenberg from London, England",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sanyang_Beach_(2345385652).jpg"
+      },
+      {
+        "src": "photos/sanyang-beach/commons-2.webp",
+        "credit": "Frederic Baiges",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sanyang_Beach.jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -231,7 +282,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/janjanbureh/commons-1.webp",
+        "credit": "Wmtribe2015",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:RiverGambia_Janjanbureh_20190122_Ferry.jpg"
+      },
+      {
+        "src": "photos/janjanbureh/commons-2.webp",
+        "credit": "Wmtribe2015",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:RiverGambia_Janjanbureh_20190121_FerryCrossing.jpg"
+      },
+      {
+        "src": "photos/janjanbureh/commons-3.webp",
+        "credit": "Wmtribe2015",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:RiverGambia_Janjanbureh_20190122_Riverbank.jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -261,7 +331,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/sine-saloum-delta/commons-1.webp",
+        "credit": "Issiaga0",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9gal,_dans_le_Delta_du_Sine_Saloum_02.jpg"
+      },
+      {
+        "src": "photos/sine-saloum-delta/commons-2.webp",
+        "credit": "Issiaga0",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9gal,_dans_le_Delta_du_Sine_Saloum_03.jpg"
+      },
+      {
+        "src": "photos/sine-saloum-delta/commons-3.webp",
+        "credit": "Issiaga0",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9gal,_dans_le_Delta_du_Sine_Saloum_01.jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1117,7 +1206,14 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/jungle-beach-bar/commons-1.webp",
+        "credit": "Mike Rosenberg from London, England",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kebba%27s_Jungle_Bar_(2345382500).jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1192,7 +1288,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/coco-ocean-resort/commons-1.webp",
+        "credit": "Tjeerd Wiersma from Amsterdam, The Netherlands",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coco_Ocean_Resort_%26_Spa_(The_Gambia)_(23707583812).jpg"
+      },
+      {
+        "src": "photos/coco-ocean-resort/commons-2.webp",
+        "credit": "Tjeerd Wiersma from Amsterdam, The Netherlands",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coco_Ocean_Resort_%26_Spa_(The_Gambia)_(23748031711).jpg"
+      },
+      {
+        "src": "photos/coco-ocean-resort/commons-3.webp",
+        "credit": "Tjeerd Wiersma from Amsterdam, The Netherlands",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coco_Ocean_Resort_%26_Spa_(The_Gambia)_(23458218449).jpg"
+      }
+    ],
     "instagram": {
       "account": "cocooceangambia"
     },
@@ -1485,7 +1600,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/mandina-lodges/commons-1.webp",
+        "credit": "Mark Hodson Photos",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mandina_Lodges,_The_Gambia_(16035682540).jpg"
+      },
+      {
+        "src": "photos/mandina-lodges/commons-2.webp",
+        "credit": "Forbes Johnston from Winchester, UK",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Floating_Lodges_-_reflections_at_twilight,_Mandina,_Makasutu,_The_Gambia_(6646130779).jpg"
+      },
+      {
+        "src": "photos/mandina-lodges/commons-3.webp",
+        "credit": "Forbes Johnston from Winchester, UK",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fisherman_going_to_work_at_dawn,_Mandina_Lodges,_Makasutu,_The_Gambia_(6646637059).jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1537,7 +1671,14 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/bintang-bolong-lodge/commons-1.webp",
+        "credit": "photo by: Sebastian Reinelt",
+        "license": "CC BY-SA 1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bintang_bolong_lod_galleryfull.jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1644,7 +1785,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/bijilo-forest-park/commons-3.webp",
+        "credit": "Stefania Bertorelle",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bijilo-national-park-gambia.JPG"
+      },
+      {
+        "src": "photos/bijilo-forest-park/commons-1.webp",
+        "credit": "Kreuzberger",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Termitenh%C3%BCgel_Bijilo_Forest_Park.jpg"
+      },
+      {
+        "src": "photos/bijilo-forest-park/commons-2.webp",
+        "credit": "Mark Hodson Photos",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bijilo_Forest_Park_(Monkey_Park),_Senegambia,_The_Gambia_(15603186973).jpg"
+      }
+    ],
     "icon": "🐒",
     "forKids": true,
     "lastVerified": null,
@@ -1731,7 +1891,20 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/dream-park/commons-1.webp",
+        "credit": "Mohamed Ouda",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dream_park_2.JPG"
+      },
+      {
+        "src": "photos/dream-park/commons-3.webp",
+        "credit": "Mohamed Ouda",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dream_park_3.JPG"
+      }
+    ],
     "icon": "🎠",
     "lastVerified": null,
     "status": "draft",
@@ -1894,7 +2067,14 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/kombo-beach-hotel/commons-1.webp",
+        "credit": "Vkreay",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kombo_Beach_Hotel.jpg"
+      }
+    ],
     "instagram": {
       "account": "kombobeach"
     },
@@ -1948,7 +2128,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/kololi-beach/commons-1.webp",
+        "credit": "No machine-readable author provided. Kotoviski assumed (based on copyright claim",
+        "license": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Gambia_kololi_beach.jpg"
+      },
+      {
+        "src": "photos/kololi-beach/commons-2.webp",
+        "credit": "WildRedHed",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kotu_%26_Kololi_beaches,_Gambia_(17409682506).jpg"
+      },
+      {
+        "src": "photos/kololi-beach/commons-3.webp",
+        "credit": "No machine-readable author provided. Soman assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Kololibeach.JPG"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1977,7 +2176,26 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/bijilo-beach/commons-1.webp",
+        "credit": "gisela gerson lohman-braun",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tourist_beach_huts_%26_Grey-headed_Gulls,_Bijilo_Beach,_Gambia_(22548711458).jpg"
+      },
+      {
+        "src": "photos/bijilo-beach/commons-2.webp",
+        "credit": "Tjeerd Wiersma from Amsterdam, The Netherlands",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bijilo_Beach_(The_Gambia)_(23550981500).jpg"
+      },
+      {
+        "src": "photos/bijilo-beach/commons-3.webp",
+        "credit": "Tjeerd Wiersma from Amsterdam, The Netherlands",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bijilo_Beach_(The_Gambia)_(23219892783).jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -2116,7 +2334,20 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [],
+    "photos": [
+      {
+        "src": "photos/kartong-beach/commons-2.webp",
+        "credit": "Paul Walter",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kartong_beach,_The_Gambia,_West_Africa_(32740108571).jpg"
+      },
+      {
+        "src": "photos/kartong-beach/commons-3.webp",
+        "credit": "Paul Walter",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kartong_beach,_The_Gambia,_West_Africa_(32482893590).jpg"
+      }
+    ],
     "lastVerified": null,
     "status": "draft",
     "todo": [
