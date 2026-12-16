@@ -1,7 +1,7 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Icon } from '../components/Icon';
 import { PlaceCard } from '../components/PlaceCard';
-import { areas, isPlaceCategory, placeCategories, places } from '../content';
+import { areas, inCategory, isPlaceCategory, placeCategories, places } from '../content';
 import type { PlaceCategory } from '../content/schema';
 import { useI18n } from '../i18n';
 import { href } from '../router';
@@ -16,6 +16,14 @@ export function Explore({ initialCategory }: { initialCategory?: string }) {
     isPlaceCategory(initialCategory) ? initialCategory : 'all',
   );
   const [area, setArea] = useState('all');
+  const chipsRef = useRef<HTMLDivElement>(null);
+
+  // When opened pre-filtered (e.g. #/explore/kids), bring the active chip into view.
+  useEffect(() => {
+    const row = chipsRef.current;
+    const active = row?.querySelector<HTMLElement>('.chip.on');
+    if (row && active) row.scrollLeft = active.offsetLeft - (row.clientWidth - active.offsetWidth) / 2;
+  }, []);
 
   // Keep the filter in the URL (without adding history entries) so links and reloads keep it.
   const setCategory = (c: PlaceCategory | 'all') => {
@@ -28,13 +36,13 @@ export function Explore({ initialCategory }: { initialCategory?: string }) {
   };
 
   // Only offer categories that have at least one place.
-  const usedCategories = placeCategories.filter((c) => places.some((p) => p.category === c));
+  const usedCategories = placeCategories.filter((c) => places.some((p) => inCategory(p, c)));
 
   const results = useMemo(() => {
     const q = normalize(query.trim());
     return places.filter(
       (p) =>
-        (category === 'all' || p.category === category) &&
+        (category === 'all' || inCategory(p, category)) &&
         (area === 'all' || p.area === area) &&
         (!q || normalize(`${p.name} ${p.area ?? ''} ${loc(p.summary)}`).includes(q)),
     );
@@ -55,7 +63,7 @@ export function Explore({ initialCategory }: { initialCategory?: string }) {
         />
       </label>
 
-      <div className="chips" role="group">
+      <div className="chips" role="group" ref={chipsRef}>
         <button type="button" className={category === 'all' ? 'chip on' : 'chip'} onClick={() => setCategory('all')}>
           {t('explore.allCategories')}
         </button>

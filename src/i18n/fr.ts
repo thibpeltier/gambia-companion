@@ -61,6 +61,7 @@ export const fr: Record<MessageKey, string> = {
   'place.save': 'Enregistrer',
   'place.saved': 'Enregistré',
   'place.notFound': 'Lieu introuvable.',
+  'place.forKids': 'Idéal avec des enfants',
 
   'status.draft': 'Pas encore vérifié',
   'status.verified': 'Vérifié le {date}',

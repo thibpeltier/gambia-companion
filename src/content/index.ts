@@ -29,7 +29,10 @@ export const placeCategories: PlaceCategory[] = [
   'nightlife',
 ];
 
-export const isPlaceCategory = (s: string | undefined): s is PlaceCategory =>
+/** "For kids" also includes family-friendly places from other categories (forKids). */
+export const inCategory = (p: Place, c: PlaceCategory) => p.category === c || (c === 'kids' && p.forKids === true);
+
+export const isPlaceCategory =(s: string | undefined): s is PlaceCategory =>
   !!s && (placeCategories as string[]).includes(s);
 export const priceCategories: PriceCategory[] = ['transport', 'excursions', 'food-drink', 'shopping', 'connectivity', 'other'];
 export const phraseCategories: PhraseCategory[] = ['greetings', 'courtesy', 'shopping', 'getting-around', 'emergency'];
@@ -49,7 +52,9 @@ export const categoryIcon: Record<PlaceCategory, string> = {
   stay: '🛏️',
 };
 
-export const findPlace = (id: string) => places.find((p) => p.id === id);
+export const placeIcon = (p: Place) => p.icon ?? categoryIcon[p.category];
+
+export const findPlace =(id: string) => places.find((p) => p.id === id);
 export const findGuide = (id: string) => guides.find((g) => g.id === id);
 
 /** Areas in the order they appear in the content (coast first, as authored). */

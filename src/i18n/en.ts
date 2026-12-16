@@ -59,6 +59,7 @@ export const en = {
   'place.save': 'Save',
   'place.saved': 'Saved',
   'place.notFound': "We couldn't find that place.",
+  'place.forKids': 'Good for kids',
 
   'status.draft': 'Not yet verified',
   'status.verified': 'Last checked {date}',

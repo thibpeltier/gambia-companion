@@ -51,7 +51,11 @@ export const Place = z
     bestTime: Localized.nullable(),
     gettingThere: Localized.nullable(),
     photos: z.array(z.string()),
+    /** Optional emoji to use instead of the category's (e.g. 🐍 for a reptile farm). */
+    icon: z.string().min(1).max(8).optional(),
     featured: z.boolean().optional(),
+    /** Good for children. Shows under "For kids" whatever the category. */
+    forKids: z.boolean().optional(),
     lastVerified: IsoDate.nullable(),
     status: Status,
     todo: z.array(z.string()).optional(),

@@ -21,6 +21,7 @@
     "gettingThere": null,
     "photos": [],
     "featured": true,
+    "forKids": true,
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -53,7 +54,9 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "🐊",
     "featured": true,
+    "forKids": true,
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -136,11 +139,17 @@
       "en": "A wide beach in the main resort area, with beach bars nearby and the creek behind it for birdwatching.",
       "fr": "Une large plage dans la zone touristique principale, avec des bars de plage et, juste derrière, le bras de rivière idéal pour observer les oiseaux."
     },
-    "tips": [],
+    "tips": [
+      {
+        "en": "Gently shelving sand makes it one of the better beaches for kids, but currents can be strong: stay close.",
+        "fr": "Le sable en pente douce en fait l'une des meilleures plages pour les enfants, mais les courants peuvent être forts : restez à côté."
+      }
+    ],
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "forKids": true,
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -269,11 +278,17 @@
       "en": "The weekly Sunday brunch buffet at Coco Ocean Resort & Spa: beachfront setting, grill stations and pool access.",
       "fr": "Le brunch buffet du dimanche au Coco Ocean Resort & Spa : en bord de plage, avec grillades et accès à la piscine."
     },
-    "tips": [],
+    "tips": [
+      {
+        "en": "Children can use the pool under adult supervision.",
+        "fr": "Les enfants peuvent profiter de la piscine sous la surveillance d'un adulte."
+      }
+    ],
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "forKids": true,
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -401,6 +416,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "☕",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -527,6 +543,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "⛵",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -553,6 +570,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "🛶",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -579,6 +597,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "🏊",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -880,6 +899,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "☕",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -905,6 +925,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "☕",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -930,6 +951,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "🥐",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -955,6 +977,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "☕",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1104,6 +1127,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "icon": "🎷",
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1280,6 +1304,7 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "forKids": true,
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1568,6 +1593,287 @@
       "coords",
       "price per night",
       "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "bijilo-forest-park",
+    "name": "Bijilo Forest Park (Monkey Park)",
+    "category": "wildlife",
+    "area": "Bijilo",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Fenced coastal woodland just south of Kololi, known as Monkey Park: green vervets, red colobus and patas monkeys along a 4.5 km nature trail.",
+      "fr": "Forêt côtière clôturée juste au sud de Kololi, surnommée Monkey Park : singes verts, colobes bais et patas le long d'un sentier de 4,5 km."
+    },
+    "tips": [
+      {
+        "en": "The monkeys can be cheeky: keep food and bags close.",
+        "fr": "Les singes sont parfois effrontés : gardez nourriture et sacs près de vous."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🐒",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "entry fee",
+      "opening hours",
+      "guide worth it?",
+      "is feeding the monkeys still allowed?"
+    ]
+  },
+  {
+    "id": "gambia-reptile-farm",
+    "name": "Gambian Reptile Farm",
+    "category": "wildlife",
+    "area": "Kartong",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Small sanctuary and education centre for Gambian reptiles near Kartong. Kids can see, touch and even hold a non-venomous snake.",
+      "fr": "Petit refuge et centre pédagogique pour les reptiles gambiens près de Kartong. Les enfants peuvent voir, toucher et même porter un serpent non venimeux."
+    },
+    "tips": [
+      {
+        "en": "Children should follow the staff's instructions at all times.",
+        "fr": "Les enfants doivent toujours suivre les consignes du personnel."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🐍",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "entry fee (reported 300 GMD)",
+      "opening hours (reported 8:30–17:30)",
+      "suitable from what age?"
+    ]
+  },
+  {
+    "id": "gunjur-turtle-conservation",
+    "name": "Turtle conservation, Gunjur",
+    "category": "wildlife",
+    "area": "Gunjur",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Learn about sea turtle conservation and, in season, see young turtles being cared for before release.",
+      "fr": "Découvrez la protection des tortues marines et, en saison, des jeunes tortues soignées avant leur relâche."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🐢",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "exact name and coords",
+      "which months to see turtles",
+      "entry fee or donation",
+      "suitable from what age?"
+    ]
+  },
+  {
+    "id": "dream-park",
+    "name": "Dream Park",
+    "category": "kids",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Amusement park near Kololi with bumper cars and rides for children.",
+      "fr": "Parc d'attractions près de Kololi, avec autos tamponneuses et manèges pour enfants."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🎠",
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "still open?",
+      "coords",
+      "opening hours",
+      "ticket prices",
+      "suitable from what age?"
+    ]
+  },
+  {
+    "id": "kotu-horse-riding",
+    "name": "Kotu Horse Riding Centre",
+    "category": "activity",
+    "area": "Kotu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Horse rides along the beach and into the nature reserves, plus riding lessons.",
+      "fr": "Balades à cheval sur la plage et vers les réserves naturelles, et cours d'équitation."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🐎",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "minimum age and pony rides for small kids?",
+      "helmets provided?",
+      "price per hour"
+    ]
+  },
+  {
+    "id": "drumming-workshop",
+    "name": "Drumming lessons on the beach",
+    "category": "activity",
+    "area": null,
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Learn to play the djembe with a local drummer, on the beach or another spot you agree on. Fun for kids and adults.",
+      "fr": "Apprenez le djembé avec un percussionniste local, sur la plage ou ailleurs selon vos envies. Amusant pour petits et grands."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🥁",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "recommend a teacher",
+      "price per group (reported 1,100–2,800 GMD depending on group size)",
+      "suitable from what age?"
+    ]
+  },
+  {
+    "id": "tunbung-batik-workshop",
+    "name": "Batik & tie-dye at Tunbung Art Village",
+    "category": "culture",
+    "area": "Tujereng",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Hands-on batik or tie-dye workshop with local artisans. You leave with your own piece of fabric.",
+      "fr": "Atelier pratique de batik ou de tie-dye avec des artisans locaux. Vous repartez avec votre propre tissu."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🎨",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per person",
+      "how long it takes",
+      "suitable from what age?"
+    ]
+  },
+  {
+    "id": "tanji-village-museum",
+    "name": "Tanji Village Museum",
+    "category": "culture",
+    "area": "Tanji",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Small, hands-on heritage village showing traditional Gambian life, good fun for older kids.",
+      "fr": "Petit village-musée vivant sur la vie traditionnelle gambienne, très ludique pour les plus grands."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🛖",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "confirm name (described as the first privately owned museum)",
+      "still open?",
+      "coords",
+      "entry fee",
+      "opening hours"
+    ]
+  },
+  {
+    "id": "lamin-lodge",
+    "name": "Lamin Lodge",
+    "category": "food",
+    "area": "Lamin",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Restaurant on stilts over the water in the mangroves, reached by a long bridge; monkeys around, and a stop on many river boat trips.",
+      "fr": "Restaurant sur pilotis au-dessus de l'eau dans la mangrove, accessible par un long pont ; singes aux alentours, et étape de nombreuses sorties en bateau."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🌿",
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price range",
+      "boat trip prices",
+      "railings safe for small kids?"
+    ]
+  },
+  {
+    "id": "kombo-beach-hotel",
+    "name": "Kombo Beach Hotel",
+    "category": "stay",
+    "stayType": "resort",
+    "area": "Kotu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Family-friendly beach hotel in Kotu with a pool and a children's pool, plus activities such as drumming and kora lessons.",
+      "fr": "Hôtel de plage familial à Kotu avec piscine et bassin pour enfants, et des activités comme des cours de djembé et de kora."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "family rooms",
+      "kids' club?"
     ]
   }
 ]

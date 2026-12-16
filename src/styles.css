@@ -215,6 +215,17 @@ h3 {
   color: var(--primary);
 }
 
+.badge.kids {
+  background: #fde3ef;
+  color: #9b2c5c;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
 .link-more {
   display: inline-block;
   margin-top: 12px;
@@ -451,6 +462,7 @@ h3 {
 }
 
 .chips {
+  position: relative;
   display: flex;
   gap: 8px;
   overflow-x: auto;
