@@ -31,10 +31,12 @@ export const en = {
   'category.wildlife': 'Wildlife',
   'category.culture': 'Culture',
   'category.history': 'History',
-  'category.food': 'Food',
+  'category.food': 'Eat & drink',
   'category.nightlife': 'Nightlife',
   'category.market': 'Markets',
   'category.excursion': 'Trips',
+  'category.activity': 'Activities',
+  'category.kids': 'For kids',
 
   'country.SN': 'Senegal',
 

@@ -23,7 +23,7 @@ export function Explore() {
       (p) =>
         (category === 'all' || p.category === category) &&
         (area === 'all' || p.area === area) &&
-        (!q || normalize(`${p.name} ${p.area} ${loc(p.summary)}`).includes(q)),
+        (!q || normalize(`${p.name} ${p.area ?? ''} ${loc(p.summary)}`).includes(q)),
     );
   }, [query, category, area, loc]);
 

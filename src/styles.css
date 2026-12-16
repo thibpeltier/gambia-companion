@@ -398,6 +398,8 @@ h3 {
 .cat-nightlife { background: linear-gradient(160deg, #dcd6f0, #b6abe0); }
 .cat-market { background: linear-gradient(160deg, #fbe6b8, #f2c66c); }
 .cat-excursion { background: linear-gradient(160deg, #cfe3ef, #97c3dc); }
+.cat-activity { background: linear-gradient(160deg, #d3ecec, #8fcfcf); }
+.cat-kids { background: linear-gradient(160deg, #fde3ef, #f5b3cf); }
 
 .tips {
   margin: 0;

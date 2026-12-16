@@ -17,7 +17,8 @@ export function PlaceCard({ place }: { place: Place }) {
       </div>
       <div className="place-body">
         <div className="place-meta">
-          {t(`category.${place.category}`)} · {place.area}
+          {t(`category.${place.category}`)}
+          {place.area && <> · {place.area}</>}
           {place.country === 'SN' && <> · {t('country.SN')}</>}
         </div>
         <div className="place-name">{place.name}</div>

@@ -23,7 +23,14 @@
     "featured": true,
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "entry fee", "opening hours", "getting there from Kololi", "photos", "honest take after visiting"]
+    "todo": [
+      "coords",
+      "entry fee",
+      "opening hours",
+      "getting there from Kololi",
+      "photos",
+      "honest take after visiting"
+    ]
   },
   {
     "id": "kachikally-crocodile-pool",
@@ -49,7 +56,13 @@
     "featured": true,
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "entry fee", "opening hours", "photos", "honest take after visiting"]
+    "todo": [
+      "coords",
+      "entry fee",
+      "opening hours",
+      "photos",
+      "honest take after visiting"
+    ]
   },
   {
     "id": "tanji-fishing-beach",
@@ -74,7 +87,12 @@
     "photos": [],
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "best time of day for the boats", "getting there", "photos"]
+    "todo": [
+      "coords",
+      "best time of day for the boats",
+      "getting there",
+      "photos"
+    ]
   },
   {
     "id": "albert-market",
@@ -100,7 +118,12 @@
     "featured": true,
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "busiest days and hours", "what's worth buying", "photos"]
+    "todo": [
+      "coords",
+      "busiest days and hours",
+      "what's worth buying",
+      "photos"
+    ]
   },
   {
     "id": "kotu-beach",
@@ -120,7 +143,12 @@
     "photos": [],
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "best beach bars", "birdwatching tips", "photos"]
+    "todo": [
+      "coords",
+      "best beach bars",
+      "birdwatching tips",
+      "photos"
+    ]
   },
   {
     "id": "sanyang-beach",
@@ -140,7 +168,12 @@
     "photos": [],
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "getting there and taxi fare", "where to eat", "photos"]
+    "todo": [
+      "coords",
+      "getting there and taxi fare",
+      "where to eat",
+      "photos"
+    ]
   },
   {
     "id": "kunta-kinteh-island",
@@ -161,7 +194,13 @@
     "featured": true,
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "tour vs independent trip", "typical trip price", "what to expect", "photos"]
+    "todo": [
+      "coords",
+      "tour vs independent trip",
+      "typical trip price",
+      "what to expect",
+      "photos"
+    ]
   },
   {
     "id": "janjanbureh",
@@ -181,7 +220,12 @@
     "photos": [],
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "how to get there and how long it takes", "where to stay", "photos"]
+    "todo": [
+      "coords",
+      "how to get there and how long it takes",
+      "where to stay",
+      "photos"
+    ]
   },
   {
     "id": "sine-saloum-delta",
@@ -206,6 +250,343 @@
     "photos": [],
     "lastVerified": null,
     "status": "draft",
-    "todo": ["coords", "border crossing route", "base town", "pirogue trip price", "photos"]
+    "todo": [
+      "coords",
+      "border crossing route",
+      "base town",
+      "pirogue trip price",
+      "photos"
+    ]
+  },
+  {
+    "id": "coco-ocean-sunday-brunch",
+    "name": "Coco Ocean Sunday brunch",
+    "category": "food",
+    "area": "Bijilo",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "The weekly Sunday brunch buffet at Coco Ocean Resort & Spa: beachfront setting, grill stations and pool access.",
+      "fr": "Le brunch buffet du dimanche au Coco Ocean Resort & Spa : en bord de plage, avec grillades et accès à la piscine."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "brunch hours (reported 1–4 pm)",
+      "price per adult and per child",
+      "booking needed?",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "soun",
+    "name": "Soun",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Café-restaurant with Afro-fusion cooking, good for brunch and a comfortable place to work.",
+      "fr": "Café-restaurant à la cuisine afro-fusion, idéal pour un brunch et agréable pour travailler."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening days (reported Tue–Sun)",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "casa-afriqa",
+    "name": "Casa Afriqa",
+    "category": "food",
+    "area": null,
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Restaurant known for fresh, nicely presented food.",
+      "fr": "Restaurant réputé pour sa cuisine fraîche et soignée."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "area and coords",
+      "type of cuisine",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "ocean-blue-beach-bar",
+    "name": "Ocean Blue Beach Bar",
+    "category": "food",
+    "area": "Brufut",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Beach bar in Brufut.",
+      "fr": "Bar de plage à Brufut."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "food served",
+      "sunbeds?",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "alliance-francaise-banjul",
+    "name": "Alliance Française de Banjul",
+    "category": "food",
+    "area": "Kairaba Avenue",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "The French cultural centre, with a restaurant and bar, plus films, exhibitions, concerts and activities for children.",
+      "fr": "Le centre culturel français, avec restaurant et bar, et aussi cinéma, expositions, concerts et activités pour enfants."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "the restaurant changed operator in 2025: check what it's like now",
+      "opening hours",
+      "where to find the events programme"
+    ]
+  },
+  {
+    "id": "grab-n-go-senegambia",
+    "name": "Grab 'N Go",
+    "category": "food",
+    "area": "Kololi / Senegambia strip",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Takeaway café on the Senegambia strip: coffee, cold brew, smoothies, fresh juices and sandwiches.",
+      "fr": "Café à emporter sur le Senegambia strip : café, cold brew, smoothies, jus frais et sandwichs."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours",
+      "price of a coffee",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "jko-brunch",
+    "name": "JKo Brunch",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "All-day brunch bistro mixing Gambian and international flavours, at Tropics Mall.",
+      "fr": "Bistro de brunch toute la journée, entre saveurs gambiennes et internationales, au Tropics Mall."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "confirm it's at Tropics Mall (earlier listed on Senegambia New Road)",
+      "coords",
+      "opening days (reported Tue–Sun)",
+      "price range"
+    ]
+  },
+  {
+    "id": "mayas",
+    "name": "Maya's",
+    "category": "food",
+    "area": "Serrekunda",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Restaurant known for generous, creative salads.",
+      "fr": "Restaurant connu pour ses salades copieuses et créatives."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "confirm area",
+      "coords",
+      "opening hours",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "dune-lounge",
+    "name": "Dune Lounge",
+    "category": "food",
+    "area": "Brusubi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Turkish grill restaurant and lounge near the Brusubi turntable: breakfast, meze and grills.",
+      "fr": "Restaurant-lounge de grillades turques près du rond-point de Brusubi : petit-déjeuner, mezzés et grillades."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "opening hours (breakfast reported 9–12)",
+      "price range",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "luma-tropics-mall",
+    "name": "Luma",
+    "category": "food",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "At Tropics Mall. Full review to come after a visit.",
+      "fr": "Au Tropics Mall. Avis complet après une visite."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "what it serves",
+      "coords",
+      "opening hours",
+      "price range"
+    ]
+  },
+  {
+    "id": "boat-trip",
+    "name": "Boat trip",
+    "category": "activity",
+    "area": null,
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A boat trip. Operator, route and price to be added.",
+      "fr": "Une sortie en bateau. Prestataire, parcours et prix à venir."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "which operator",
+      "river or sea, and route",
+      "duration",
+      "price",
+      "how to book"
+    ]
+  },
+  {
+    "id": "kayaking-trip",
+    "name": "Kayaking trip",
+    "category": "activity",
+    "area": null,
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "A kayaking trip. Operator, route and price to be added.",
+      "fr": "Une sortie en kayak. Prestataire, parcours et prix à venir."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "which operator",
+      "where (creek, mangroves…)",
+      "duration",
+      "price",
+      "suitable for beginners?"
+    ]
+  },
+  {
+    "id": "kids-swimming-classes",
+    "name": "Swimming classes for kids",
+    "category": "kids",
+    "area": "Serrekunda",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Swimming classes for children with Aqua Fit and Rockmini.",
+      "fr": "Cours de natation pour enfants avec Aqua Fit et Rockmini."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "address of each",
+      "age groups",
+      "schedule",
+      "price per class",
+      "booking needed?"
+    ]
   }
 ]

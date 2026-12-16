@@ -49,7 +49,8 @@ Owner: T. T will be on the ground in The Gambia Jan 1 – Feb 3, 2027 to gather 
 
 ## Content model (`/content`)
 See `src/content/schema.ts` for the exact shape. Summary:
-- **Places:** `id`, `name`, `category`, `area`, `country` (GM | SN), `coords` or null, `summary`, `tips`, `typicalCost`, `bestTime`, `gettingThere`, `photos`, `lastVerified`, `status` (draft | verified), `todo`
+- **Places:** `id`, `name`, `category` (beach, nature, wildlife, culture, history, food = "Eat & drink", nightlife, market, excursion, activity, kids), `area` or null (null = not tied to one place yet, e.g. "a boat trip" before an operator is chosen; the Maps button is hidden then), `country` (GM | SN), `coords` or null, `summary`, `tips`, `typicalCost`, `bestTime`, `gettingThere`, `photos`, `lastVerified`, `status` (draft | verified), `todo`
+- Details found online but not yet checked (hours, prices) go in `todo` as "reported: …", never in the visible fields.
 - **Guides:** practical articles (money & cash, getting around, official guides, staying connected, safety & etiquette, crossing into Senegal, emergency contacts, first 24 hours). Markdown body in `en`/`fr`.
 - **Prices:** `item`, `category`, `min`, `max`, `currency` (GMD | XOF), `note`, `lastVerified`, `status`
 - **Phrases:** `en`, `fr`, `mandinka`, `wolof`, `category`, `status`
