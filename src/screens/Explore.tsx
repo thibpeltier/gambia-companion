@@ -12,9 +12,9 @@ const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLo
 export function Explore({ initialCategory }: { initialCategory?: string }) {
   const { t, loc } = useI18n();
   const [query, setQuery] = useState('');
-  const [category, setCategoryState] = useState<PlaceCategory | 'all'>(
-    isPlaceCategory(initialCategory) ? initialCategory : 'all',
-  );
+  // "wildlife" was merged into "nature"; keep old links working.
+  const requested = initialCategory === 'wildlife' ? 'nature' : initialCategory;
+  const [category, setCategoryState] = useState<PlaceCategory | 'all'>(isPlaceCategory(requested) ? requested : 'all');
   const [area, setArea] = useState('all');
   const chipsRef = useRef<HTMLDivElement>(null);
 

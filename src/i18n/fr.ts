@@ -29,8 +29,7 @@ export const fr: Record<MessageKey, string> = {
   'explore.count': '{n} lieux',
 
   'category.beach': 'Plages',
-  'category.nature': 'Nature',
-  'category.wildlife': 'Faune',
+  'category.nature': 'Nature et faune',
   'category.culture': 'Culture',
   'category.history': 'Histoire',
   'category.food': 'Manger et boire',

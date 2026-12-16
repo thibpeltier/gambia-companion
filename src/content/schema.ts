@@ -20,7 +20,6 @@ const verifiedNeedsDate = { message: 'status "verified" requires lastVerified', 
 export const PlaceCategory = z.enum([
   'beach',
   'nature',
-  'wildlife',
   'culture',
   'history',
   'food',

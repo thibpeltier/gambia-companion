@@ -27,8 +27,7 @@ export const en = {
   'explore.count': '{n} places',
 
   'category.beach': 'Beaches',
-  'category.nature': 'Nature',
-  'category.wildlife': 'Wildlife',
+  'category.nature': 'Nature & wildlife',
   'category.culture': 'Culture',
   'category.history': 'History',
   'category.food': 'Eat & drink',
