@@ -803,26 +803,7 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [
-      {
-        "src": "photos/mamas-fajara/commons-1.webp",
-        "credit": "Poskyloan",
-        "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Mama_Kandeh.jpg"
-      },
-      {
-        "src": "photos/mamas-fajara/commons-2.webp",
-        "credit": "gisela gerson lohman-braun",
-        "license": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Gambia,_safe_and_warm_against_Mamas_body_(11116273614).jpg"
-      },
-      {
-        "src": "photos/mamas-fajara/commons-3.webp",
-        "credit": "Kikitouray",
-        "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:AG_mama.jpg"
-      }
-    ],
+    "photos": [],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1200,14 +1181,7 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [
-      {
-        "src": "photos/calypso-cape-point/commons-1.webp",
-        "credit": "Charles J. Sharp",
-        "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Calypso_caper_white_(Belenois_calypso_calypso)_female.jpg"
-      }
-    ],
+    "photos": [],
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1573,14 +1547,7 @@
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
-    "photos": [
-      {
-        "src": "photos/footsteps-eco-lodge/commons-1.webp",
-        "credit": "Thomas Brown",
-        "license": "CC BY 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Pycnonotus_barbatus_-near_Footsteps_Eco_Lodge,_Gunjur,_Gambia_-two-8.jpg"
-      }
-    ],
+    "photos": [],
     "instagram": {
       "account": "footstepsgambia"
     },
@@ -1820,6 +1787,12 @@
     "gettingThere": null,
     "photos": [
       {
+        "src": "photos/bijilo-forest-park/commons-3.webp",
+        "credit": "Stefania Bertorelle",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bijilo-national-park-gambia.JPG"
+      },
+      {
         "src": "photos/bijilo-forest-park/commons-1.webp",
         "credit": "Kreuzberger",
         "license": "CC BY-SA 4.0",
@@ -1830,12 +1803,6 @@
         "credit": "Mark Hodson Photos",
         "license": "CC BY 2.0",
         "source": "https://commons.wikimedia.org/wiki/File:Bijilo_Forest_Park_(Monkey_Park),_Senegambia,_The_Gambia_(15603186973).jpg"
-      },
-      {
-        "src": "photos/bijilo-forest-park/commons-3.webp",
-        "credit": "Stefania Bertorelle",
-        "license": "CC BY-SA 3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Bijilo-national-park-gambia.JPG"
       }
     ],
     "icon": "🐒",
@@ -1930,12 +1897,6 @@
         "credit": "Mohamed Ouda",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Dream_park_2.JPG"
-      },
-      {
-        "src": "photos/dream-park/commons-2.webp",
-        "credit": "Mohamed Ouda",
-        "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Dream_park_1.JPG"
       },
       {
         "src": "photos/dream-park/commons-3.webp",
@@ -2374,12 +2335,6 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [
-      {
-        "src": "photos/kartong-beach/commons-1.webp",
-        "credit": "Original: Paul Walter at Flickr, this edit: MPF",
-        "license": "CC BY 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:2016-03-18_Thalasseus_albididorsalis,_Kartong_beach,_Gambia_1.jpg"
-      },
       {
         "src": "photos/kartong-beach/commons-2.webp",
         "credit": "Paul Walter",
