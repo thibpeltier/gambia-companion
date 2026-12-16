@@ -61,6 +61,8 @@ export const fr: Record<MessageKey, string> = {
   'place.saved': 'Enregistré',
   'place.notFound': 'Lieu introuvable.',
   'place.forKids': 'Idéal avec des enfants',
+  'place.closeBy': 'À proximité',
+  'place.closeByNote': 'Dans la même zone ou une zone voisine.',
 
   'gallery.title': 'Photos et vidéos',
   'gallery.photoBy': 'Photo : {credit} · {license}',

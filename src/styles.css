@@ -435,6 +435,32 @@ h3 {
   color: inherit;
 }
 
+/* Close by: compact cards at the bottom of a place */
+.close-by {
+  margin: 20px 0 8px;
+}
+
+.close-by h2 {
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.close-by > p {
+  margin: 0 0 10px;
+}
+
+.place-card.compact {
+  grid-template-columns: 48px 1fr auto;
+  padding: 8px 10px;
+}
+
+.place-card.compact .place-thumb {
+  width: 48px;
+  height: 48px;
+  font-size: 22px;
+  border-radius: 8px;
+}
+
 /* Gallery under the description */
 .gallery {
   margin: 16px 0;

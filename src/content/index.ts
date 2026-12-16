@@ -2,11 +2,12 @@
  * Typed access to the bundled content. Validation happens at build time
  * (scripts/validate-content.ts), so the app only imports the types.
  */
+import areaData from '../../content/areas.json';
 import guidesData from '../../content/guides.json';
 import phrasesData from '../../content/phrases.json';
 import placesData from '../../content/places.json';
 import pricesData from '../../content/prices.json';
-import type { Guide, Photo, Phrase, Place, PlaceCategory, Price, PriceCategory, PhraseCategory } from './schema';
+import type { AreaMap, Guide, Photo, Phrase, Place, PlaceCategory, Price, PriceCategory, PhraseCategory } from './schema';
 
 export const places = placesData as Place[];
 export const guides = guidesData as Guide[];
@@ -59,6 +60,78 @@ export const findGuide = (id: string) => guides.find((g) => g.id === id);
 
 /** Areas in the order they appear in the content (coast first, as authored). */
 export const areas: string[] = [...new Set(places.map((p) => p.area).filter((a): a is string => a !== null))];
+
+// ---------- Close by ----------
+
+/** Places further apart than this (summed weights in content/areas.json) aren't "close by". */
+export const CLOSE_BY_MAX = 2;
+
+const areaLinks = new Map<string, Array<[string, number]>>();
+for (const { a, b, weight } of (areaData as AreaMap).links) {
+  areaLinks.set(a, [...(areaLinks.get(a) ?? []), [b, weight]]);
+  areaLinks.set(b, [...(areaLinks.get(b) ?? []), [a, weight]]);
+}
+
+const distanceCache = new Map<string, Map<string, number>>();
+
+/** How far each area is from `area`, following the links, up to CLOSE_BY_MAX. */
+function distancesFrom(area: string): Map<string, number> {
+  const cached = distanceCache.get(area);
+  if (cached) return cached;
+  const dist = new Map<string, number>([[area, 0]]);
+  const queue = [area];
+  while (queue.length) {
+    const current = queue.shift()!;
+    for (const [next, weight] of areaLinks.get(current) ?? []) {
+      const d = dist.get(current)! + weight;
+      if (d <= CLOSE_BY_MAX && d < (dist.get(next) ?? Infinity)) {
+        dist.set(next, d);
+        queue.push(next);
+      }
+    }
+  }
+  distanceCache.set(area, dist);
+  return dist;
+}
+
+/** Eat & drink and nightlife count as one kind when mixing suggestions. */
+const kind = (p: Place) => (p.category === 'nightlife' ? 'food' : p.category);
+
+/**
+ * A few places in the same or a neighbouring area, mixed across categories
+ * (a beach suggests a park, a bar and a hotel rather than five restaurants).
+ * Places pinned in `nearby` come first. No distances: we don't have verified coordinates.
+ */
+export function closeBy(place: Place, limit = 6): Place[] {
+  const pinned = (place.nearby ?? []).map(findPlace).filter((p): p is Place => !!p && p.id !== place.id);
+  if (!place.area) return pinned.slice(0, limit);
+
+  const dist = distancesFrom(place.area);
+  const distanceOf = (p: Place) => (p.area === null ? Infinity : (dist.get(p.area) ?? Infinity));
+  const taken = new Set([place.id, ...pinned.map((p) => p.id)]);
+  const candidates = places.filter((p) => !taken.has(p.id) && distanceOf(p) <= CLOSE_BY_MAX);
+
+  const perKind = new Map<string, number>();
+  for (const p of pinned) perKind.set(kind(p), (perKind.get(kind(p)) ?? 0) + 1);
+  const score = (p: Place) =>
+    distanceOf(p) +
+    (perKind.get(kind(p)) ?? 0) + // variety: each one of the same kind already picked pushes it back
+    (kind(p) === kind(place) ? 0.5 : 0) + // prefer something different from this place
+    (p.photos.length ? -0.2 : 0) +
+    (p.featured ? -0.1 : 0);
+
+  const picked: Place[] = [];
+  while (pinned.length + picked.length < limit && candidates.length) {
+    let best = 0;
+    for (let i = 1; i < candidates.length; i++) if (score(candidates[i]) < score(candidates[best])) best = i;
+    const [p] = candidates.splice(best, 1);
+    picked.push(p);
+    perKind.set(kind(p), (perKind.get(kind(p)) ?? 0) + 1);
+  }
+  // Show the nearest first (stable sort keeps the variety order within an area).
+  picked.sort((a, b) => distanceOf(a) - distanceOf(b));
+  return [...pinned, ...picked].slice(0, limit);
+}
 
 /**
  * Google Maps link by coordinates when known, otherwise by name and area.

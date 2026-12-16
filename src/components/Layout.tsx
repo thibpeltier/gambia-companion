@@ -17,7 +17,9 @@ const tabs: Array<{ key: MessageKey; icon: IconName; to: string; match: Route['n
 function parentOf(route: Route): string | null {
   switch (route.name) {
     case 'place':
-      // Back to the list this place belongs to (e.g. Stay), not the unfiltered one.
+      // Opened from another place's "Close by": back to that place.
+      if (route.from && findPlace(route.from)) return href.place(route.from);
+      // Otherwise back to the list this place belongs to (e.g. Stay), not the unfiltered one.
       return href.explore(findPlace(route.id)?.category);
     case 'guide':
     case 'prices':

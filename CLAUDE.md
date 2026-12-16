@@ -38,7 +38,7 @@ Owner: T. T will be on the ground in The Gambia Jan 1 – Feb 3, 2027 to gather 
 - `npm run preview` — serve the build (use it to test offline behaviour)
 
 ## Project layout
-- `content/` — `places.json`, `guides.json`, `prices.json`, `phrases.json`
+- `content/` — `places.json`, `guides.json`, `prices.json`, `phrases.json`, `areas.json` (which areas neighbour each other, for "Close by")
 - `src/content/schema.ts` — zod schemas (source of truth for the content model)
 - `src/content/index.ts` — typed access to content + helpers
 - `src/i18n/` — UI strings and the language context
@@ -50,11 +50,12 @@ Owner: T. T will be on the ground in The Gambia Jan 1 – Feb 3, 2027 to gather 
 
 ## Content model (`/content`)
 See `src/content/schema.ts` for the exact shape. Summary:
-- **Places:** `id`, `name`, `category` (food = "Eat & drink", stay, beach, nature = "Nature & wildlife", culture, history, market, excursion, activity, kids, nightlife), `stayType` for stays only (hotel, resort, boutique, bnb, guesthouse, lodge, camp, villa), `forKids` (family-friendly place in any category; shows under "For kids" with a "Good for kids" badge), `icon` (optional emoji overriding the category's), `area` or null (null = not tied to one place yet, e.g. "a boat trip" before an operator is chosen; the Maps button is hidden then), `country` (GM | SN), `coords` or null, `summary`, `tips`, `typicalCost`, `bestTime`, `gettingThere`, `photos` (objects: `src` under `public/photos/<id>/`, `credit`, `license`, optional `source`), `instagram` (`account` handle and/or `posts` URLs to embed), `lastVerified`, `status` (draft | verified), `todo`
+- **Places:** `id`, `name`, `category` (food = "Eat & drink", stay, beach, nature = "Nature & wildlife", culture, history, market, excursion, activity, kids, nightlife), `stayType` for stays only (hotel, resort, boutique, bnb, guesthouse, lodge, camp, villa), `forKids` (family-friendly place in any category; shows under "For kids" with a "Good for kids" badge), `icon` (optional emoji overriding the category's), `area` or null (null = not tied to one place yet, e.g. "a boat trip" before an operator is chosen; the Maps button is hidden then), `country` (GM | SN), `coords` or null, `summary`, `tips`, `typicalCost`, `bestTime`, `gettingThere`, `photos` (objects: `src` under `public/photos/<id>/`, `credit`, `license`, optional `source`), `instagram` (`account` handle and/or `posts` URLs to embed), `nearby` (optional place ids pinned first under "Close by"), `lastVerified`, `status` (draft | verified), `todo`
 - **Photos:** only free-licence (Wikimedia Commons CC0 / public domain / CC BY / CC BY-SA) or T's own; never copy photos from Instagram, Google or websites. Credit is always shown. Photos are not precached: each is cached the first time it's viewed (Workbox runtime cache), so the first load stays light.
 - **Finding photos:** the "Fetch free photos" GitHub Action (`.github/workflows/photos.yml`, script `scripts/fetch-photos.mjs`) searches Commons for places without photos and pushes a `photos-…` branch. Review the picks (wrong place? close-up of a random bird?) before merging. Commons rate-limits the cloud workspace, so don't run the script there.
 - **Instagram:** link the venue's own account (`instagram.account`) when you can confirm it's theirs. Embed specific public posts (`instagram.posts`) only from links T provides or that you found as real post URLs; never scrape Instagram. Embeds load only when the user taps "Show Instagram posts" and they're online.
 - Details found online but not yet checked (hours, prices) go in `todo` as "reported: …", never in the visible fields.
+- **Close by:** each place page lists up to 6 places in the same or a neighbouring area, mixed across categories (`closeBy()` in `src/content/index.ts`). Nearness comes from `content/areas.json` (links between areas, weight 0 = same spot … 2 = short drive; anything over 2 isn't close by), not distances, since we have no verified coordinates. Never show km or minutes. Areas with no links show no section. T's own suggestions ("Senegambia beach > Monkey Park") go in the place's `nearby`. Opening a place from Close by uses `#/place/<id>/from/<other>` so Back returns to the place you came from.
 - **Guides:** practical articles (money & cash, getting around, official guides, staying connected, safety & etiquette, crossing into Senegal, emergency contacts, first 24 hours). Markdown body in `en`/`fr`.
 - **Prices:** `item`, `category`, `min`, `max`, `currency` (GMD | XOF), `note`, `lastVerified`, `status`
 - **Phrases:** `en`, `fr`, `mandinka`, `wolof`, `category`, `status`
@@ -69,7 +70,7 @@ Only T sets `status: "verified"`, and it requires `lastVerified`.
 ## MVP screens
 1. **Home**: quick links (Explore, Eat & drink, Stay, Practical, Prices, Phrases), the "first 24 hours" guide, a few featured places
 2. **Explore**: list with filters by category and area; search. `#/explore/<category>` opens it pre-filtered (Eat & drink and Stay links use this); a place's back link returns to its category.
-3. **Place detail**: summary, tips, typical cost, getting there, open in maps, save
+3. **Place detail**: summary, photos & Instagram, tips, typical cost, getting there, open in maps, save, close by
 4. **Practical**: guides list → guide detail (markdown)
 5. **Prices**: grouped "what things should cost" table
 6. **Phrases**: EN/FR ↔ Mandinka/Wolof

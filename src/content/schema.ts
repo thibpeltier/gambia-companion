@@ -75,6 +75,8 @@ export const Place = z
     featured: z.boolean().optional(),
     /** Good for children. Shows under "For kids" whatever the category. */
     forKids: z.boolean().optional(),
+    /** Place ids to show first under "Close by" (the rest is worked out from content/areas.json). */
+    nearby: z.array(Slug).optional(),
     lastVerified: IsoDate.nullable(),
     status: Status,
     todo: z.array(z.string()).optional(),
@@ -127,6 +129,21 @@ export const Phrase = z.object({
   status: Status,
 });
 
+/** Two neighbouring areas and how close they are (0 = same spot … 2 = a short drive). */
+export const AreaLink = z
+  .object({
+    a: z.string().min(1),
+    b: z.string().min(1),
+    weight: z.number().min(0).max(2, 'links above 2 never count as close by'),
+  })
+  .refine((l) => l.a !== l.b, { message: 'a link needs two different areas', path: ['b'] });
+
+/** content/areas.json */
+export const AreaMap = z.object({
+  about: z.string(),
+  links: z.array(AreaLink),
+});
+
 export const Places = z.array(Place);
 export const Guides = z.array(Guide);
 export const Prices = z.array(Price);
@@ -143,3 +160,4 @@ export type PriceCategory = z.infer<typeof PriceCategory>;
 export type Phrase = z.infer<typeof Phrase>;
 export type PhraseCategory = z.infer<typeof PhraseCategory>;
 export type Status = z.infer<typeof Status>;
+export type AreaMap = z.infer<typeof AreaMap>;
