@@ -2,7 +2,10 @@
   {
     "id": "first-24-hours",
     "icon": "🛬",
-    "title": { "en": "Your first 24 hours", "fr": "Vos premières 24 heures" },
+    "title": {
+      "en": "Your first 24 hours",
+      "fr": "Vos premières 24 heures"
+    },
     "summary": {
       "en": "Cash, SIM, taxis: the short checklist for arrival day.",
       "fr": "Espèces, carte SIM, taxis : la check-list du jour d'arrivée."
@@ -13,12 +16,19 @@
     },
     "lastVerified": null,
     "status": "draft",
-    "todo": ["airport: ATM and exchange options", "airport taxi fares", "where to buy a SIM at or near the airport"]
+    "todo": [
+      "airport: ATM and exchange options",
+      "airport taxi fares",
+      "where to buy a SIM at or near the airport"
+    ]
   },
   {
     "id": "money-cash",
     "icon": "💵",
-    "title": { "en": "Money & cash", "fr": "Argent et espèces" },
+    "title": {
+      "en": "Money & cash",
+      "fr": "Argent et espèces"
+    },
     "summary": {
       "en": "Dalasi, CFA francs, cards and mobile money.",
       "fr": "Dalasi, franc CFA, cartes et mobile money."
@@ -33,7 +43,10 @@
   {
     "id": "getting-around",
     "icon": "🚕",
-    "title": { "en": "Getting around", "fr": "Se déplacer" },
+    "title": {
+      "en": "Getting around",
+      "fr": "Se déplacer"
+    },
     "summary": {
       "en": "Green tourist taxis, yellow taxis, minibuses and ride apps.",
       "fr": "Taxis touristiques verts, taxis jaunes, minibus et applis de VTC."
@@ -48,7 +61,10 @@
   {
     "id": "official-guides",
     "icon": "🪪",
-    "title": { "en": "Official guides", "fr": "Guides officiels" },
+    "title": {
+      "en": "Official guides",
+      "fr": "Guides officiels"
+    },
     "summary": {
       "en": "How to find a licensed guide and agree on a fair deal.",
       "fr": "Trouver un guide agréé et convenir d'un prix juste."
@@ -63,7 +79,10 @@
   {
     "id": "staying-connected",
     "icon": "📶",
-    "title": { "en": "Staying connected", "fr": "Rester connecté" },
+    "title": {
+      "en": "Staying connected",
+      "fr": "Rester connecté"
+    },
     "summary": {
       "en": "Local SIM cards and where data works.",
       "fr": "Cartes SIM locales et couverture réseau."
@@ -78,7 +97,10 @@
   {
     "id": "safety-etiquette",
     "icon": "🤝",
-    "title": { "en": "Etiquette & staying safe", "fr": "Savoir-vivre et sécurité" },
+    "title": {
+      "en": "Etiquette & staying safe",
+      "fr": "Savoir-vivre et sécurité"
+    },
     "summary": {
       "en": "Greetings, dress, photos and dealing with hustle.",
       "fr": "Salutations, tenue, photos et sollicitations."
@@ -91,9 +113,34 @@
     "status": "draft"
   },
   {
+    "id": "swimming-safely",
+    "icon": "🌊",
+    "title": {
+      "en": "Beaches & swimming safely",
+      "fr": "Plages et baignade en sécurité"
+    },
+    "summary": {
+      "en": "Currents, flags, quiet beaches and boat trips.",
+      "fr": "Courants, drapeaux, plages isolées et sorties en bateau."
+    },
+    "body": {
+      "en": "- **Currents can be strong**, even on calm-looking days. Check the lifeguards' flags where there are any.\n- **Swim at well-used beaches, and never alone.** Be extra careful on quiet stretches such as Gunjur, Sanyang and Kartong.\n- **Watch your feet**: sea urchins, stingrays and jellyfish turn up. Plastic water shoes help.\n- **Caught in a current?** Don't fight it: stay calm, swim parallel to the beach until you're out of it, then head back in.\n- **Boat trips**: pirogues can be overloaded. Make sure there are life jackets, especially for children.\n\n### To check on the ground\n- Which beaches have lifeguards, and when\n- Local emergency number for sea rescue\n\n_Draft._",
+      "fr": "- **Les courants peuvent être forts**, même quand la mer semble calme. Vérifiez les drapeaux des sauveteurs quand il y en a.\n- **Baignez-vous sur des plages fréquentées, et jamais seul.** Soyez particulièrement prudent sur les plages isolées comme Gunjur, Sanyang et Kartong.\n- **Attention où vous marchez** : oursins, raies et méduses sont possibles. Des chaussures d'eau aident.\n- **Pris dans un courant ?** Ne luttez pas : restez calme, nagez parallèlement à la plage jusqu'à en sortir, puis revenez vers le bord.\n- **Sorties en bateau** : les pirogues peuvent être surchargées. Vérifiez qu'il y a des gilets de sauvetage, surtout pour les enfants.\n\n### À vérifier sur place\n- Quelles plages sont surveillées, et à quelles heures\n- Le numéro d'urgence pour le sauvetage en mer\n\n_Brouillon._"
+    },
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "lifeguarded beaches",
+      "sea rescue number from an official source"
+    ]
+  },
+  {
     "id": "crossing-into-senegal",
     "icon": "🛂",
-    "title": { "en": "Crossing into Senegal", "fr": "Passer au Sénégal" },
+    "title": {
+      "en": "Crossing into Senegal",
+      "fr": "Passer au Sénégal"
+    },
     "summary": {
       "en": "Borders, currency and planning a side-trip.",
       "fr": "Frontières, monnaie et préparation d'une escapade."
@@ -108,7 +155,10 @@
   {
     "id": "emergency",
     "icon": "🆘",
-    "title": { "en": "Emergencies", "fr": "Urgences" },
+    "title": {
+      "en": "Emergencies",
+      "fr": "Urgences"
+    },
     "summary": {
       "en": "Who to call and where to go.",
       "fr": "Qui appeler et où aller."
@@ -119,6 +169,10 @@
     },
     "lastVerified": null,
     "status": "draft",
-    "todo": ["police, ambulance, fire numbers from an official source", "main hospitals and private clinics on the coast", "embassy contacts (UK, NL, FR, US)"]
+    "todo": [
+      "police, ambulance, fire numbers from an official source",
+      "main hospitals and private clinics on the coast",
+      "embassy contacts (UK, NL, FR, US)"
+    ]
   }
 ]

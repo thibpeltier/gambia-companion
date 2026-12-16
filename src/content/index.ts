@@ -19,7 +19,6 @@ export const placeCategories: PlaceCategory[] = [
   'stay',
   'beach',
   'nature',
-  'wildlife',
   'culture',
   'history',
   'market',
@@ -40,7 +39,6 @@ export const phraseCategories: PhraseCategory[] = ['greetings', 'courtesy', 'sho
 export const categoryIcon: Record<PlaceCategory, string> = {
   beach: '🏖️',
   nature: '🌳',
-  wildlife: '🐒',
   culture: '🥁',
   history: '🏛️',
   food: '🍲',

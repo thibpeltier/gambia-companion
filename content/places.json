@@ -161,16 +161,21 @@
   },
   {
     "id": "sanyang-beach",
-    "name": "Sanyang beach",
+    "name": "Sanyang (Paradise) beach",
     "category": "beach",
     "area": "Sanyang",
     "country": "GM",
     "coords": null,
     "summary": {
-      "en": "A quieter beach south of the resort strip, next to a working fishing village.",
-      "fr": "Une plage plus calme au sud de la zone touristique, à côté d'un village de pêcheurs en activité."
+      "en": "A 4.8 km curve of fine sand south of the resorts, also called Paradise Beach, next to a working fishing village. On Sundays there's often wrestling and drumming.",
+      "fr": "Une courbe de 4,8 km de sable fin au sud des stations balnéaires, aussi appelée Paradise Beach, à côté d'un village de pêcheurs. Le dimanche, il y a souvent de la lutte et des tambours."
     },
-    "tips": [],
+    "tips": [
+      {
+        "en": "Quiet stretch with no lifeguards: don't swim alone, and stay out when the sea is rough.",
+        "fr": "Plage tranquille sans surveillance : ne vous baignez pas seul et restez au sec quand la mer est agitée."
+      }
+    ],
     "typicalCost": null,
     "bestTime": null,
     "gettingThere": null,
@@ -1598,7 +1603,7 @@
   {
     "id": "bijilo-forest-park",
     "name": "Bijilo Forest Park (Monkey Park)",
-    "category": "wildlife",
+    "category": "nature",
     "area": "Bijilo",
     "country": "GM",
     "coords": null,
@@ -1631,7 +1636,7 @@
   {
     "id": "gambia-reptile-farm",
     "name": "Gambian Reptile Farm",
-    "category": "wildlife",
+    "category": "nature",
     "area": "Kartong",
     "country": "GM",
     "coords": null,
@@ -1663,7 +1668,7 @@
   {
     "id": "gunjur-turtle-conservation",
     "name": "Turtle conservation, Gunjur",
-    "category": "wildlife",
+    "category": "nature",
     "area": "Gunjur",
     "country": "GM",
     "coords": null,
@@ -1874,6 +1879,258 @@
       "price per night",
       "family rooms",
       "kids' club?"
+    ]
+  },
+  {
+    "id": "cape-point-beach",
+    "name": "Cape Point beach",
+    "category": "beach",
+    "area": "Cape Point",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Clean, sandy beach in Bakau where the River Gambia meets the Atlantic, calmer than the Senegambia area. Lovely at sunrise; popular with local families on Sundays.",
+      "fr": "Plage de sable propre à Bakau, là où le fleuve Gambie rejoint l'Atlantique, plus calme que le secteur de Senegambia. Superbe au lever du soleil ; très fréquentée par les familles le dimanche."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "forKids": true,
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "best spot to swim",
+      "beach bars nearby"
+    ]
+  },
+  {
+    "id": "kololi-beach",
+    "name": "Kololi (Senegambia) beach",
+    "category": "beach",
+    "area": "Kololi",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "The liveliest beach on the coast, a long, wide stretch backed by beach bars, a short walk from the Senegambia strip.",
+      "fr": "La plage la plus animée de la côte : une longue et large étendue bordée de bars de plage, à deux pas du Senegambia strip."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "favourite beach bar",
+      "how busy in January"
+    ]
+  },
+  {
+    "id": "bijilo-beach",
+    "name": "Bijilo beach",
+    "category": "beach",
+    "area": "Bijilo",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Wide, soft, golden beach just south of Kololi, one of the few places on this stretch to sunbathe in peace.",
+      "fr": "Plage large au sable doré et fin, juste au sud de Kololi, l'un des rares endroits de ce secteur où l'on peut bronzer en paix."
+    },
+    "tips": [
+      {
+        "en": "Check the lifeguards' flags before swimming.",
+        "fr": "Vérifiez les drapeaux des sauveteurs avant de vous baigner."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "where the lifeguards are"
+    ]
+  },
+  {
+    "id": "brufut-beach",
+    "name": "Brufut beach",
+    "category": "beach",
+    "area": "Brufut",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Quiet, unspoilt beach below Brufut Heights with a few simple beach bars and a small fish landing.",
+      "fr": "Plage calme et préservée en contrebas de Brufut Heights, avec quelques bars de plage simples et un petit débarcadère de pêche."
+    },
+    "tips": [],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "how steep is the path down?",
+      "best beach bar"
+    ]
+  },
+  {
+    "id": "batokunku-beach",
+    "name": "Batokunku beach",
+    "category": "beach",
+    "area": "Batokunku",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "One of the finest beaches in the country, just south of Tanji, with very little development.",
+      "fr": "L'une des plus belles plages du pays, juste au sud de Tanji, très peu construite."
+    },
+    "tips": [
+      {
+        "en": "Quiet stretch with no lifeguards: don't swim alone, and stay out when the sea is rough.",
+        "fr": "Plage tranquille sans surveillance : ne vous baignez pas seul et restez au sec quand la mer est agitée."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "where to eat",
+      "getting there"
+    ]
+  },
+  {
+    "id": "tujereng-beach",
+    "name": "Tujereng beach",
+    "category": "beach",
+    "area": "Tujereng",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Wide, quiet beach bordered by forest, about 45 minutes from Senegambia, with a few local beach bars.",
+      "fr": "Grande plage tranquille bordée de forêt, à environ 45 minutes de Senegambia, avec quelques bars de plage locaux."
+    },
+    "tips": [
+      {
+        "en": "Quiet stretch with no lifeguards: don't swim alone, and stay out when the sea is rough.",
+        "fr": "Plage tranquille sans surveillance : ne vous baignez pas seul et restez au sec quand la mer est agitée."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "favourite beach bar",
+      "getting there"
+    ]
+  },
+  {
+    "id": "gunjur-beach",
+    "name": "Gunjur beach",
+    "category": "beach",
+    "area": "Gunjur",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Miles of almost deserted golden sand on either side of Bator Sateh, one of the country's biggest fishing centres. The beachside Sand Dune Mosque is nearby.",
+      "fr": "Des kilomètres de sable doré presque désert de part et d'autre de Bator Sateh, l'un des plus grands centres de pêche du pays. La mosquée des dunes se trouve tout près, au bord de la plage."
+    },
+    "tips": [
+      {
+        "en": "Quiet stretch with no lifeguards: don't swim alone, and stay out when the sea is rough.",
+        "fr": "Plage tranquille sans surveillance : ne vous baignez pas seul et restez au sec quand la mer est agitée."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "visiting the fishing centre",
+      "mosque etiquette for visitors"
+    ]
+  },
+  {
+    "id": "kartong-beach",
+    "name": "Kartong beach",
+    "category": "beach",
+    "area": "Kartong",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "The most remote beach on the south coast: wild bays, palms and low dunes near the Senegal border and the Allahein River.",
+      "fr": "La plage la plus isolée de la côte sud : baies sauvages, palmiers et dunes basses près de la frontière sénégalaise et du fleuve Allahein."
+    },
+    "tips": [
+      {
+        "en": "Quiet stretch with no lifeguards: don't swim alone, and stay out when the sea is rough.",
+        "fr": "Plage tranquille sans surveillance : ne vous baignez pas seul et restez au sec quand la mer est agitée."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "where to eat",
+      "combine with the reptile farm and bird observatory?"
+    ]
+  },
+  {
+    "id": "jinack-island",
+    "name": "Jinack Island",
+    "category": "beach",
+    "area": "Jinack Island",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "About 10 km of near-deserted Atlantic beach in Niumi National Park, north of the river mouth. No roads: you get around on foot, by bike or by donkey cart.",
+      "fr": "Environ 10 km de plage atlantique presque déserte dans le parc national de Niumi, au nord de l'embouchure. Pas de routes : on se déplace à pied, à vélo ou en charrette à âne."
+    },
+    "tips": [
+      {
+        "en": "Very few amenities: bring water, sun protection and cash.",
+        "fr": "Très peu de services : prévoyez de l'eau, de la protection solaire et des espèces."
+      },
+      {
+        "en": "Quiet stretch with no lifeguards: don't swim alone, and stay out when the sea is rough.",
+        "fr": "Plage tranquille sans surveillance : ne vous baignez pas seul et restez au sec quand la mer est agitée."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "icon": "🏝️",
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "how to get there (boat from Denton Bridge or ferry to Barra)",
+      "day trip vs overnight",
+      "where to stay and eat",
+      "price of the boat"
     ]
   }
 ]
