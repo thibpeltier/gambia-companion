@@ -6,7 +6,7 @@ import guidesData from '../../content/guides.json';
 import phrasesData from '../../content/phrases.json';
 import placesData from '../../content/places.json';
 import pricesData from '../../content/prices.json';
-import type { Guide, Phrase, Place, PlaceCategory, Price, PriceCategory, PhraseCategory } from './schema';
+import type { Guide, Photo, Phrase, Place, PlaceCategory, Price, PriceCategory, PhraseCategory } from './schema';
 
 export const places = placesData as Place[];
 export const guides = guidesData as Guide[];
@@ -50,7 +50,9 @@ export const categoryIcon: Record<PlaceCategory, string> = {
   stay: '🛏️',
 };
 
-export const placeIcon = (p: Place) => p.icon ?? categoryIcon[p.category];
+export const photoUrl = (photo: Photo) => `${import.meta.env.BASE_URL}${photo.src}`;
+
+export const placeIcon =(p: Place) => p.icon ?? categoryIcon[p.category];
 
 export const findPlace =(id: string) => places.find((p) => p.id === id);
 export const findGuide = (id: string) => guides.find((g) => g.id === id);

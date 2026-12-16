@@ -1,0 +1,48 @@
+name: Fetch free photos
+
+# Run by hand (Actions tab → "Fetch free photos" → Run workflow, or via the API).
+# Searches Wikimedia Commons for free-licence photos of places that have none,
+# and pushes the result to a new "photos-…" branch for review before merging.
+on:
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: 'Also re-fetch places that already have Commons photos'
+        type: boolean
+        default: false
+      only:
+        description: 'Only these place ids (comma-separated, optional)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Find and download photos
+        run: |
+          node scripts/fetch-photos.mjs \
+            ${{ inputs.refresh && '--refresh' || '' }} \
+            ${{ inputs.only != '' && format('--only={0}', inputs.only) || '' }} | tee photo-report.txt
+      - name: Validate content
+        run: npm run validate
+      - name: Push to a review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          branch="photos-$(date -u +%Y%m%d-%H%M)"
+          git checkout -b "$branch"
+          git add content/places.json public/photos
+          if git diff --cached --quiet; then echo "No new photos."; exit 0; fi
+          git commit -m "Add free-licence photos from Wikimedia Commons" -m "$(cat photo-report.txt)"
+          git push origin "$branch"
+          echo "Pushed $branch"

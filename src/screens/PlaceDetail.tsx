@@ -1,3 +1,4 @@
+import { CreditedPhoto, Gallery } from '../components/Gallery';
 import { Icon } from '../components/Icon';
 import { PlaceMeta } from '../components/PlaceMeta';
 import { StatusBadge } from '../components/StatusBadge';
@@ -25,11 +26,8 @@ export function PlaceDetail({ id }: { id: string }) {
   return (
     <article>
       <div className={`place-hero cat-${place.category}`}>
-        {place.photos[0] ? (
-          <img src={`${import.meta.env.BASE_URL}${place.photos[0]}`} alt="" />
-        ) : (
-          <span aria-hidden="true">{placeIcon(place)}</span>
-        )}
+        <span aria-hidden="true">{placeIcon(place)}</span>
+        {place.photos[0] && <CreditedPhoto photo={place.photos[0]} className="hero-photo" />}
       </div>
 
       <PlaceMeta place={place} as="p" />
@@ -51,6 +49,8 @@ export function PlaceDetail({ id }: { id: string }) {
           <Icon name="heart" size={18} filled={saved} /> {saved ? t('place.saved') : t('place.save')}
         </button>
       </div>
+
+      <Gallery place={place} />
 
       {place.tips.length > 0 && (
         <section className="card">

@@ -34,8 +34,23 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2}'],
+        // Photos are not downloaded up front (too heavy on 3G). Each one is cached
+        // the first time it's viewed, so places you've looked at work offline.
+        globIgnores: ['**/photos/**'],
         navigateFallback: `${base}index.html`,
         cleanupOutdatedCaches: true,
+        runtimeCaching: [
+          {
+            // A regex, not a function: functions are copied into the service worker
+            // as text and can't see variables from this file.
+            urlPattern: /\/gambia-companion\/photos\//,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'photos',
+              expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 365 },
+            },
+          },
+        ],
       },
     }),
   ],
