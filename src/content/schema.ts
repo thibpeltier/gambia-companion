@@ -31,6 +31,18 @@ export const PlaceCategory = z.enum([
   'stay',
 ]);
 
+/** A photo we're allowed to ship: free licence (Wikimedia Commons) or T's own. */
+export const Photo = z.object({
+  src: z.string().regex(/^photos\/[a-z0-9-]+\/[\w.-]+\.(webp|jpg|png)$/, 'path under public/photos/<place-id>/'),
+  credit: z.string().min(1),
+  license: z.string().min(1),
+  /** Where the original lives (e.g. the Commons file page). Omit for T's own photos. */
+  source: z.string().url().optional(),
+});
+
+/** Public Instagram post or reel URL, e.g. https://www.instagram.com/p/ABC123/ */
+export const InstagramPost = z.string().regex(/^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/?$/, 'Instagram post or reel URL');
+
 /** Kind of place to stay (only used when category is "stay"). */
 export const StayType = z.enum(['hotel', 'resort', 'boutique', 'bnb', 'guesthouse', 'lodge', 'camp', 'villa']);
 
@@ -49,7 +61,15 @@ export const Place = z
     typicalCost: Localized.nullable(),
     bestTime: Localized.nullable(),
     gettingThere: Localized.nullable(),
-    photos: z.array(z.string()),
+    /** Free-licence or own photos, stored under public/photos/<id>/. Credit is always shown. */
+    photos: z.array(Photo),
+    /** Instagram: the venue's own account and/or specific public posts to embed (tap to load, online only). */
+    instagram: z
+      .object({
+        account: z.string().regex(/^[A-Za-z0-9._]{1,30}$/, 'handle without @').optional(),
+        posts: z.array(InstagramPost).optional(),
+      })
+      .optional(),
     /** Optional emoji to use instead of the category's (e.g. 🐍 for a reptile farm). */
     icon: z.string().min(1).max(8).optional(),
     featured: z.boolean().optional(),
@@ -116,6 +136,7 @@ export type Localized = z.infer<typeof Localized>;
 export type Place = z.infer<typeof Place>;
 export type PlaceCategory = z.infer<typeof PlaceCategory>;
 export type StayType = z.infer<typeof StayType>;
+export type Photo = z.infer<typeof Photo>;
 export type Guide = z.infer<typeof Guide>;
 export type Price = z.infer<typeof Price>;
 export type PriceCategory = z.infer<typeof PriceCategory>;

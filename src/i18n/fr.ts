@@ -62,6 +62,16 @@ export const fr: Record<MessageKey, string> = {
   'place.notFound': 'Lieu introuvable.',
   'place.forKids': 'Idéal avec des enfants',
 
+  'gallery.title': 'Photos et vidéos',
+  'gallery.photoBy': 'Photo : {credit} · {license}',
+  'gallery.instagramShow': 'Afficher les publications Instagram ({n})',
+  'gallery.instagramPost': 'Publication Instagram',
+  'gallery.instagramNote': 'Chargé depuis Instagram, qui peut déposer ses propres cookies.',
+  'gallery.instagramOffline': 'Les publications Instagram s’affichent quand vous êtes en ligne.',
+  'gallery.more': 'Plus de photos et de vidéos :',
+  'gallery.googleMaps': 'Photos Google Maps',
+  'gallery.tiktok': 'Vidéos TikTok',
+
   'status.draft': 'Pas encore vérifié',
   'status.verified': 'Vérifié le {date}',
 

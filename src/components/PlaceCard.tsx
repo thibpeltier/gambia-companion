@@ -1,4 +1,4 @@
-import { placeIcon } from '../content';
+import { photoUrl, placeIcon } from '../content';
 import type { Place } from '../content/schema';
 import { useI18n } from '../i18n';
 import { href } from '../router';
@@ -10,10 +10,15 @@ export function PlaceCard({ place }: { place: Place }) {
   return (
     <a className="place-card" href={href.place(place.id)}>
       <div className={`place-thumb cat-${place.category}`} aria-hidden="true">
-        {place.photos[0] ? (
-          <img src={`${import.meta.env.BASE_URL}${place.photos[0]}`} alt="" loading="lazy" />
-        ) : (
-          <span>{placeIcon(place)}</span>
+        <span>{placeIcon(place)}</span>
+        {place.photos[0] && (
+          <img
+            src={photoUrl(place.photos[0])}
+            alt=""
+            loading="lazy"
+            decoding="async"
+            onError={(e) => (e.currentTarget.style.display = 'none')}
+          />
         )}
       </div>
       <div className="place-body">

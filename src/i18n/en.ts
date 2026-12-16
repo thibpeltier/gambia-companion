@@ -60,6 +60,16 @@ export const en = {
   'place.notFound': "We couldn't find that place.",
   'place.forKids': 'Good for kids',
 
+  'gallery.title': 'Photos & videos',
+  'gallery.photoBy': 'Photo: {credit} · {license}',
+  'gallery.instagramShow': 'Show Instagram posts ({n})',
+  'gallery.instagramPost': 'Instagram post',
+  'gallery.instagramNote': 'Loads from Instagram, which may set its own cookies.',
+  'gallery.instagramOffline': "Instagram posts show when you're online.",
+  'gallery.more': 'See more photos and videos:',
+  'gallery.googleMaps': 'Google Maps photos',
+  'gallery.tiktok': 'TikTok videos',
+
   'status.draft': 'Not yet verified',
   'status.verified': 'Last checked {date}',
 

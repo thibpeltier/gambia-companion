@@ -293,6 +293,9 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "cocooceangambia"
+    },
     "forKids": true,
     "lastVerified": null,
     "status": "draft",
@@ -301,7 +304,8 @@
       "brunch hours (reported 1–4 pm)",
       "price per adult and per child",
       "booking needed?",
-      "honest take after visiting"
+      "honest take after visiting",
+      "two Instagram accounts exist (@cocooceangambia, @cocooceanresort): confirm which is official"
     ]
   },
   {
@@ -320,13 +324,17 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "sounrestaurant"
+    },
     "lastVerified": null,
     "status": "draft",
     "todo": [
       "coords",
       "opening days (reported Tue–Sun)",
       "price range",
-      "honest take after visiting"
+      "honest take after visiting",
+      "reported adults only (18+) on its Instagram bio: confirm and add as a tip"
     ]
   },
   {
@@ -629,6 +637,9 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "ngalalodgehotel"
+    },
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1182,12 +1193,16 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "cocooceangambia"
+    },
     "lastVerified": null,
     "status": "draft",
     "todo": [
       "coords",
       "price per night",
-      "honest take (visit or stay)"
+      "honest take (visit or stay)",
+      "two Instagram accounts exist (@cocooceangambia, @cocooceanresort): confirm which is official"
     ]
   },
   {
@@ -1207,6 +1222,9 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "ngalalodgehotel"
+    },
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1233,6 +1251,9 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "majulaboutiquehotel"
+    },
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1412,6 +1433,9 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "footstepsgambia"
+    },
     "lastVerified": null,
     "status": "draft",
     "todo": [
@@ -1871,6 +1895,9 @@
     "bestTime": null,
     "gettingThere": null,
     "photos": [],
+    "instagram": {
+      "account": "kombobeach"
+    },
     "forKids": true,
     "lastVerified": null,
     "status": "draft",
