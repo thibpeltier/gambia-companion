@@ -33,10 +33,12 @@ export const fr: Record<MessageKey, string> = {
   'category.wildlife': 'Faune',
   'category.culture': 'Culture',
   'category.history': 'Histoire',
-  'category.food': 'Cuisine',
+  'category.food': 'Manger et boire',
   'category.nightlife': 'Sorties',
   'category.market': 'Marchés',
   'category.excursion': 'Excursions',
+  'category.activity': 'Activités',
+  'category.kids': 'Pour les enfants',
 
   'country.SN': 'Sénégal',
 

@@ -23,6 +23,8 @@ export const placeCategories: PlaceCategory[] = [
   'nightlife',
   'market',
   'excursion',
+  'activity',
+  'kids',
 ];
 export const priceCategories: PriceCategory[] = ['transport', 'excursions', 'food-drink', 'shopping', 'connectivity', 'other'];
 export const phraseCategories: PhraseCategory[] = ['greetings', 'courtesy', 'shopping', 'getting-around', 'emergency'];
@@ -37,18 +39,25 @@ export const categoryIcon: Record<PlaceCategory, string> = {
   nightlife: '🎶',
   market: '🧺',
   excursion: '🛶',
+  activity: '🚣',
+  kids: '🧒',
 };
 
 export const findPlace = (id: string) => places.find((p) => p.id === id);
 export const findGuide = (id: string) => guides.find((g) => g.id === id);
 
 /** Areas in the order they appear in the content (coast first, as authored). */
-export const areas: string[] = [...new Set(places.map((p) => p.area))];
+export const areas: string[] = [...new Set(places.map((p) => p.area).filter((a): a is string => a !== null))];
 
-/** Google Maps link by coordinates when known, otherwise by name. */
-export function mapsUrl(place: Place): string {
-  const query = place.coords
-    ? `${place.coords.lat},${place.coords.lng}`
-    : `${place.name}, ${place.country === 'SN' ? 'Senegal' : 'The Gambia'}`;
+/**
+ * Google Maps link by coordinates when known, otherwise by name and area.
+ * null when there's nothing to locate yet (no coordinates and no area).
+ */
+export function mapsUrl(place: Place): string | null {
+  const country = place.country === 'SN' ? 'Senegal' : 'The Gambia';
+  let query: string;
+  if (place.coords) query = `${place.coords.lat},${place.coords.lng}`;
+  else if (place.area) query = `${place.name}, ${place.area}, ${country}`;
+  else return null;
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }

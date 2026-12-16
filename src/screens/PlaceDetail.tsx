@@ -13,6 +13,7 @@ export function PlaceDetail({ id }: { id: string }) {
   if (!place) return <p className="empty">{t('place.notFound')}</p>;
 
   const saved = isSaved(place.id);
+  const maps = mapsUrl(place);
   const fact = (label: string, value: Localized | null) => (
     <div className="fact">
       <dt>{label}</dt>
@@ -31,7 +32,8 @@ export function PlaceDetail({ id }: { id: string }) {
       </div>
 
       <p className="place-meta">
-        {t(`category.${place.category}`)} · {place.area}
+        {t(`category.${place.category}`)}
+        {place.area && <> · {place.area}</>}
         {place.country === 'SN' && <> · {t('country.SN')}</>}
       </p>
       <h1 className="page-title">{place.name}</h1>
@@ -40,9 +42,11 @@ export function PlaceDetail({ id }: { id: string }) {
       <p className="lead">{loc(place.summary)}</p>
 
       <div className="actions">
-        <a className="btn primary" href={mapsUrl(place)} target="_blank" rel="noopener noreferrer">
-          <Icon name="map" size={18} /> {t('place.openMaps')}
-        </a>
+        {maps && (
+          <a className="btn primary" href={maps} target="_blank" rel="noopener noreferrer">
+            <Icon name="map" size={18} /> {t('place.openMaps')}
+          </a>
+        )}
         <button type="button" className={saved ? 'btn saved' : 'btn'} onClick={() => toggle(place.id)} aria-pressed={saved}>
           <Icon name="heart" size={18} filled={saved} /> {saved ? t('place.saved') : t('place.save')}
         </button>

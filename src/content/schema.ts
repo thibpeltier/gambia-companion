@@ -27,6 +27,8 @@ export const PlaceCategory = z.enum([
   'nightlife',
   'market',
   'excursion',
+  'activity',
+  'kids',
 ]);
 
 export const Place = z
@@ -34,7 +36,8 @@ export const Place = z
     id: Slug,
     name: z.string().min(1),
     category: PlaceCategory,
-    area: z.string().min(1),
+    /** null for things that aren't tied to one place yet (e.g. "a boat trip" before an operator is chosen) */
+    area: z.string().min(1).nullable(),
     country: z.enum(['GM', 'SN']),
     coords: z.object({ lat: z.number().min(-90).max(90), lng: z.number().min(-180).max(180) }).nullable(),
     summary: Localized,
