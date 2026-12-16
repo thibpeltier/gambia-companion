@@ -1,4 +1,4 @@
-import { categoryIcon } from '../content';
+import { placeIcon } from '../content';
 import type { Place } from '../content/schema';
 import { useI18n } from '../i18n';
 import { href } from '../router';
@@ -13,7 +13,7 @@ export function PlaceCard({ place }: { place: Place }) {
         {place.photos[0] ? (
           <img src={`${import.meta.env.BASE_URL}${place.photos[0]}`} alt="" loading="lazy" />
         ) : (
-          <span>{categoryIcon[place.category]}</span>
+          <span>{placeIcon(place)}</span>
         )}
       </div>
       <div className="place-body">

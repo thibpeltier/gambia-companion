@@ -1,7 +1,7 @@
 import { Icon } from '../components/Icon';
 import { PlaceMeta } from '../components/PlaceMeta';
 import { StatusBadge } from '../components/StatusBadge';
-import { categoryIcon, findPlace, mapsUrl } from '../content';
+import { findPlace, mapsUrl, placeIcon } from '../content';
 import type { Localized } from '../content/schema';
 import { useI18n } from '../i18n';
 import { useSaved } from '../saved';
@@ -28,13 +28,16 @@ export function PlaceDetail({ id }: { id: string }) {
         {place.photos[0] ? (
           <img src={`${import.meta.env.BASE_URL}${place.photos[0]}`} alt="" />
         ) : (
-          <span aria-hidden="true">{categoryIcon[place.category]}</span>
+          <span aria-hidden="true">{placeIcon(place)}</span>
         )}
       </div>
 
       <PlaceMeta place={place} as="p" />
       <h1 className="page-title">{place.name}</h1>
-      <StatusBadge status={place.status} lastVerified={place.lastVerified} />
+      <div className="badges">
+        <StatusBadge status={place.status} lastVerified={place.lastVerified} />
+        {(place.forKids || place.category === 'kids') && <span className="badge kids">{t('place.forKids')}</span>}
+      </div>
 
       <p className="lead">{loc(place.summary)}</p>
 
