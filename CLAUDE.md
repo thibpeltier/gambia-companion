@@ -15,7 +15,8 @@ Owner: T. T will be on the ground in The Gambia Jan 1 – Feb 3, 2027 to gather 
 
 ## How we work
 - T works from his phone through Claude Code cloud sessions (Claude app → Code tab, or claude.ai/code) on this GitHub repo. There is no local machine.
-- Cloud sessions work on a branch; T reviews and merges from his phone.
+- **Merge automatically.** T doesn't review before merging. Once the "Definition of done" checks below pass, get the change onto `main` yourself: open a PR and squash-merge it right away (`gh api repos/thibpeltier/gambia-companion/pulls/<n>/merge -X PUT -f merge_method=squash`), or push straight to `main`. Then tell T what changed.
+- If a change can't pass the checks, don't merge it: leave it on its branch and tell T why. (If a broken build ever reaches `main`, the deploy fails and the last good version stays live.)
 - **Preview:** every push to `main` builds and deploys to GitHub Pages at https://thibpeltier.github.io/gambia-companion/ . T tests there on his phone, including offline.
 - Keep commits small and descriptive.
 
