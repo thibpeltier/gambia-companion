@@ -37,6 +37,16 @@ export const en = {
   'category.excursion': 'Trips',
   'category.activity': 'Activities',
   'category.kids': 'For kids',
+  'category.stay': 'Stay',
+
+  'stay.hotel': 'Hotel',
+  'stay.resort': 'Beach resort',
+  'stay.boutique': 'Boutique hotel',
+  'stay.bnb': 'B&B',
+  'stay.guesthouse': 'Guesthouse',
+  'stay.lodge': 'Lodge',
+  'stay.camp': 'Camp',
+  'stay.villa': 'Villas',
 
   'country.SN': 'Senegal',
 

@@ -13,19 +13,24 @@ export const guides = guidesData as Guide[];
 export const prices = pricesData as Price[];
 export const phrases = phrasesData as Phrase[];
 
+/** Order of the category chips in Explore: the most-used first. */
 export const placeCategories: PlaceCategory[] = [
+  'food',
+  'stay',
   'beach',
   'nature',
   'wildlife',
   'culture',
   'history',
-  'food',
-  'nightlife',
   'market',
   'excursion',
   'activity',
   'kids',
+  'nightlife',
 ];
+
+export const isPlaceCategory = (s: string | undefined): s is PlaceCategory =>
+  !!s && (placeCategories as string[]).includes(s);
 export const priceCategories: PriceCategory[] = ['transport', 'excursions', 'food-drink', 'shopping', 'connectivity', 'other'];
 export const phraseCategories: PhraseCategory[] = ['greetings', 'courtesy', 'shopping', 'getting-around', 'emergency'];
 
@@ -41,6 +46,7 @@ export const categoryIcon: Record<PlaceCategory, string> = {
   excursion: '🛶',
   activity: '🚣',
   kids: '🧒',
+  stay: '🛏️',
 };
 
 export const findPlace = (id: string) => places.find((p) => p.id === id);

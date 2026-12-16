@@ -288,7 +288,7 @@ h3 {
 
 .quick-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 8px;
 }
 
@@ -400,6 +400,7 @@ h3 {
 .cat-excursion { background: linear-gradient(160deg, #cfe3ef, #97c3dc); }
 .cat-activity { background: linear-gradient(160deg, #d3ecec, #8fcfcf); }
 .cat-kids { background: linear-gradient(160deg, #fde3ef, #f5b3cf); }
+.cat-stay { background: linear-gradient(160deg, #e6e1f3, #c3b8e6); }
 
 .tips {
   margin: 0;

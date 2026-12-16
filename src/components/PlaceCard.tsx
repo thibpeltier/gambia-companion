@@ -3,9 +3,10 @@ import type { Place } from '../content/schema';
 import { useI18n } from '../i18n';
 import { href } from '../router';
 import { Icon } from './Icon';
+import { PlaceMeta } from './PlaceMeta';
 
 export function PlaceCard({ place }: { place: Place }) {
-  const { t, loc } = useI18n();
+  const { loc } = useI18n();
   return (
     <a className="place-card" href={href.place(place.id)}>
       <div className={`place-thumb cat-${place.category}`} aria-hidden="true">
@@ -16,11 +17,7 @@ export function PlaceCard({ place }: { place: Place }) {
         )}
       </div>
       <div className="place-body">
-        <div className="place-meta">
-          {t(`category.${place.category}`)}
-          {place.area && <> · {place.area}</>}
-          {place.country === 'SN' && <> · {t('country.SN')}</>}
-        </div>
+        <PlaceMeta place={place} />
         <div className="place-name">{place.name}</div>
         <p className="place-summary">{loc(place.summary)}</p>
       </div>

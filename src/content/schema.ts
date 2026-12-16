@@ -29,13 +29,18 @@ export const PlaceCategory = z.enum([
   'excursion',
   'activity',
   'kids',
+  'stay',
 ]);
+
+/** Kind of place to stay (only used when category is "stay"). */
+export const StayType = z.enum(['hotel', 'resort', 'boutique', 'bnb', 'guesthouse', 'lodge', 'camp', 'villa']);
 
 export const Place = z
   .object({
     id: Slug,
     name: z.string().min(1),
     category: PlaceCategory,
+    stayType: StayType.optional(),
     /** null for things that aren't tied to one place yet (e.g. "a boat trip" before an operator is chosen) */
     area: z.string().min(1).nullable(),
     country: z.enum(['GM', 'SN']),
@@ -51,7 +56,11 @@ export const Place = z
     status: Status,
     todo: z.array(z.string()).optional(),
   })
-  .refine(requireDateWhenVerified, verifiedNeedsDate);
+  .refine(requireDateWhenVerified, verifiedNeedsDate)
+  .refine((p) => p.category === 'stay' || p.stayType === undefined, {
+    message: 'stayType is only for category "stay"',
+    path: ['stayType'],
+  });
 
 export const Guide = z
   .object({
@@ -103,6 +112,7 @@ export const Phrases = z.array(Phrase);
 export type Localized = z.infer<typeof Localized>;
 export type Place = z.infer<typeof Place>;
 export type PlaceCategory = z.infer<typeof PlaceCategory>;
+export type StayType = z.infer<typeof StayType>;
 export type Guide = z.infer<typeof Guide>;
 export type Price = z.infer<typeof Price>;
 export type PriceCategory = z.infer<typeof PriceCategory>;

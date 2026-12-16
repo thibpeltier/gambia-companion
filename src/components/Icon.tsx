@@ -11,6 +11,8 @@ const paths = {
   search: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zm9 3-4.3-4.3',
   tag: 'M3 12V4h8l10 10-8 8zM7.5 8.5h.01',
   chevron: 'M9 5l7 7-7 7',
+  cup: 'M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zm11 1h1.5a2.5 2.5 0 0 1 0 5H16M8 2.5v2.5m3-2.5v2.5',
+  bed: 'M3 18V7m0 6h18v5M3 13V11a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m10 0v-1a3 3 0 0 0-3-3h-5',
 } as const;
 
 export type IconName = keyof typeof paths;
