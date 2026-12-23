@@ -4,6 +4,7 @@ import { useI18n } from '../i18n';
 import { href } from '../router';
 import { Icon } from './Icon';
 import { PlaceMeta } from './PlaceMeta';
+import { CardRating } from './StarRating';
 
 /** `compact`: name and meta only (Close by). `from`: the place this card is listed on. */
 export function PlaceCard({ place, compact = false, from }: { place: Place; compact?: boolean; from?: string }) {
@@ -24,7 +25,9 @@ export function PlaceCard({ place, compact = false, from }: { place: Place; comp
       </div>
       <div className="place-body">
         <PlaceMeta place={place} />
-        <div className="place-name">{place.name}</div>
+        <div className="place-name">
+          {place.name} <CardRating placeId={place.id} />
+        </div>
         {!compact && <p className="place-summary">{loc(place.summary)}</p>}
       </div>
       <span className="chevron" aria-hidden="true">

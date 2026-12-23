@@ -70,12 +70,14 @@ Only T sets `status: "verified"`, and it requires `lastVerified`.
 ## MVP screens
 1. **Home**: quick links (Explore, Eat & drink, Stay, Practical, Prices, Phrases), the "first 24 hours" guide, a few featured places
 2. **Explore**: list with filters by category and area; search. `#/explore/<category>` opens it pre-filtered (Eat & drink and Stay links use this); a place's back link returns to its category.
-3. **Place detail**: summary, photos & Instagram, tips, typical cost, getting there, open in maps, save, close by
+3. **Place detail**: summary, your rating (1–5 stars), photos & Instagram, tips, typical cost, getting there, open in maps, save, close by
 4. **Practical**: guides list → guide detail (markdown)
 5. **Prices**: grouped "what things should cost" table
 6. **Phrases**: EN/FR ↔ Mandinka/Wolof
-7. **Saved**: favorites in localStorage
+7. **Saved**: favorites and your ratings (highest first), in localStorage
 8. **Settings**: language (EN/FR), about, content version
+
+Ratings are personal: stored on the device only (`src/ratings.ts`), shown as "★ 4" on cards. Shared or average ratings would need a backend, which is out of scope for v1.
 
 ## Out of scope for v1
 Accounts, bookings, payments, reviews/user-generated content, backend, analytics.

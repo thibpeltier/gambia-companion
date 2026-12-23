@@ -2,6 +2,7 @@ import { CreditedPhoto, Gallery } from '../components/Gallery';
 import { Icon } from '../components/Icon';
 import { PlaceCard } from '../components/PlaceCard';
 import { PlaceMeta } from '../components/PlaceMeta';
+import { StarRating } from '../components/StarRating';
 import { StatusBadge } from '../components/StatusBadge';
 import { closeBy, findPlace, mapsUrl, placeIcon } from '../content';
 import type { Localized } from '../content/schema';
@@ -51,6 +52,8 @@ export function PlaceDetail({ id }: { id: string }) {
           <Icon name="heart" size={18} filled={saved} /> {saved ? t('place.saved') : t('place.save')}
         </button>
       </div>
+
+      <StarRating placeId={place.id} />
 
       <Gallery place={place} />
 

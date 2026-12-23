@@ -435,6 +435,59 @@ h3 {
   color: inherit;
 }
 
+/* Your rating (stars under the Maps / Save buttons) */
+.rating {
+  margin: 4px 0 8px;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rating-label {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.stars {
+  display: flex;
+}
+
+.star {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #c9bfae;
+  cursor: pointer;
+}
+
+.star.on {
+  color: #e0a21b;
+}
+
+.rating-note {
+  margin: 0;
+}
+
+.card-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #b07d0e;
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+
 /* Close by: compact cards at the bottom of a place */
 .close-by {
   margin: 20px 0 8px;

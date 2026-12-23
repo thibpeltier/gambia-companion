@@ -61,6 +61,10 @@ export const en = {
   'place.forKids': 'Good for kids',
   'place.closeBy': 'Close by',
   'place.closeByNote': 'In the same area or a neighbouring one.',
+  'rating.label': 'Your rating',
+  'rating.stars': '{n} out of 5',
+  'rating.note': 'Saved on this phone only. Tap the same star again to clear.',
+  'rating.yours': 'Your rating: {n} out of 5',
 
   'gallery.title': 'Photos & videos',
   'gallery.photoBy': 'Photo: {credit} · {license}',
@@ -104,6 +108,7 @@ export const en = {
   'saved.title': 'Saved',
   'saved.empty': 'Places you save show up here, even offline.',
   'saved.browse': 'Browse places',
+  'saved.rated': 'Your ratings',
 
   'settings.title': 'Settings',
   'settings.language': 'Language',
