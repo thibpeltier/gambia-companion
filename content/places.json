@@ -1560,6 +1560,40 @@
     ]
   },
   {
+    "id": "asamai-villas",
+    "name": "Asamai Villas & Spa",
+    "category": "stay",
+    "stayType": "villa",
+    "area": "Sifoe",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Villas in tropical gardens near Sifoe village in Kombo South, inland among the forest and close to the river, with a pool, a spa and a restaurant serving African and Mediterranean food.",
+      "fr": "Villas dans des jardins tropicaux près du village de Sifoe (Kombo South), dans les terres, entre forêt et rivière, avec piscine, spa et un restaurant de cuisine africaine et méditerranéenne."
+    },
+    "tips": [
+      {
+        "en": "A quiet inland base: the villas arrange guided birdwatching in the nearby forest and along the river, plus bike tours, fishing and village culture tours.",
+        "fr": "Une base calme dans les terres : les villas organisent l'observation des oiseaux avec un guide en forêt et au bord de la rivière, ainsi que des balades à vélo, de la pêche et des visites de village."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "price per night",
+      "reported: about 8 km from Gunjur and 19 km from Banjul airport (booking sites)",
+      "reported: also listed as 'Asamai Rooms' on booking sites; same place?",
+      "reported: pool may be seasonal (booking site)",
+      "website / Instagram: none found yet",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
     "id": "sandele-eco-retreat",
     "name": "Sandele Eco Retreat",
     "category": "stay",
@@ -1685,6 +1719,51 @@
       "still open?",
       "coords",
       "price per night",
+      "honest take (visit or stay)"
+    ]
+  },
+  {
+    "id": "abcas-creek-lodge",
+    "name": "AbCa's Creek Lodge",
+    "category": "stay",
+    "stayType": "lodge",
+    "area": "Bintang",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Family-run lodge on a tidal mangrove creek near Bintang, about 1.5 hours inland from the coast. Rooms and chalets, a restaurant, monkeys in the garden and plenty of birds.",
+      "fr": "Lodge familial au bord d'un bras de mer à mangroves près de Bintang, à environ 1 h 30 de la côte. Chambres et chalets, restaurant, singes dans le jardin et beaucoup d'oiseaux."
+    },
+    "tips": [
+      {
+        "en": "Made for birders: go out with a bird guide, by boat through the mangroves, or by bike. They also run a cooking class in a local compound.",
+        "fr": "Idéal pour les ornithologues : sortie avec un guide, en bateau dans la mangrove ou à vélo. Ils proposent aussi un cours de cuisine dans une concession du village."
+      },
+      {
+        "en": "The creek is tidal and can look almost empty at low tide, so ask the lodge when to go out by boat.",
+        "fr": "Le bras de mer suit la marée et peut sembler presque vide à marée basse : demandez au lodge le bon moment pour sortir en bateau."
+      },
+      {
+        "en": "Works as a day trip from the coast (there's a restaurant), but one or two nights is better.",
+        "fr": "Faisable dans la journée depuis la côte (il y a un restaurant), mais une ou deux nuits, c'est mieux."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "instagram": {
+      "account": "abcascreeklodge"
+    },
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords (reported: 13.2279, -16.2235 on birdingplaces.eu)",
+      "price per night",
+      "reported: from Brikama take the Mandinaba road to Killy, turn left, 2 km, right at the sign, 400 m (birdingplaces.eu)",
+      "reported: pick-up from the airport or coast €50 (2024 rate)",
+      "reported: no swimming pool (gambia.co.uk)",
+      "reported: website abcascreeklodge.com (Instagram link taken from it)",
       "honest take (visit or stay)"
     ]
   },
