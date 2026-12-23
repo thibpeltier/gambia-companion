@@ -63,6 +63,10 @@ export const fr: Record<MessageKey, string> = {
   'place.forKids': 'Idéal avec des enfants',
   'place.closeBy': 'À proximité',
   'place.closeByNote': 'Dans la même zone ou une zone voisine.',
+  'rating.label': 'Votre note',
+  'rating.stars': '{n} sur 5',
+  'rating.note': "Enregistrée sur ce téléphone uniquement. Touchez la même étoile pour l'effacer.",
+  'rating.yours': 'Votre note : {n} sur 5',
 
   'gallery.title': 'Photos et vidéos',
   'gallery.photoBy': 'Photo : {credit} · {license}',
@@ -106,6 +110,7 @@ export const fr: Record<MessageKey, string> = {
   'saved.title': 'Favoris',
   'saved.empty': 'Les lieux enregistrés apparaissent ici, même hors ligne.',
   'saved.browse': 'Parcourir les lieux',
+  'saved.rated': 'Vos notes',
 
   'settings.title': 'Réglages',
   'settings.language': 'Langue',
