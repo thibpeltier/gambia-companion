@@ -24,6 +24,7 @@
     { "a": "Tujereng", "b": "Sanyang", "weight": 1 },
     { "a": "Sanyang", "b": "Gunjur", "weight": 1.5 },
     { "a": "Gunjur", "b": "Kartong", "weight": 1.5 },
+    { "a": "Sifoe", "b": "Gunjur", "weight": 1.5 },
     { "a": "Serrekunda", "b": "Lamin", "weight": 1.5 },
     { "a": "Serrekunda", "b": "Abuko", "weight": 1.5 },
     { "a": "Lamin", "b": "Abuko", "weight": 0.5 },
