@@ -118,6 +118,7 @@ export const en = {
   'phrases.intro': 'A few words go a long way. Greetings especially.',
   'phrases.mandinka': 'Mandinka',
   'phrases.wolof': 'Wolof',
+  'phrases.or': 'or',
   'phrases.unknown': '—',
   'phrases.note': 'Spellings vary. These are being checked with Gambian speakers.',
   'phrases.cat.greetings': 'Greetings',

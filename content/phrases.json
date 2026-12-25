@@ -40,7 +40,7 @@
     "category": "greetings",
     "en": "How are you?",
     "fr": "Comment ça va ?",
-    "mandinka": "I be dii?",
+    "mandinka": "I be dii? / I be ñaadii?",
     "wolof": "Nanga def?",
     "status": "draft"
   },
@@ -86,7 +86,7 @@
     "en": "How much is it?",
     "fr": "C'est combien ?",
     "mandinka": "Jelu?",
-    "wolof": "Ñaata la?",
+    "wolof": "Ñaata la? / Ñaata lay jar?",
     "status": "draft"
   },
   {
@@ -95,7 +95,7 @@
     "en": "I'm fine (I'm here only)",
     "fr": "Ça va (je suis là, c'est tout)",
     "mandinka": "M be jaŋ doroŋ",
-    "wolof": "Maa ngi fi rekk",
+    "wolof": "Maa ngi fi rekk / Man fi rekk",
     "status": "draft"
   },
   {
@@ -104,7 +104,7 @@
     "en": "Good morning",
     "fr": "Bonjour (le matin)",
     "mandinka": "I saama",
-    "wolof": "Jàmm nga fanaane?",
+    "wolof": "Jàmm nga fanaane? / Nanga fanaane?",
     "status": "draft"
   },
   {
@@ -112,8 +112,8 @@
     "category": "greetings",
     "en": "What's your name?",
     "fr": "Comment vous appelez-vous ?",
-    "mandinka": "I tondii?",
-    "wolof": "Naka nga tudd?",
+    "mandinka": "I tondii? / I too duŋ?",
+    "wolof": "Naka nga tudd? / Noo tudd?",
     "status": "draft"
   },
   {
@@ -122,7 +122,7 @@
     "en": "My name is …",
     "fr": "Je m'appelle …",
     "mandinka": null,
-    "wolof": "Maa ngi tudd …",
+    "wolof": "Maa ngi tudd … / … laa tudd",
     "status": "draft"
   },
   {
@@ -131,7 +131,7 @@
     "en": "Where are you from?",
     "fr": "D'où venez-vous ?",
     "mandinka": "I bota mintoo le?",
-    "wolof": "Foo jóge?",
+    "wolof": "Foo jóge? / Fan nga jóge?",
     "status": "draft"
   },
   {
@@ -140,7 +140,7 @@
     "en": "See you next time",
     "fr": "À la prochaine",
     "mandinka": null,
-    "wolof": "Ba beneen yoon",
+    "wolof": "Ba beneen yoon / Ba beneen",
     "status": "draft"
   },
   {
@@ -158,7 +158,7 @@
     "en": "Please",
     "fr": "S'il vous plaît",
     "mandinka": "Dukare",
-    "wolof": "Su la neexee",
+    "wolof": "Su la neexee / Lél",
     "status": "draft"
   },
   {
@@ -329,7 +329,7 @@
     "en": "That's too expensive",
     "fr": "C'est trop cher",
     "mandinka": "Wo daa koleyaata baake",
-    "wolof": "Dafa seer",
+    "wolof": "Dafa seer / Seer na lool",
     "status": "draft"
   },
   {
@@ -346,7 +346,7 @@
     "category": "food",
     "en": "Water",
     "fr": "Eau",
-    "mandinka": "Jiyo",
+    "mandinka": "Jiyo / Jii",
     "wolof": "Ndox",
     "status": "draft"
   },
@@ -419,7 +419,7 @@
     "en": "Where is …?",
     "fr": "Où est … ?",
     "mandinka": "… mintoo le?",
-    "wolof": "Fan la …?",
+    "wolof": "Fan la …? / Ana …?",
     "status": "draft"
   },
   {
@@ -482,7 +482,7 @@
     "en": "Tomorrow",
     "fr": "Demain",
     "mandinka": "Saama",
-    "wolof": "Élék",
+    "wolof": "Élék / Suba",
     "status": "draft"
   },
   {
@@ -545,7 +545,7 @@
     "en": "Doctor",
     "fr": "Médecin",
     "mandinka": "Dokitooroo",
-    "wolof": "Doktoor",
+    "wolof": "Doktoor / Fajkat",
     "status": "draft"
   },
   {

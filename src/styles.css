@@ -891,6 +891,18 @@ a.tag {
   font-weight: 600;
 }
 
+.phrase-alt {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.phrase-alt strong {
+  font-weight: 600;
+  color: var(--river);
+}
+
 .phrase.muted {
   color: var(--muted);
   font-weight: 400;

@@ -120,6 +120,7 @@ export const fr: Record<MessageKey, string> = {
   'phrases.intro': 'Quelques mots font toute la différence, surtout les salutations.',
   'phrases.mandinka': 'Mandinka',
   'phrases.wolof': 'Wolof',
+  'phrases.or': 'ou',
   'phrases.unknown': '—',
   'phrases.note': 'L’orthographe varie. Ces phrases sont en cours de vérification auprès de locuteurs gambiens.',
   'phrases.cat.greetings': 'Salutations',
