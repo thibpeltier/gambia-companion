@@ -2,6 +2,8 @@
   "about": "Which areas are next to each other, for the 'Close by' section on place pages. weight: 0 = same spot, 0.5 = a short walk, 1 = next area along, 1.5-2 = a short drive. Weights add up along a route; places more than 2 apart are not shown as close by. Area names must match the places' area field exactly. Areas with no link (e.g. upriver camps) simply show no 'Close by' section.",
   "links": [
     { "a": "Banjul", "b": "Bakau", "weight": 1.5 },
+    { "a": "Banjul", "b": "Barra", "weight": 2 },
+    { "a": "Wassu", "b": "Janjanbureh", "weight": 2 },
     { "a": "Bakau", "b": "Cape Point", "weight": 0.5 },
     { "a": "Bakau", "b": "Fajara", "weight": 1 },
     { "a": "Fajara", "b": "Kairaba Avenue", "weight": 0.5 },

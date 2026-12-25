@@ -302,6 +302,165 @@
     ]
   },
   {
+    "id": "national-museum",
+    "name": "National Museum of The Gambia",
+    "category": "culture",
+    "icon": "🏺",
+    "tags": [
+      "history",
+      "culture"
+    ],
+    "area": "Banjul",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Small museum on Independence Drive in Banjul, with displays on the capital, the colonial years and independence, and objects going back to the Stone Age.",
+      "fr": "Petit musée sur Independence Drive, à Banjul : la capitale, la période coloniale, l'indépendance et des objets remontant à l'âge de pierre."
+    },
+    "tips": [
+      {
+        "en": "Easy to combine with Arch 22 and Albert Market in one Banjul outing.",
+        "fr": "Facile à combiner avec l'Arch 22 et Albert Market en une seule sortie à Banjul."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "nearby": [
+      "arch-22",
+      "albert-market"
+    ],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "reported: entry D200 (2025–2026)",
+      "opening hours: sources disagree (Wikivoyage, April 2026: Mon–Thu 9–18, Fri–Sun 9–17; another says closed Sundays)",
+      "photos",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "arch-22",
+    "name": "Arch 22",
+    "category": "culture",
+    "icon": "🏛️",
+    "tags": [
+      "history"
+    ],
+    "area": "Banjul",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "The tall gateway at the entrance to Banjul, built in 1996 to mark the 1994 coup. Climb it for a wide view over the city and the river, with a small museum at the top.",
+      "fr": "La grande porte à l'entrée de Banjul, construite en 1996 pour marquer le coup d'État de 1994. On y monte pour la vue sur la ville et le fleuve, avec un petit musée au sommet."
+    },
+    "tips": [
+      {
+        "en": "Be ready for the stairs: the lift often doesn't work.",
+        "fr": "Prévoyez de monter à pied : l'ascenseur est souvent en panne."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "nearby": [
+      "national-museum",
+      "albert-market"
+    ],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "reported: entry D100–200",
+      "reported: open 8:00–16:00 (old source)",
+      "reported: lift out of order in 2026, a new one was promised",
+      "reported: small restaurant under the arch (January 2026)",
+      "photos",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "fort-bullen",
+    "name": "Fort Bullen",
+    "category": "culture",
+    "icon": "🏰",
+    "tags": [
+      "history"
+    ],
+    "area": "Barra",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "British fort built in 1826 at Barra, at the mouth of the river, to help stop slave ships. Part of the same UNESCO site as Kunta Kinteh Island, with a small museum.",
+      "fr": "Fort britannique construit en 1826 à Barra, à l'embouchure du fleuve, pour aider à arrêter les navires négriers. Il fait partie du même site UNESCO que Kunta Kinteh Island et abrite un petit musée."
+    },
+    "tips": [
+      {
+        "en": "Take the ferry from Banjul to Barra. Some day trips to Juffureh and Kunta Kinteh Island stop here.",
+        "fr": "Prenez le ferry de Banjul à Barra. Certaines excursions vers Juffureh et Kunta Kinteh Island s'y arrêtent."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "nearby": [
+      "kunta-kinteh-island"
+    ],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "reported: entry D100 plus D100 for photos (2022); D200 (2026)",
+      "reported: open daily 8:00–18:00; contact a guide ahead",
+      "ferry times and fare",
+      "photos",
+      "honest take after visiting"
+    ]
+  },
+  {
+    "id": "wassu-stone-circles",
+    "name": "Wassu stone circles",
+    "category": "culture",
+    "icon": "🪨",
+    "tags": [
+      "history"
+    ],
+    "area": "Wassu",
+    "country": "GM",
+    "coords": null,
+    "summary": {
+      "en": "Eleven ancient stone circles linked to burials, upriver near Kuntaur. Part of a UNESCO World Heritage site shared with Senegal, with a small museum.",
+      "fr": "Onze cercles de pierres anciens liés à des sépultures, en amont du fleuve près de Kuntaur. Ils font partie d'un site du patrimoine mondial de l'UNESCO partagé avec le Sénégal, avec un petit musée."
+    },
+    "tips": [
+      {
+        "en": "Far from the coast: visit it with a night or two in Janjanbureh rather than as a day trip.",
+        "fr": "Loin de la côte : à voir en passant une nuit ou deux à Janjanbureh plutôt que dans la journée."
+      }
+    ],
+    "typicalCost": null,
+    "bestTime": null,
+    "gettingThere": null,
+    "photos": [],
+    "nearby": [
+      "janjanbureh"
+    ],
+    "lastVerified": null,
+    "status": "draft",
+    "todo": [
+      "coords",
+      "reported: entry D200 (2025), cash only",
+      "reported: open daily 8:00–18:00",
+      "getting there from Janjanbureh and from the coast",
+      "photos",
+      "honest take after visiting"
+    ]
+  },
+  {
     "id": "janjanbureh",
     "name": "Janjanbureh",
     "category": "activity",
