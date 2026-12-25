@@ -310,6 +310,17 @@ a.tag {
     linear-gradient(180deg, #e0713f 0%, #c9512a 100%);
 }
 
+.flag {
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+  vertical-align: -0.12em;
+}
+
+.hero .flag {
+  display: block;
+  margin-bottom: 12px;
+}
+
 .hero-kicker {
   margin: 0 0 6px;
   font-size: 13px;

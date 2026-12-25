@@ -126,7 +126,11 @@ export const fr: Record<MessageKey, string> = {
   'phrases.cat.courtesy': 'Politesse',
   'phrases.cat.shopping': 'Achats',
   'phrases.cat.getting-around': 'Se déplacer',
-  'phrases.cat.emergency': 'Urgence',
+  'phrases.cat.numbers': 'Nombres',
+  'phrases.cat.food': 'Manger et boire',
+  'phrases.cat.time': 'Le temps',
+  'phrases.cat.emergency': 'Santé et urgence',
+  'phrases.reading': 'Pour bien lire : ŋ se prononce comme « ng » dans « parking », ñ comme « gn » dans « montagne », et une voyelle doublée est plus longue.',
 
   'saved.title': 'Favoris',
   'saved.empty': 'Les lieux enregistrés apparaissent ici, même hors ligne.',

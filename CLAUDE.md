@@ -59,7 +59,7 @@ See `src/content/schema.ts` for the exact shape. Summary:
 - **Close by:** each place page lists up to 6 places in the same or a neighbouring area, mixed across categories (`closeBy()` in `src/content/index.ts`). Nearness comes from `content/areas.json` (links between areas, weight 0 = same spot … 2 = short drive; anything over 2 isn't close by), not distances, since we have no verified coordinates. Never show km or minutes. Areas with no links show no section. T's own suggestions ("Senegambia beach > Monkey Park") go in the place's `nearby`. Opening a place from Close by uses `#/place/<id>/from/<other>` so Back returns to the place you came from.
 - **Guides:** practical articles (money & cash, getting around, official guides, staying connected, safety & etiquette, crossing into Senegal, emergency contacts, first 24 hours). Markdown body in `en`/`fr`.
 - **Prices:** `item`, `category`, `min`, `max`, `currency` (GMD | XOF), `note`, `lastVerified`, `status`
-- **Phrases:** `en`, `fr`, `mandinka`, `wolof`, `category`, `status`
+- **Phrases:** `en`, `fr`, `mandinka`, `wolof`, `category` (greetings, courtesy, numbers, shopping, food, getting-around, time, emergency), `status`. Sources: the Peace Corps The Gambia Mandinka and Wolof courses, the Peace Corps Senegal Wolof manual, jangawolof.org. Use `null` when no source gives the word; never build one by guesswork
 - Seed areas (coast): Banjul, Bakau, Fajara, Kotu, Kololi / Senegambia strip, Cape Point, Brufut, Tanji, Sanyang, Gunjur, Kartong. Upcountry: Juffureh / Kunta Kinteh Island, Tendaba, Kiang West, Janjanbureh. Senegal: Sine-Saloum delta.
 
 ## Hard rule: no invented facts

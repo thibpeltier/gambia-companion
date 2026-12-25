@@ -124,7 +124,11 @@ export const en = {
   'phrases.cat.courtesy': 'Courtesy',
   'phrases.cat.shopping': 'Shopping',
   'phrases.cat.getting-around': 'Getting around',
-  'phrases.cat.emergency': 'Emergency',
+  'phrases.cat.numbers': 'Numbers',
+  'phrases.cat.food': 'Food & drink',
+  'phrases.cat.time': 'Time',
+  'phrases.cat.emergency': 'Health & emergency',
+  'phrases.reading': 'Reading tip: ŋ sounds like “ng” in “sing”, ñ like “ny” in “canyon”, and doubled vowels are held longer.',
 
   'saved.title': 'Saved',
   'saved.empty': 'Places you save show up here, even offline.',

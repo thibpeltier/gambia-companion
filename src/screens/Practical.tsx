@@ -1,3 +1,4 @@
+import { Flag } from '../components/Flag';
 import { Icon } from '../components/Icon';
 import { Markdown } from '../components/Markdown';
 import { StatusBadge } from '../components/StatusBadge';
@@ -48,7 +49,7 @@ export function GuideDetail({ id }: { id: string }) {
   return (
     <article>
       <h1 className="page-title">
-        <span aria-hidden="true">{guide.icon}</span> {loc(guide.title)}
+        {guide.id === HISTORY_GUIDE ? <Flag height={22} /> : <span aria-hidden="true">{guide.icon}</span>} {loc(guide.title)}
       </h1>
       <StatusBadge status={guide.status} lastVerified={guide.lastVerified} />
       <div className="card">
