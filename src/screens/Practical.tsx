@@ -1,7 +1,7 @@
 import { Icon } from '../components/Icon';
 import { Markdown } from '../components/Markdown';
 import { StatusBadge } from '../components/StatusBadge';
-import { findGuide, guides } from '../content';
+import { findGuide, guides, HISTORY_GUIDE } from '../content';
 import { useI18n } from '../i18n';
 import { href } from '../router';
 
@@ -23,7 +23,7 @@ export function Practical() {
           </span>
           <Icon name="chevron" size={18} />
         </a>
-        {guides.map((g) => (
+        {guides.filter((g) => g.id !== HISTORY_GUIDE).map((g) => (
           <a key={g.id} className="row" href={href.guide(g.id)}>
             <span className="row-icon" aria-hidden="true">
               {g.icon}

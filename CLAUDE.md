@@ -69,7 +69,7 @@ The UI shows "last checked <date>" on verified facts and "not yet verified" on d
 Only T sets `status: "verified"`, and it requires `lastVerified`.
 
 ## MVP screens
-1. **Home**: quick links (Explore, Eat & drink, Stay, Practical, Prices, Phrases), the "first 24 hours" guide, a few featured places
+1. **Home**: quick links (Explore, Eat & drink, Stay, Practical, Prices, Phrases), the "first 24 hours" guide, a few featured places, and a "Gambian history" card (guide `gambia-history`, not listed under Practical; keep it short, neutral and sourced)
 2. **Explore**: list with filters by category and area; search. `#/explore/<category>` opens it pre-filtered (Eat & drink and Stay links use this); a place's back link returns to its category.
 3. **Place detail**: summary, your rating (1–5 stars), photos & Instagram, tips, typical cost, getting there, open in maps, save, close by
 4. **Practical**: guides list → guide detail (markdown)

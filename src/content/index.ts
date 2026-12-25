@@ -57,6 +57,9 @@ export const photoUrl = (photo: Photo) => `${import.meta.env.BASE_URL}${photo.sr
 export const placeIcon =(p: Place) => p.icon ?? categoryIcon[p.category];
 
 export const findPlace =(id: string) => places.find((p) => p.id === id);
+/** Opened from its own section on Home, so it isn't listed under Practical. */
+export const HISTORY_GUIDE = 'gambia-history';
+
 export const findGuide = (id: string) => guides.find((g) => g.id === id);
 
 /** Areas in the order they appear in the content (coast first, as authored). */

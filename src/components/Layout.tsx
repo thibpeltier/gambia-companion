@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { findPlace } from '../content';
+import { findPlace, HISTORY_GUIDE } from '../content';
 import { useI18n } from '../i18n';
 import type { MessageKey } from '../i18n/en';
 import { href, type Route } from '../router';
@@ -22,6 +22,7 @@ function parentOf(route: Route): string | null {
       // Otherwise back to the list this place belongs to (e.g. Stay), not the unfiltered one.
       return href.explore(findPlace(route.id)?.category);
     case 'guide':
+      return route.id === HISTORY_GUIDE ? href.home() : href.practical();
     case 'prices':
       return href.practical();
     case 'settings':
@@ -57,7 +58,9 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
 
       <nav className="tabbar" aria-label="Main">
         {tabs.map((tab) => {
-          const active = tab.match.includes(route.name);
+          // The history page belongs to Home, not Practical.
+          const name = route.name === 'guide' && route.id === HISTORY_GUIDE ? 'home' : route.name;
+          const active = tab.match.includes(name);
           return (
             <a key={tab.key} href={tab.to} className={active ? 'tab active' : 'tab'} aria-current={active ? 'page' : undefined}>
               <Icon name={tab.icon} filled={active && tab.icon === 'heart'} />

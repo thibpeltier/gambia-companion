@@ -1,6 +1,6 @@
 import { PlaceCard } from '../components/PlaceCard';
 import { Icon, type IconName } from '../components/Icon';
-import { findGuide, places } from '../content';
+import { findGuide, HISTORY_GUIDE, places } from '../content';
 import { useI18n } from '../i18n';
 import type { MessageKey } from '../i18n/en';
 import { href } from '../router';
@@ -17,6 +17,7 @@ const quickLinks: Array<{ key: MessageKey; icon: IconName; to: string }> = [
 export function Home() {
   const { t, loc } = useI18n();
   const first24 = findGuide('first-24-hours');
+  const history = findGuide(HISTORY_GUIDE);
   const featured = places.filter((p) => p.featured);
 
   return (
@@ -46,6 +47,19 @@ export function Home() {
           <p className="muted">{loc(first24.summary)}</p>
           <span className="link-more">{t('home.read')} →</span>
         </a>
+      )}
+
+      {history && (
+        <>
+          <h2 className="section-title">{t('home.history')}</h2>
+          <a className="card guide-teaser" href={href.guide(history.id)}>
+            <h3>
+              <span aria-hidden="true">{history.icon}</span> {loc(history.title)}
+            </h3>
+            <p className="muted">{loc(history.summary)}</p>
+            <span className="link-more">{t('home.read')} →</span>
+          </a>
+        </>
       )}
 
       <h2 className="section-title">{t('home.featured')}</h2>

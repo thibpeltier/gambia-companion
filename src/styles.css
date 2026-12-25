@@ -354,6 +354,15 @@ a.tag {
   margin-top: 16px;
 }
 
+.section-title + .guide-teaser {
+  margin-top: 0;
+}
+
+.guide-teaser h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
 .guide-teaser .prose ul {
   margin: 0;
 }
@@ -771,6 +780,11 @@ a.tag {
   margin-bottom: 0;
 }
 
+.prose h2 {
+  font-size: 18px;
+  margin: 26px 0 8px;
+}
+
 .prose h3 {
   font-size: 15px;
   margin: 16px 0 6px;
@@ -782,6 +796,12 @@ a.tag {
 
 .prose li + li {
   margin-top: 6px;
+}
+
+.prose a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .prose em {
