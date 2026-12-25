@@ -7,7 +7,7 @@ import { href } from '../router';
 
 const quickLinks: Array<{ key: MessageKey; icon: IconName; to: string }> = [
   { key: 'nav.explore', icon: 'compass', to: href.explore() },
-  { key: 'category.food', icon: 'cup', to: href.explore('food') },
+  { key: 'home.eat', icon: 'cup', to: href.explore('food') },
   { key: 'category.stay', icon: 'bed', to: href.explore('stay') },
   { key: 'nav.practical', icon: 'book', to: href.practical() },
   { key: 'home.prices', icon: 'tag', to: href.prices() },

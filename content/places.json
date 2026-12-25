@@ -138,7 +138,8 @@
   {
     "id": "albert-market",
     "name": "Albert Market",
-    "category": "market",
+    "category": "culture",
+    "icon": "🧺",
     "area": "Banjul",
     "country": "GM",
     "coords": null,
@@ -243,7 +244,8 @@
   {
     "id": "kunta-kinteh-island",
     "name": "Kunta Kinteh Island",
-    "category": "history",
+    "category": "culture",
+    "icon": "🏛️",
     "area": "Juffureh / Kunta Kinteh Island",
     "country": "GM",
     "coords": null,
@@ -270,7 +272,8 @@
   {
     "id": "janjanbureh",
     "name": "Janjanbureh",
-    "category": "excursion",
+    "category": "activity",
+    "icon": "🛶",
     "area": "Janjanbureh",
     "country": "GM",
     "coords": null,
@@ -314,7 +317,8 @@
   {
     "id": "sine-saloum-delta",
     "name": "Sine-Saloum delta",
-    "category": "excursion",
+    "category": "activity",
+    "icon": "🛶",
     "area": "Sine-Saloum",
     "country": "SN",
     "coords": null,
@@ -1226,7 +1230,7 @@
   {
     "id": "jazz-cafe-senegambia",
     "name": "Jazz Café",
-    "category": "nightlife",
+    "category": "food",
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -1251,7 +1255,8 @@
   {
     "id": "aquarius-kololi",
     "name": "Aquarius",
-    "category": "nightlife",
+    "category": "food",
+    "icon": "🎶",
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,

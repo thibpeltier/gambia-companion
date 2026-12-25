@@ -13,6 +13,7 @@ export const en = {
 
   'home.preview': 'Early preview. Content is being checked on the ground in January 2027.',
   'home.quick': 'Start here',
+  'home.eat': 'Eat & drink',
   'home.featured': 'Worth your time',
   'home.seeAll': 'See all places',
   'home.prices': 'Prices',
@@ -28,13 +29,9 @@ export const en = {
 
   'category.beach': 'Beaches',
   'category.nature': 'Nature & wildlife',
-  'category.culture': 'Culture',
-  'category.history': 'History',
-  'category.food': 'Eat & drink',
-  'category.nightlife': 'Nightlife',
-  'category.market': 'Markets',
-  'category.excursion': 'Trips',
-  'category.activity': 'Activities',
+  'category.culture': 'Culture & history',
+  'category.food': 'Eat, drink & nightlife',
+  'category.activity': 'Activities & trips',
   'category.kids': 'For kids',
   'category.stay': 'Stay',
 
