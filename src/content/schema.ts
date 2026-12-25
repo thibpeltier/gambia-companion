@@ -39,6 +39,11 @@ export const Photo = z.object({
 /** Public Instagram post or reel URL, e.g. https://www.instagram.com/p/ABC123/ */
 export const InstagramPost = z.string().regex(/^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/?$/, 'Instagram post or reel URL');
 
+/** What you'll find at a place, in display order. 'kids' is added automatically from forKids. */
+export const Tag = z.enum([
+  'food', 'drinks', 'coffee', 'brunch', 'nightlife', 'music', 'beach', 'pool', 'spa', 'quiet', 'wildlife', 'birds', 'walks', 'river', 'boat', 'sport', 'classes', 'culture', 'history', 'crafts', 'shopping', 'fishing', 'kids',
+]);
+
 /** Kind of place to stay (only used when category is "stay"). */
 export const StayType = z.enum(['hotel', 'resort', 'boutique', 'bnb', 'guesthouse', 'lodge', 'camp', 'villa']);
 
@@ -48,6 +53,8 @@ export const Place = z
     name: z.string().min(1),
     category: PlaceCategory,
     stayType: StayType.optional(),
+    /** Up to 5, most important first. Only what we know is there. */
+    tags: z.array(Tag.exclude(['kids'])).max(5).refine((t) => new Set(t).size === t.length, 'duplicate tag'),
     /** null for things that aren't tied to one place yet (e.g. "a boat trip" before an operator is chosen) */
     area: z.string().min(1).nullable(),
     country: z.enum(['GM', 'SN']),
@@ -156,4 +163,5 @@ export type PriceCategory = z.infer<typeof PriceCategory>;
 export type Phrase = z.infer<typeof Phrase>;
 export type PhraseCategory = z.infer<typeof PhraseCategory>;
 export type Status = z.infer<typeof Status>;
+export type Tag = z.infer<typeof Tag>;
 export type AreaMap = z.infer<typeof AreaMap>;

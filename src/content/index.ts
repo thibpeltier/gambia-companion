@@ -7,7 +7,7 @@ import guidesData from '../../content/guides.json';
 import phrasesData from '../../content/phrases.json';
 import placesData from '../../content/places.json';
 import pricesData from '../../content/prices.json';
-import type { AreaMap, Guide, Photo, Phrase, Place, PlaceCategory, Price, PriceCategory, PhraseCategory } from './schema';
+import type { Tag, AreaMap, Guide, Photo, Phrase, Place, PlaceCategory, Price, PriceCategory, PhraseCategory } from './schema';
 
 export const places = placesData as Place[];
 export const guides = guidesData as Guide[];
@@ -24,6 +24,15 @@ export const placeCategories: PlaceCategory[] = [
   'activity',
   'kids',
 ];
+
+export const allTags: Tag[] = [
+  'food', 'drinks', 'coffee', 'brunch', 'nightlife', 'music', 'beach', 'pool', 'spa', 'quiet', 'wildlife', 'birds', 'walks', 'river', 'boat', 'sport', 'classes', 'culture', 'history', 'crafts', 'shopping', 'fishing', 'kids',
+];
+
+export const isTag = (s: string | undefined): s is Tag => allTags.includes(s as Tag);
+
+/** A place's tags, plus "Good for kids" when it applies. */
+export const tagsOf = (p: Place): Tag[] => (p.forKids || p.category === 'kids' ? [...p.tags, 'kids'] : p.tags);
 
 /** "For kids" also includes family-friendly places from other categories (forKids). */
 export const inCategory = (p: Place, c: PlaceCategory) => p.category === c || (c === 'kids' && p.forKids === true);

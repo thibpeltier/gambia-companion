@@ -3,6 +3,11 @@
     "id": "abuko-nature-reserve",
     "name": "Abuko Nature Reserve",
     "category": "nature",
+    "tags": [
+      "wildlife",
+      "birds",
+      "walks"
+    ],
     "area": "Abuko",
     "country": "GM",
     "coords": null,
@@ -56,6 +61,10 @@
     "id": "kachikally-crocodile-pool",
     "name": "Kachikally Crocodile Pool",
     "category": "culture",
+    "tags": [
+      "wildlife",
+      "culture"
+    ],
     "area": "Bakau",
     "country": "GM",
     "coords": null,
@@ -90,6 +99,11 @@
     "id": "tanji-fishing-beach",
     "name": "Tanji fishing beach",
     "category": "culture",
+    "tags": [
+      "beach",
+      "fishing",
+      "culture"
+    ],
     "area": "Tanji",
     "country": "GM",
     "coords": null,
@@ -140,6 +154,11 @@
     "name": "Albert Market",
     "category": "culture",
     "icon": "🧺",
+    "tags": [
+      "shopping",
+      "crafts",
+      "culture"
+    ],
     "area": "Banjul",
     "country": "GM",
     "coords": null,
@@ -171,6 +190,10 @@
     "id": "kotu-beach",
     "name": "Kotu beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "birds"
+    ],
     "area": "Kotu",
     "country": "GM",
     "coords": null,
@@ -202,6 +225,10 @@
     "id": "sanyang-beach",
     "name": "Sanyang (Paradise) beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "fishing"
+    ],
     "area": "Sanyang",
     "country": "GM",
     "coords": null,
@@ -246,6 +273,11 @@
     "name": "Kunta Kinteh Island",
     "category": "culture",
     "icon": "🏛️",
+    "tags": [
+      "history",
+      "river",
+      "boat"
+    ],
     "area": "Juffureh / Kunta Kinteh Island",
     "country": "GM",
     "coords": null,
@@ -274,6 +306,11 @@
     "name": "Janjanbureh",
     "category": "activity",
     "icon": "🛶",
+    "tags": [
+      "river",
+      "boat",
+      "quiet"
+    ],
     "area": "Janjanbureh",
     "country": "GM",
     "coords": null,
@@ -319,6 +356,11 @@
     "name": "Sine-Saloum delta",
     "category": "activity",
     "icon": "🛶",
+    "tags": [
+      "boat",
+      "birds",
+      "river"
+    ],
     "area": "Sine-Saloum",
     "country": "SN",
     "coords": null,
@@ -369,6 +411,12 @@
     "id": "coco-ocean-sunday-brunch",
     "name": "Coco Ocean Sunday brunch",
     "category": "food",
+    "tags": [
+      "food",
+      "brunch",
+      "beach",
+      "pool"
+    ],
     "area": "Bijilo",
     "country": "GM",
     "coords": null,
@@ -405,6 +453,11 @@
     "id": "soun",
     "name": "Soun",
     "category": "food",
+    "tags": [
+      "food",
+      "brunch",
+      "coffee"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -434,6 +487,9 @@
     "id": "casa-afriqa",
     "name": "Casa Afriqa",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": null,
     "country": "GM",
     "coords": null,
@@ -459,6 +515,10 @@
     "id": "ocean-blue-beach-bar",
     "name": "Ocean Blue Beach Bar",
     "category": "food",
+    "tags": [
+      "beach",
+      "drinks"
+    ],
     "area": "Brufut",
     "country": "GM",
     "coords": null,
@@ -485,6 +545,12 @@
     "id": "alliance-francaise-banjul",
     "name": "Alliance Française de Banjul",
     "category": "food",
+    "tags": [
+      "food",
+      "drinks",
+      "culture",
+      "music"
+    ],
     "area": "Kairaba Avenue",
     "country": "GM",
     "coords": null,
@@ -510,6 +576,10 @@
     "id": "grab-n-go-senegambia",
     "name": "Grab 'N Go",
     "category": "food",
+    "tags": [
+      "coffee",
+      "food"
+    ],
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -536,6 +606,10 @@
     "id": "jko-brunch",
     "name": "JKo Brunch",
     "category": "food",
+    "tags": [
+      "food",
+      "brunch"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -561,6 +635,9 @@
     "id": "mayas",
     "name": "Maya's",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Serrekunda",
     "country": "GM",
     "coords": null,
@@ -587,6 +664,10 @@
     "id": "dune-lounge",
     "name": "Dune Lounge",
     "category": "food",
+    "tags": [
+      "food",
+      "brunch"
+    ],
     "area": "Brusubi",
     "country": "GM",
     "coords": null,
@@ -612,6 +693,9 @@
     "id": "luma-tropics-mall",
     "name": "Luma",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -637,6 +721,9 @@
     "id": "boat-trip",
     "name": "Boat trip",
     "category": "activity",
+    "tags": [
+      "boat"
+    ],
     "area": null,
     "country": "GM",
     "coords": null,
@@ -664,6 +751,10 @@
     "id": "kayaking-trip",
     "name": "Kayaking trip",
     "category": "activity",
+    "tags": [
+      "boat",
+      "sport"
+    ],
     "area": null,
     "country": "GM",
     "coords": null,
@@ -691,6 +782,10 @@
     "id": "kids-swimming-classes",
     "name": "Swimming classes for kids",
     "category": "kids",
+    "tags": [
+      "sport",
+      "classes"
+    ],
     "area": "Serrekunda",
     "country": "GM",
     "coords": null,
@@ -718,6 +813,9 @@
     "id": "ngala-lodge-restaurant",
     "name": "Ngala Lodge restaurant",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Fajara",
     "country": "GM",
     "coords": null,
@@ -746,6 +844,9 @@
     "id": "butchers-shop",
     "name": "Butcher's Shop",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Kairaba Avenue",
     "country": "GM",
     "coords": null,
@@ -771,6 +872,9 @@
     "id": "gidas-garden",
     "name": "Gida's Garden",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Fajara",
     "country": "GM",
     "coords": null,
@@ -796,6 +900,9 @@
     "id": "mamas-fajara",
     "name": "Mama's",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Fajara",
     "country": "GM",
     "coords": null,
@@ -821,6 +928,9 @@
     "id": "yosh",
     "name": "Yosh",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Fajara",
     "country": "GM",
     "coords": null,
@@ -846,6 +956,9 @@
     "id": "el-sol",
     "name": "El Sol",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -871,6 +984,10 @@
     "id": "shiraz",
     "name": "Shiraz",
     "category": "food",
+    "tags": [
+      "food",
+      "drinks"
+    ],
     "area": "Kotu",
     "country": "GM",
     "coords": null,
@@ -896,6 +1013,9 @@
     "id": "timbuk2",
     "name": "Timbuk2",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -921,6 +1041,9 @@
     "id": "luigis",
     "name": "Luigi's",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -946,6 +1069,9 @@
     "id": "darboes",
     "name": "Darboe's",
     "category": "food",
+    "tags": [
+      "food"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -971,6 +1097,10 @@
     "id": "mango-indian-kitchen",
     "name": "Mango Indian Global Kitchen",
     "category": "food",
+    "tags": [
+      "food",
+      "drinks"
+    ],
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -996,6 +1126,10 @@
     "id": "illys-cafe",
     "name": "Illy's Café",
     "category": "food",
+    "tags": [
+      "coffee",
+      "food"
+    ],
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -1022,6 +1156,11 @@
     "id": "cassys-cafe",
     "name": "Cassy's Café",
     "category": "food",
+    "tags": [
+      "coffee",
+      "food",
+      "brunch"
+    ],
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -1048,6 +1187,11 @@
     "id": "la-parisienne",
     "name": "La Parisienne",
     "category": "food",
+    "tags": [
+      "coffee",
+      "food",
+      "brunch"
+    ],
     "area": "Kairaba Avenue",
     "country": "GM",
     "coords": null,
@@ -1074,6 +1218,11 @@
     "id": "gaya-art-cafe",
     "name": "Gaya Art Café",
     "category": "food",
+    "tags": [
+      "coffee",
+      "food",
+      "quiet"
+    ],
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -1100,6 +1249,11 @@
     "id": "solomons-beach-bar",
     "name": "Solomon's Beach Bar",
     "category": "food",
+    "tags": [
+      "beach",
+      "drinks",
+      "food"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -1125,6 +1279,12 @@
     "id": "kotu-point-beach-bar",
     "name": "Kotu Point Beach Bar",
     "category": "food",
+    "tags": [
+      "beach",
+      "drinks",
+      "food",
+      "quiet"
+    ],
     "area": "Kotu",
     "country": "GM",
     "coords": null,
@@ -1149,6 +1309,12 @@
     "id": "playa-del-sol",
     "name": "Playa del Sol",
     "category": "food",
+    "tags": [
+      "beach",
+      "drinks",
+      "food",
+      "brunch"
+    ],
     "area": "Kotu",
     "country": "GM",
     "coords": null,
@@ -1174,6 +1340,11 @@
     "id": "calypso-cape-point",
     "name": "Calypso",
     "category": "food",
+    "tags": [
+      "beach",
+      "drinks",
+      "food"
+    ],
     "area": "Cape Point",
     "country": "GM",
     "coords": null,
@@ -1199,6 +1370,11 @@
     "id": "jungle-beach-bar",
     "name": "Jungle Beach Bar",
     "category": "food",
+    "tags": [
+      "beach",
+      "drinks",
+      "food"
+    ],
     "area": "Sanyang",
     "country": "GM",
     "coords": null,
@@ -1231,6 +1407,11 @@
     "id": "jazz-cafe-senegambia",
     "name": "Jazz Café",
     "category": "food",
+    "tags": [
+      "drinks",
+      "nightlife",
+      "music"
+    ],
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -1257,6 +1438,10 @@
     "name": "Aquarius",
     "category": "food",
     "icon": "🎶",
+    "tags": [
+      "drinks",
+      "nightlife"
+    ],
     "area": "Kololi / Senegambia strip",
     "country": "GM",
     "coords": null,
@@ -1282,6 +1467,11 @@
     "name": "Coco Ocean Resort & Spa",
     "category": "stay",
     "stayType": "resort",
+    "tags": [
+      "beach",
+      "pool",
+      "spa"
+    ],
     "area": "Bijilo",
     "country": "GM",
     "coords": null,
@@ -1330,6 +1520,9 @@
     "name": "Ngala Lodge",
     "category": "stay",
     "stayType": "boutique",
+    "tags": [
+      "food"
+    ],
     "area": "Fajara",
     "country": "GM",
     "coords": null,
@@ -1359,6 +1552,10 @@
     "name": "Majula Boutique Hotel",
     "category": "stay",
     "stayType": "boutique",
+    "tags": [
+      "pool",
+      "food"
+    ],
     "area": "Fajara",
     "country": "GM",
     "coords": null,
@@ -1387,6 +1584,9 @@
     "name": "Hibiscus House",
     "category": "stay",
     "stayType": "boutique",
+    "tags": [
+      "pool"
+    ],
     "area": "Brufut",
     "country": "GM",
     "coords": null,
@@ -1412,6 +1612,12 @@
     "name": "Tamala Beach Resort",
     "category": "stay",
     "stayType": "resort",
+    "tags": [
+      "beach",
+      "pool",
+      "sport",
+      "brunch"
+    ],
     "area": "Kotu",
     "country": "GM",
     "coords": null,
@@ -1438,6 +1644,10 @@
     "name": "Kololi Beach Resort",
     "category": "stay",
     "stayType": "resort",
+    "tags": [
+      "beach",
+      "pool"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -1464,6 +1674,10 @@
     "name": "Leybato",
     "category": "stay",
     "stayType": "guesthouse",
+    "tags": [
+      "beach",
+      "quiet"
+    ],
     "area": "Fajara",
     "country": "GM",
     "coords": null,
@@ -1490,6 +1704,9 @@
     "name": "B&B Villa Calliandra",
     "category": "stay",
     "stayType": "bnb",
+    "tags": [
+      "pool"
+    ],
     "area": "Bijilo",
     "country": "GM",
     "coords": null,
@@ -1516,6 +1733,9 @@
     "name": "Holiday villas",
     "category": "stay",
     "stayType": "villa",
+    "tags": [
+      "pool"
+    ],
     "area": null,
     "country": "GM",
     "coords": null,
@@ -1541,6 +1761,11 @@
     "name": "Footsteps Eco-Lodge",
     "category": "stay",
     "stayType": "lodge",
+    "tags": [
+      "pool",
+      "quiet",
+      "beach"
+    ],
     "area": "Gunjur",
     "country": "GM",
     "coords": null,
@@ -1569,6 +1794,13 @@
     "name": "Asamai Villas & Spa",
     "category": "stay",
     "stayType": "villa",
+    "tags": [
+      "pool",
+      "spa",
+      "food",
+      "birds",
+      "quiet"
+    ],
     "area": "Sifoe",
     "country": "GM",
     "coords": null,
@@ -1603,6 +1835,10 @@
     "name": "Sandele Eco Retreat",
     "category": "stay",
     "stayType": "lodge",
+    "tags": [
+      "beach",
+      "quiet"
+    ],
     "area": "Kartong",
     "country": "GM",
     "coords": null,
@@ -1628,6 +1864,12 @@
     "name": "Mandina Lodges",
     "category": "stay",
     "stayType": "lodge",
+    "tags": [
+      "river",
+      "birds",
+      "boat",
+      "quiet"
+    ],
     "area": "Makasutu",
     "country": "GM",
     "coords": null,
@@ -1673,6 +1915,10 @@
     "name": "Tendaba Camp",
     "category": "stay",
     "stayType": "camp",
+    "tags": [
+      "river",
+      "boat"
+    ],
     "area": "Tendaba",
     "country": "GM",
     "coords": null,
@@ -1699,6 +1945,9 @@
     "name": "Bintang Bolong Lodge",
     "category": "stay",
     "stayType": "lodge",
+    "tags": [
+      "river"
+    ],
     "area": "Bintang",
     "country": "GM",
     "coords": null,
@@ -1732,6 +1981,12 @@
     "name": "AbCa's Creek Lodge",
     "category": "stay",
     "stayType": "lodge",
+    "tags": [
+      "river",
+      "birds",
+      "boat",
+      "food"
+    ],
     "area": "Bintang",
     "country": "GM",
     "coords": null,
@@ -1777,6 +2032,10 @@
     "name": "Chimp Rehabilitation Project Camp",
     "category": "stay",
     "stayType": "camp",
+    "tags": [
+      "wildlife",
+      "river"
+    ],
     "area": "River Gambia National Park",
     "country": "GM",
     "coords": null,
@@ -1803,6 +2062,9 @@
     "name": "Talamanca Lodge",
     "category": "stay",
     "stayType": "lodge",
+    "tags": [
+      "river"
+    ],
     "area": "Janjanbureh",
     "country": "GM",
     "coords": null,
@@ -1829,6 +2091,10 @@
     "name": "Camping Sitaba Lodge",
     "category": "stay",
     "stayType": "lodge",
+    "tags": [
+      "food",
+      "drinks"
+    ],
     "area": "Janjanbureh",
     "country": "GM",
     "coords": null,
@@ -1853,6 +2119,10 @@
     "id": "bijilo-forest-park",
     "name": "Bijilo Forest Park (Monkey Park)",
     "category": "nature",
+    "tags": [
+      "wildlife",
+      "walks"
+    ],
     "area": "Bijilo",
     "country": "GM",
     "coords": null,
@@ -1905,6 +2175,9 @@
     "id": "gambia-reptile-farm",
     "name": "Gambian Reptile Farm",
     "category": "nature",
+    "tags": [
+      "wildlife"
+    ],
     "area": "Kartong",
     "country": "GM",
     "coords": null,
@@ -1937,6 +2210,9 @@
     "id": "gunjur-turtle-conservation",
     "name": "Turtle conservation, Gunjur",
     "category": "nature",
+    "tags": [
+      "wildlife"
+    ],
     "area": "Gunjur",
     "country": "GM",
     "coords": null,
@@ -1964,6 +2240,7 @@
     "id": "dream-park",
     "name": "Dream Park",
     "category": "kids",
+    "tags": [],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -2004,6 +2281,11 @@
     "id": "kotu-horse-riding",
     "name": "Kotu Horse Riding Centre",
     "category": "activity",
+    "tags": [
+      "beach",
+      "sport",
+      "classes"
+    ],
     "area": "Kotu",
     "country": "GM",
     "coords": null,
@@ -2031,6 +2313,12 @@
     "id": "drumming-workshop",
     "name": "Drumming lessons on the beach",
     "category": "activity",
+    "tags": [
+      "music",
+      "classes",
+      "beach",
+      "culture"
+    ],
     "area": null,
     "country": "GM",
     "coords": null,
@@ -2057,6 +2345,11 @@
     "id": "tunbung-batik-workshop",
     "name": "Batik & tie-dye at Tunbung Art Village",
     "category": "culture",
+    "tags": [
+      "crafts",
+      "classes",
+      "culture"
+    ],
     "area": "Tujereng",
     "country": "GM",
     "coords": null,
@@ -2084,6 +2377,10 @@
     "id": "tanji-village-museum",
     "name": "Tanji Village Museum",
     "category": "culture",
+    "tags": [
+      "culture",
+      "history"
+    ],
     "area": "Tanji",
     "country": "GM",
     "coords": null,
@@ -2112,6 +2409,12 @@
     "id": "lamin-lodge",
     "name": "Lamin Lodge",
     "category": "food",
+    "tags": [
+      "food",
+      "river",
+      "boat",
+      "wildlife"
+    ],
     "area": "Lamin",
     "country": "GM",
     "coords": null,
@@ -2140,6 +2443,11 @@
     "name": "Kombo Beach Hotel",
     "category": "stay",
     "stayType": "resort",
+    "tags": [
+      "beach",
+      "pool",
+      "music"
+    ],
     "area": "Kotu",
     "country": "GM",
     "coords": null,
@@ -2176,6 +2484,9 @@
     "id": "cape-point-beach",
     "name": "Cape Point beach",
     "category": "beach",
+    "tags": [
+      "beach"
+    ],
     "area": "Cape Point",
     "country": "GM",
     "coords": null,
@@ -2201,6 +2512,10 @@
     "id": "kololi-beach",
     "name": "Kololi (Senegambia) beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "drinks"
+    ],
     "area": "Kololi",
     "country": "GM",
     "coords": null,
@@ -2247,6 +2562,10 @@
     "id": "bijilo-beach",
     "name": "Bijilo beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "quiet"
+    ],
     "area": "Bijilo",
     "country": "GM",
     "coords": null,
@@ -2294,6 +2613,11 @@
     "id": "brufut-beach",
     "name": "Brufut beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "drinks",
+      "quiet"
+    ],
     "area": "Brufut",
     "country": "GM",
     "coords": null,
@@ -2318,6 +2642,10 @@
     "id": "batokunku-beach",
     "name": "Batokunku beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "quiet"
+    ],
     "area": "Batokunku",
     "country": "GM",
     "coords": null,
@@ -2347,6 +2675,11 @@
     "id": "tujereng-beach",
     "name": "Tujereng beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "drinks",
+      "quiet"
+    ],
     "area": "Tujereng",
     "country": "GM",
     "coords": null,
@@ -2376,6 +2709,11 @@
     "id": "gunjur-beach",
     "name": "Gunjur beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "fishing",
+      "quiet"
+    ],
     "area": "Gunjur",
     "country": "GM",
     "coords": null,
@@ -2405,6 +2743,10 @@
     "id": "kartong-beach",
     "name": "Kartong beach",
     "category": "beach",
+    "tags": [
+      "beach",
+      "quiet"
+    ],
     "area": "Kartong",
     "country": "GM",
     "coords": null,
@@ -2447,6 +2789,11 @@
     "id": "jinack-island",
     "name": "Jinack Island",
     "category": "beach",
+    "tags": [
+      "beach",
+      "quiet",
+      "boat"
+    ],
     "area": "Jinack Island",
     "country": "GM",
     "coords": null,

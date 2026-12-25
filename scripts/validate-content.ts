@@ -60,6 +60,10 @@ try {
   const placeAreas = new Set(places.map((p) => p.area).filter((a): a is string => a !== null));
 
   for (const p of places) {
+    if (p.tags.length === 0 && !p.forKids && p.category !== 'kids') {
+      console.error(`✗ places.json: "${p.id}" has no tags`);
+      failed = true;
+    }
     for (const id of p.nearby ?? []) {
       if (id === p.id || !ids.has(id)) {
         console.error(`✗ places.json: "${p.id}" lists nearby "${id}", which ${id === p.id ? 'is itself' : "doesn't exist"}`);
