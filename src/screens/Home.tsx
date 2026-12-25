@@ -1,3 +1,4 @@
+import { Flag } from '../components/Flag';
 import { PlaceCard } from '../components/PlaceCard';
 import { Icon, type IconName } from '../components/Icon';
 import { findGuide, HISTORY_GUIDE, places } from '../content';
@@ -23,6 +24,7 @@ export function Home() {
   return (
     <>
       <section className="hero">
+        <Flag height={32} />
         <p className="hero-kicker">The Gambia · Senegal</p>
         <h1>{t('app.tagline')}</h1>
       </section>
@@ -54,7 +56,7 @@ export function Home() {
           <h2 className="section-title">{t('home.history')}</h2>
           <a className="card guide-teaser" href={href.guide(history.id)}>
             <h3>
-              <span aria-hidden="true">{history.icon}</span> {loc(history.title)}
+              <Flag height={16} /> {loc(history.title)}
             </h3>
             <p className="muted">{loc(history.summary)}</p>
             <span className="link-more">{t('home.read')} →</span>

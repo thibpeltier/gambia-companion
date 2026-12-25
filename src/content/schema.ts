@@ -120,7 +120,7 @@ export const Price = z
   .refine(requireDateWhenVerified, verifiedNeedsDate)
   .refine((p) => p.min === null || p.max === null || p.min <= p.max, { message: 'min must be ≤ max', path: ['min'] });
 
-export const PhraseCategory = z.enum(['greetings', 'courtesy', 'shopping', 'getting-around', 'emergency']);
+export const PhraseCategory = z.enum(['greetings', 'courtesy', 'numbers', 'shopping', 'food', 'getting-around', 'time', 'emergency']);
 
 export const Phrase = z.object({
   id: Slug,

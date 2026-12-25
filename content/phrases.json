@@ -40,7 +40,7 @@
     "category": "greetings",
     "en": "How are you?",
     "fr": "Comment ça va ?",
-    "mandinka": null,
+    "mandinka": "I be dii?",
     "wolof": "Nanga def?",
     "status": "draft"
   },
@@ -85,8 +85,485 @@
     "category": "shopping",
     "en": "How much is it?",
     "fr": "C'est combien ?",
-    "mandinka": null,
+    "mandinka": "Jelu?",
     "wolof": "Ñaata la?",
+    "status": "draft"
+  },
+  {
+    "id": "im-fine",
+    "category": "greetings",
+    "en": "I'm fine (I'm here only)",
+    "fr": "Ça va (je suis là, c'est tout)",
+    "mandinka": "M be jaŋ doroŋ",
+    "wolof": "Maa ngi fi rekk",
+    "status": "draft"
+  },
+  {
+    "id": "good-morning",
+    "category": "greetings",
+    "en": "Good morning",
+    "fr": "Bonjour (le matin)",
+    "mandinka": "I saama",
+    "wolof": "Jàmm nga fanaane?",
+    "status": "draft"
+  },
+  {
+    "id": "your-name",
+    "category": "greetings",
+    "en": "What's your name?",
+    "fr": "Comment vous appelez-vous ?",
+    "mandinka": "I tondii?",
+    "wolof": "Naka nga tudd?",
+    "status": "draft"
+  },
+  {
+    "id": "my-name",
+    "category": "greetings",
+    "en": "My name is …",
+    "fr": "Je m'appelle …",
+    "mandinka": null,
+    "wolof": "Maa ngi tudd …",
+    "status": "draft"
+  },
+  {
+    "id": "where-from",
+    "category": "greetings",
+    "en": "Where are you from?",
+    "fr": "D'où venez-vous ?",
+    "mandinka": "I bota mintoo le?",
+    "wolof": "Foo jóge?",
+    "status": "draft"
+  },
+  {
+    "id": "see-you",
+    "category": "greetings",
+    "en": "See you next time",
+    "fr": "À la prochaine",
+    "mandinka": null,
+    "wolof": "Ba beneen yoon",
+    "status": "draft"
+  },
+  {
+    "id": "see-you-tomorrow",
+    "category": "greetings",
+    "en": "See you tomorrow",
+    "fr": "À demain",
+    "mandinka": "Fo saama",
+    "wolof": null,
+    "status": "draft"
+  },
+  {
+    "id": "please",
+    "category": "courtesy",
+    "en": "Please",
+    "fr": "S'il vous plaît",
+    "mandinka": "Dukare",
+    "wolof": "Su la neexee",
+    "status": "draft"
+  },
+  {
+    "id": "welcome",
+    "category": "courtesy",
+    "en": "You're welcome",
+    "fr": "De rien",
+    "mandinka": null,
+    "wolof": "Agsil",
+    "status": "draft"
+  },
+  {
+    "id": "ok",
+    "category": "courtesy",
+    "en": "OK",
+    "fr": "D'accord",
+    "mandinka": "I yoo",
+    "wolof": "Baax na",
+    "status": "draft"
+  },
+  {
+    "id": "dont-understand",
+    "category": "courtesy",
+    "en": "I don't understand",
+    "fr": "Je ne comprends pas",
+    "mandinka": null,
+    "wolof": "Dégguma",
+    "status": "draft"
+  },
+  {
+    "id": "speak-english",
+    "category": "courtesy",
+    "en": "Do you speak English?",
+    "fr": "Parlez-vous anglais ?",
+    "mandinka": null,
+    "wolof": "Dégg nga Angale?",
+    "status": "draft"
+  },
+  {
+    "id": "speak-french",
+    "category": "courtesy",
+    "en": "Do you speak French?",
+    "fr": "Parlez-vous français ?",
+    "mandinka": null,
+    "wolof": "Dégg nga Faranse?",
+    "status": "draft"
+  },
+  {
+    "id": "number-1",
+    "category": "numbers",
+    "en": "1",
+    "fr": "1",
+    "mandinka": "Kiliŋ",
+    "wolof": "Benn",
+    "status": "draft"
+  },
+  {
+    "id": "number-2",
+    "category": "numbers",
+    "en": "2",
+    "fr": "2",
+    "mandinka": "Fula",
+    "wolof": "Ñaar",
+    "status": "draft"
+  },
+  {
+    "id": "number-3",
+    "category": "numbers",
+    "en": "3",
+    "fr": "3",
+    "mandinka": "Saba",
+    "wolof": "Ñett",
+    "status": "draft"
+  },
+  {
+    "id": "number-4",
+    "category": "numbers",
+    "en": "4",
+    "fr": "4",
+    "mandinka": "Naani",
+    "wolof": "Ñeent",
+    "status": "draft"
+  },
+  {
+    "id": "number-5",
+    "category": "numbers",
+    "en": "5",
+    "fr": "5",
+    "mandinka": "Luulu",
+    "wolof": "Juróom",
+    "status": "draft"
+  },
+  {
+    "id": "number-6",
+    "category": "numbers",
+    "en": "6",
+    "fr": "6",
+    "mandinka": "Wooro",
+    "wolof": "Juróom benn",
+    "status": "draft"
+  },
+  {
+    "id": "number-7",
+    "category": "numbers",
+    "en": "7",
+    "fr": "7",
+    "mandinka": "Wooro wula",
+    "wolof": "Juróom ñaar",
+    "status": "draft"
+  },
+  {
+    "id": "number-8",
+    "category": "numbers",
+    "en": "8",
+    "fr": "8",
+    "mandinka": "Sey",
+    "wolof": "Juróom ñett",
+    "status": "draft"
+  },
+  {
+    "id": "number-9",
+    "category": "numbers",
+    "en": "9",
+    "fr": "9",
+    "mandinka": "Kononto",
+    "wolof": "Juróom ñeent",
+    "status": "draft"
+  },
+  {
+    "id": "number-10",
+    "category": "numbers",
+    "en": "10",
+    "fr": "10",
+    "mandinka": "Taŋ",
+    "wolof": "Fukk",
+    "status": "draft"
+  },
+  {
+    "id": "number-20",
+    "category": "numbers",
+    "en": "20",
+    "fr": "20",
+    "mandinka": "Muwaŋ",
+    "wolof": "Ñaar fukk",
+    "status": "draft"
+  },
+  {
+    "id": "number-50",
+    "category": "numbers",
+    "en": "50",
+    "fr": "50",
+    "mandinka": null,
+    "wolof": "Juróom fukk",
+    "status": "draft"
+  },
+  {
+    "id": "number-100",
+    "category": "numbers",
+    "en": "100",
+    "fr": "100",
+    "mandinka": "Keme",
+    "wolof": "Téeméer",
+    "status": "draft"
+  },
+  {
+    "id": "too-expensive",
+    "category": "shopping",
+    "en": "That's too expensive",
+    "fr": "C'est trop cher",
+    "mandinka": "Wo daa koleyaata baake",
+    "wolof": "Dafa seer",
+    "status": "draft"
+  },
+  {
+    "id": "reduce-price",
+    "category": "shopping",
+    "en": "Please lower the price",
+    "fr": "Baissez le prix, s'il vous plaît",
+    "mandinka": "Dukare, a talaa",
+    "wolof": "Waññi ko",
+    "status": "draft"
+  },
+  {
+    "id": "water",
+    "category": "food",
+    "en": "Water",
+    "fr": "Eau",
+    "mandinka": "Jiyo",
+    "wolof": "Ndox",
+    "status": "draft"
+  },
+  {
+    "id": "cold-water",
+    "category": "food",
+    "en": "Cold water",
+    "fr": "Eau fraîche",
+    "mandinka": "Jii sumaya",
+    "wolof": null,
+    "status": "draft"
+  },
+  {
+    "id": "eat",
+    "category": "food",
+    "en": "To eat",
+    "fr": "Manger",
+    "mandinka": null,
+    "wolof": "Lekk",
+    "status": "draft"
+  },
+  {
+    "id": "benachin",
+    "category": "food",
+    "en": "Benachin (rice cooked in one pot)",
+    "fr": "Benachin (riz cuit dans une seule marmite)",
+    "mandinka": "Benechin",
+    "wolof": "Benacin",
+    "status": "draft"
+  },
+  {
+    "id": "fish-rice",
+    "category": "food",
+    "en": "Rice with fish",
+    "fr": "Riz au poisson",
+    "mandinka": null,
+    "wolof": "Ceebu jën",
+    "status": "draft"
+  },
+  {
+    "id": "bread",
+    "category": "food",
+    "en": "Bread",
+    "fr": "Pain",
+    "mandinka": null,
+    "wolof": "Mbuuru",
+    "status": "draft"
+  },
+  {
+    "id": "tea",
+    "category": "food",
+    "en": "Attaya (green tea)",
+    "fr": "Attaya (thé vert)",
+    "mandinka": null,
+    "wolof": "Ataaya",
+    "status": "draft"
+  },
+  {
+    "id": "mango",
+    "category": "food",
+    "en": "Mango",
+    "fr": "Mangue",
+    "mandinka": "Duutoo",
+    "wolof": "Mango",
+    "status": "draft"
+  },
+  {
+    "id": "where-is",
+    "category": "getting-around",
+    "en": "Where is …?",
+    "fr": "Où est … ?",
+    "mandinka": "… mintoo le?",
+    "wolof": "Fan la …?",
+    "status": "draft"
+  },
+  {
+    "id": "fare",
+    "category": "getting-around",
+    "en": "How much is the fare?",
+    "fr": "Combien coûte le trajet ?",
+    "mandinka": "Paasoo mu jelu le ti?",
+    "wolof": "Paas bi ñaata la?",
+    "status": "draft"
+  },
+  {
+    "id": "left",
+    "category": "getting-around",
+    "en": "Left",
+    "fr": "Gauche",
+    "mandinka": "Maraa",
+    "wolof": "Càmmooñ",
+    "status": "draft"
+  },
+  {
+    "id": "right",
+    "category": "getting-around",
+    "en": "Right",
+    "fr": "Droite",
+    "mandinka": "Bulubaa",
+    "wolof": "Ndeyjoor",
+    "status": "draft"
+  },
+  {
+    "id": "straight",
+    "category": "getting-around",
+    "en": "Straight ahead",
+    "fr": "Tout droit",
+    "mandinka": null,
+    "wolof": "Ci kanam",
+    "status": "draft"
+  },
+  {
+    "id": "far",
+    "category": "getting-around",
+    "en": "Is it far?",
+    "fr": "C'est loin ?",
+    "mandinka": null,
+    "wolof": "Sore na?",
+    "status": "draft"
+  },
+  {
+    "id": "today",
+    "category": "time",
+    "en": "Today",
+    "fr": "Aujourd'hui",
+    "mandinka": null,
+    "wolof": "Tey",
+    "status": "draft"
+  },
+  {
+    "id": "tomorrow",
+    "category": "time",
+    "en": "Tomorrow",
+    "fr": "Demain",
+    "mandinka": "Saama",
+    "wolof": "Élék",
+    "status": "draft"
+  },
+  {
+    "id": "yesterday",
+    "category": "time",
+    "en": "Yesterday",
+    "fr": "Hier",
+    "mandinka": "Kunuŋ",
+    "wolof": "Démb",
+    "status": "draft"
+  },
+  {
+    "id": "morning",
+    "category": "time",
+    "en": "Morning",
+    "fr": "Matin",
+    "mandinka": "Somandaa",
+    "wolof": "Suba",
+    "status": "draft"
+  },
+  {
+    "id": "evening",
+    "category": "time",
+    "en": "Evening",
+    "fr": "Soir",
+    "mandinka": "Wulaaroo",
+    "wolof": "Ngoon",
+    "status": "draft"
+  },
+  {
+    "id": "night",
+    "category": "time",
+    "en": "Night",
+    "fr": "Nuit",
+    "mandinka": "Suutoo",
+    "wolof": "Guddi",
+    "status": "draft"
+  },
+  {
+    "id": "help-me",
+    "category": "emergency",
+    "en": "Please help me",
+    "fr": "Aidez-moi, s'il vous plaît",
+    "mandinka": "Dukare, naa m maakoy",
+    "wolof": "Dimbali ma",
+    "status": "draft"
+  },
+  {
+    "id": "im-sick",
+    "category": "emergency",
+    "en": "I'm sick",
+    "fr": "Je suis malade",
+    "mandinka": "N saasaata le",
+    "wolof": "Dama feebar",
+    "status": "draft"
+  },
+  {
+    "id": "doctor",
+    "category": "emergency",
+    "en": "Doctor",
+    "fr": "Médecin",
+    "mandinka": "Dokitooroo",
+    "wolof": "Doktoor",
+    "status": "draft"
+  },
+  {
+    "id": "hospital",
+    "category": "emergency",
+    "en": "Hospital",
+    "fr": "Hôpital",
+    "mandinka": "Lopitaanoo",
+    "wolof": "Lopitaan",
+    "status": "draft"
+  },
+  {
+    "id": "medicine",
+    "category": "emergency",
+    "en": "Medicine",
+    "fr": "Médicament",
+    "mandinka": "Booroo",
+    "wolof": "Garab",
     "status": "draft"
   }
 ]

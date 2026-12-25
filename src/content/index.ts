@@ -40,7 +40,7 @@ export const inCategory = (p: Place, c: PlaceCategory) => p.category === c || (c
 export const isPlaceCategory =(s: string | undefined): s is PlaceCategory =>
   !!s && (placeCategories as string[]).includes(s);
 export const priceCategories: PriceCategory[] = ['transport', 'excursions', 'food-drink', 'shopping', 'connectivity', 'other'];
-export const phraseCategories: PhraseCategory[] = ['greetings', 'courtesy', 'shopping', 'getting-around', 'emergency'];
+export const phraseCategories: PhraseCategory[] = ['greetings', 'courtesy', 'numbers', 'shopping', 'food', 'getting-around', 'time', 'emergency'];
 
 export const categoryIcon: Record<PlaceCategory, string> = {
   beach: '🏖️',

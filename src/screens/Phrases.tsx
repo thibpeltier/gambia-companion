@@ -8,6 +8,7 @@ export function Phrases() {
     <>
       <h1 className="page-title">{t('phrases.title')}</h1>
       <p className="muted">{t('phrases.intro')}</p>
+      <p className="muted small">{t('phrases.reading')}</p>
 
       {phraseCategories.map((cat) => {
         const items = phrases.filter((p) => p.category === cat);
