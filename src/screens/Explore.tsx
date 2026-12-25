@@ -9,11 +9,19 @@ import { href } from '../router';
 /** Lowercase and strip accents so "senegal" finds "Sénégal". */
 const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
+/** Categories that were merged into another one; keeps old links working. */
+const MERGED: Record<string, PlaceCategory> = {
+  wildlife: 'nature',
+  nightlife: 'food',
+  history: 'culture',
+  market: 'culture',
+  excursion: 'activity',
+};
+
 export function Explore({ initialCategory }: { initialCategory?: string }) {
   const { t, loc } = useI18n();
   const [query, setQuery] = useState('');
-  // "wildlife" was merged into "nature"; keep old links working.
-  const requested = initialCategory === 'wildlife' ? 'nature' : initialCategory;
+  const requested = initialCategory && (MERGED[initialCategory] ?? initialCategory);
   const [category, setCategoryState] = useState<PlaceCategory | 'all'>(isPlaceCategory(requested) ? requested : 'all');
   const [area, setArea] = useState('all');
   const chipsRef = useRef<HTMLDivElement>(null);

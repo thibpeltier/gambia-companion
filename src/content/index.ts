@@ -21,12 +21,8 @@ export const placeCategories: PlaceCategory[] = [
   'beach',
   'nature',
   'culture',
-  'history',
-  'market',
-  'excursion',
   'activity',
   'kids',
-  'nightlife',
 ];
 
 /** "For kids" also includes family-friendly places from other categories (forKids). */
@@ -41,11 +37,7 @@ export const categoryIcon: Record<PlaceCategory, string> = {
   beach: '🏖️',
   nature: '🌳',
   culture: '🥁',
-  history: '🏛️',
   food: '🍲',
-  nightlife: '🎶',
-  market: '🧺',
-  excursion: '🛶',
   activity: '🚣',
   kids: '🧒',
   stay: '🛏️',
@@ -94,9 +86,6 @@ function distancesFrom(area: string): Map<string, number> {
   return dist;
 }
 
-/** Eat & drink and nightlife count as one kind when mixing suggestions. */
-const kind = (p: Place) => (p.category === 'nightlife' ? 'food' : p.category);
-
 /**
  * A few places in the same or a neighbouring area, mixed across categories
  * (a beach suggests a park, a bar and a hotel rather than five restaurants).
@@ -112,11 +101,11 @@ export function closeBy(place: Place, limit = 6): Place[] {
   const candidates = places.filter((p) => !taken.has(p.id) && distanceOf(p) <= CLOSE_BY_MAX);
 
   const perKind = new Map<string, number>();
-  for (const p of pinned) perKind.set(kind(p), (perKind.get(kind(p)) ?? 0) + 1);
+  for (const p of pinned) perKind.set(p.category, (perKind.get(p.category) ?? 0) + 1);
   const score = (p: Place) =>
     distanceOf(p) +
-    (perKind.get(kind(p)) ?? 0) + // variety: each one of the same kind already picked pushes it back
-    (kind(p) === kind(place) ? 0.5 : 0) + // prefer something different from this place
+    (perKind.get(p.category) ?? 0) + // variety: each one of the same kind already picked pushes it back
+    (p.category === place.category ? 0.5 : 0) + // prefer something different from this place
     (p.photos.length ? -0.2 : 0) +
     (p.featured ? -0.1 : 0);
 
@@ -126,7 +115,7 @@ export function closeBy(place: Place, limit = 6): Place[] {
     for (let i = 1; i < candidates.length; i++) if (score(candidates[i]) < score(candidates[best])) best = i;
     const [p] = candidates.splice(best, 1);
     picked.push(p);
-    perKind.set(kind(p), (perKind.get(kind(p)) ?? 0) + 1);
+    perKind.set(p.category, (perKind.get(p.category) ?? 0) + 1);
   }
   // Show the nearest first (stable sort keeps the variety order within an area).
   picked.sort((a, b) => distanceOf(a) - distanceOf(b));

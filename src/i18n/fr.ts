@@ -15,6 +15,7 @@ export const fr: Record<MessageKey, string> = {
 
   'home.preview': 'Version préliminaire. Les contenus sont vérifiés sur place en janvier 2027.',
   'home.quick': 'Pour commencer',
+  'home.eat': 'Manger et boire',
   'home.featured': 'À ne pas manquer',
   'home.seeAll': 'Voir tous les lieux',
   'home.prices': 'Prix',
@@ -30,13 +31,9 @@ export const fr: Record<MessageKey, string> = {
 
   'category.beach': 'Plages',
   'category.nature': 'Nature et faune',
-  'category.culture': 'Culture',
-  'category.history': 'Histoire',
-  'category.food': 'Manger et boire',
-  'category.nightlife': 'Sorties',
-  'category.market': 'Marchés',
-  'category.excursion': 'Excursions',
-  'category.activity': 'Activités',
+  'category.culture': 'Culture et histoire',
+  'category.food': 'Manger, boire et sortir',
+  'category.activity': 'Activités et excursions',
   'category.kids': 'Pour les enfants',
   'category.stay': 'Se loger',
 
