@@ -215,9 +215,37 @@ h3 {
   color: var(--primary);
 }
 
-.badge.kids {
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.tag {
+  font-size: 12px;
+  line-height: 18px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.tag.kids {
   background: #fde3ef;
   color: #9b2c5c;
+}
+
+/* Tappable on the place page, so bigger */
+a.tag {
+  font-size: 14px;
+  padding: 8px 13px;
+}
+
+.lead + .tags {
+  gap: 8px;
+  margin: 0 0 16px;
 }
 
 .badges {
@@ -668,6 +696,23 @@ h3 {
   background: var(--surface);
   font-size: 14px;
   cursor: pointer;
+}
+
+.tag-chips {
+  padding: 6px 0 8px;
+}
+
+.tag-chips .chip {
+  font-size: 13px;
+  padding: 0 12px;
+  background: var(--primary-soft);
+  border-color: transparent;
+  color: var(--primary);
+}
+
+.tag-chips .chip.on {
+  background: var(--primary);
+  color: var(--primary-ink);
 }
 
 .chip.on {

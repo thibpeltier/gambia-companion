@@ -18,7 +18,7 @@ export function App() {
       screen = <Home />;
       break;
     case 'explore':
-      screen = <Explore key={route.category ?? 'all'} initialCategory={route.category} />;
+      screen = <Explore key={`${route.category ?? 'all'}/${route.tag ?? ''}`} initialCategory={route.category} initialTag={route.tag} />;
       break;
     case 'place':
       screen = <PlaceDetail key={route.id} id={route.id} />;

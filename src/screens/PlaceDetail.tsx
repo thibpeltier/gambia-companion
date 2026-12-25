@@ -4,6 +4,7 @@ import { PlaceCard } from '../components/PlaceCard';
 import { PlaceMeta } from '../components/PlaceMeta';
 import { StarRating } from '../components/StarRating';
 import { StatusBadge } from '../components/StatusBadge';
+import { Tags } from '../components/Tags';
 import { closeBy, findPlace, mapsUrl, placeIcon } from '../content';
 import type { Localized } from '../content/schema';
 import { useI18n } from '../i18n';
@@ -37,10 +38,11 @@ export function PlaceDetail({ id }: { id: string }) {
       <h1 className="page-title">{place.name}</h1>
       <div className="badges">
         <StatusBadge status={place.status} lastVerified={place.lastVerified} />
-        {(place.forKids || place.category === 'kids') && <span className="badge kids">{t('place.forKids')}</span>}
       </div>
 
       <p className="lead">{loc(place.summary)}</p>
+
+      <Tags place={place} linked />
 
       <div className="actions">
         {maps && (
