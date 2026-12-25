@@ -19,6 +19,7 @@ export const fr: Record<MessageKey, string> = {
   'home.featured': 'À ne pas manquer',
   'home.seeAll': 'Voir tous les lieux',
   'home.prices': 'Prix',
+  'home.history': 'Histoire de la Gambie',
   'home.read': 'Lire',
 
   'explore.title': 'Explorer',

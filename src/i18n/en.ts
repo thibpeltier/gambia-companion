@@ -17,6 +17,7 @@ export const en = {
   'home.featured': 'Worth your time',
   'home.seeAll': 'See all places',
   'home.prices': 'Prices',
+  'home.history': 'Gambian history',
   'home.read': 'Read',
 
   'explore.title': 'Explore',
